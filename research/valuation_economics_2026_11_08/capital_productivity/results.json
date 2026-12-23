@@ -1,0 +1,599 @@
+{
+  "date": "2026-11-08",
+  "unit": "USD billions unless stated; TSMC peer stock inputs are NTD billions",
+  "input_hashes": {
+    "data/active_case.json": "7ffb6154d2eb4f1e7a1754c9aa9a6bbe0c6777bfbf463b93f1706a14a5fcf8c7",
+    "src/intel_research/model.py": "f98b99b600a43d65443fb67da088816e5f3a96dbc2c1dfa098ec5411f4c09d21",
+    "research/valuation_economics_2026_11_08/capital_productivity/source_inputs.json": "f5cb9b8ce970fa411718acc61b94c285266cbff718c3366304b91bcf98404048"
+  },
+  "period_totals": {
+    "2027_2030": {
+      "physical_capex_B": 124.5,
+      "DA_B": 72.24142857142857,
+      "WC_cash_use_B": 17.699923502375235,
+      "net_operating_investment_B": 69.95849493094667,
+      "net_fixed_investment_B": 52.25857142857143
+    },
+    "2031_2034": {
+      "physical_capex_B": 150.42947227422806,
+      "DA_B": 105.57776666229545,
+      "WC_cash_use_B": 4.0526791038637064,
+      "net_operating_investment_B": 48.904384715796326,
+      "net_fixed_investment_B": 44.851705611932616
+    },
+    "2031_2040": {
+      "physical_capex_B": 410.5360015282523,
+      "DA_B": 317.56302252447165,
+      "WC_cash_use_B": 8.348724909085858,
+      "net_operating_investment_B": 101.3217039128665,
+      "net_fixed_investment_B": 92.97297900378067
+    }
+  },
+  "stock_proxy_rows": [
+    {
+      "year": 2027,
+      "net_fixed_stock_proxy_B": 121.72078571428571,
+      "external_revenue_to_net_fixed_stock_proxy": 0.594992055198354
+    },
+    {
+      "year": 2028,
+      "net_fixed_stock_proxy_B": 137.67560714285713,
+      "external_revenue_to_net_fixed_stock_proxy": 0.6538177464921537
+    },
+    {
+      "year": 2029,
+      "net_fixed_stock_proxy_B": 149.3815,
+      "external_revenue_to_net_fixed_stock_proxy": 0.713337383818777
+    },
+    {
+      "year": 2030,
+      "net_fixed_stock_proxy_B": 157.57257142857142,
+      "external_revenue_to_net_fixed_stock_proxy": 0.760005283689984
+    },
+    {
+      "year": 2031,
+      "net_fixed_stock_proxy_B": 169.50174190973536,
+      "external_revenue_to_net_fixed_stock_proxy": 0.7687008618720188
+    },
+    {
+      "year": 2032,
+      "net_fixed_stock_proxy_B": 180.99825653857098,
+      "external_revenue_to_net_fixed_stock_proxy": 0.7759062486903228
+    },
+    {
+      "year": 2033,
+      "net_fixed_stock_proxy_B": 192.01859179481525,
+      "external_revenue_to_net_fixed_stock_proxy": 0.7818729173919644
+    },
+    {
+      "year": 2034,
+      "net_fixed_stock_proxy_B": 202.42427704050405,
+      "external_revenue_to_net_fixed_stock_proxy": 0.7868642784733649
+    },
+    {
+      "year": 2035,
+      "net_fixed_stock_proxy_B": 212.15908588538878,
+      "external_revenue_to_net_fixed_stock_proxy": 0.7910311632862594
+    },
+    {
+      "year": 2036,
+      "net_fixed_stock_proxy_B": 220.7829144928463,
+      "external_revenue_to_net_fixed_stock_proxy": 0.7943577453245129
+    },
+    {
+      "year": 2037,
+      "net_fixed_stock_proxy_B": 228.9837150840242,
+      "external_revenue_to_net_fixed_stock_proxy": 0.7973084590206834
+    },
+    {
+      "year": 2038,
+      "net_fixed_stock_proxy_B": 236.65877114029723,
+      "external_revenue_to_net_fixed_stock_proxy": 0.7999081754308297
+    },
+    {
+      "year": 2039,
+      "net_fixed_stock_proxy_B": 243.87004468822602,
+      "external_revenue_to_net_fixed_stock_proxy": 0.8022241922890625
+    },
+    {
+      "year": 2040,
+      "net_fixed_stock_proxy_B": 250.54555043235212,
+      "external_revenue_to_net_fixed_stock_proxy": 0.8042753214514681
+    },
+    {
+      "year": 2041,
+      "net_fixed_stock_proxy_B": 257.42132134880194,
+      "external_revenue_to_net_fixed_stock_proxy": 0.8062767688320213
+    }
+  ],
+  "stock_proxy_caveat": "September 2026 starting balance; Q4 2026 omitted. Cash physical capex minus total D&A is not GAAP PP&E additions minus depreciation. Not a reconstructed balance sheet or spare-capacity estimate.",
+  "cohort_assumptions": "Illustrative 2027\u201330 physical capex enters service midyear; 60\u201380% equipment, 5\u20138-year equipment lives, 20\u201325-year facility lives. No claim these mixes or service dates are observed. Zero net book value does not imply zero remaining useful physical capacity.",
+  "cohort_results": [
+    {
+      "equipment_share": 0.6,
+      "equipment_life": 5,
+      "facility_life": 20,
+      "residuals": {
+        "2030": {
+          "equipment_net_book_B": 44.64,
+          "facility_net_book_B": 44.790000000000006,
+          "total_net_book_B": 89.43
+        },
+        "2031": {
+          "equipment_net_book_B": 29.700000000000003,
+          "facility_net_book_B": 42.300000000000004,
+          "total_net_book_B": 72.0
+        },
+        "2035": {
+          "equipment_net_book_B": 0.0,
+          "facility_net_book_B": 32.34,
+          "total_net_book_B": 32.34
+        },
+        "2040": {
+          "equipment_net_book_B": 0.0,
+          "facility_net_book_B": 19.89,
+          "total_net_book_B": 19.89
+        }
+      }
+    },
+    {
+      "equipment_share": 0.6,
+      "equipment_life": 5,
+      "facility_life": 25,
+      "residuals": {
+        "2030": {
+          "equipment_net_book_B": 44.64,
+          "facility_net_book_B": 45.792,
+          "total_net_book_B": 90.432
+        },
+        "2031": {
+          "equipment_net_book_B": 29.700000000000003,
+          "facility_net_book_B": 43.800000000000004,
+          "total_net_book_B": 73.5
+        },
+        "2035": {
+          "equipment_net_book_B": 0.0,
+          "facility_net_book_B": 35.832,
+          "total_net_book_B": 35.832
+        },
+        "2040": {
+          "equipment_net_book_B": 0.0,
+          "facility_net_book_B": 25.872,
+          "total_net_book_B": 25.872
+        }
+      }
+    },
+    {
+      "equipment_share": 0.6,
+      "equipment_life": 8,
+      "facility_life": 20,
+      "residuals": {
+        "2030": {
+          "equipment_net_book_B": 55.9125,
+          "facility_net_book_B": 44.790000000000006,
+          "total_net_book_B": 100.70250000000001
+        },
+        "2031": {
+          "equipment_net_book_B": 46.575,
+          "facility_net_book_B": 42.300000000000004,
+          "total_net_book_B": 88.875
+        },
+        "2035": {
+          "equipment_net_book_B": 10.36875,
+          "facility_net_book_B": 32.34,
+          "total_net_book_B": 42.70875
+        },
+        "2040": {
+          "equipment_net_book_B": 0.0,
+          "facility_net_book_B": 19.89,
+          "total_net_book_B": 19.89
+        }
+      }
+    },
+    {
+      "equipment_share": 0.6,
+      "equipment_life": 8,
+      "facility_life": 25,
+      "residuals": {
+        "2030": {
+          "equipment_net_book_B": 55.9125,
+          "facility_net_book_B": 45.792,
+          "total_net_book_B": 101.7045
+        },
+        "2031": {
+          "equipment_net_book_B": 46.575,
+          "facility_net_book_B": 43.800000000000004,
+          "total_net_book_B": 90.375
+        },
+        "2035": {
+          "equipment_net_book_B": 10.36875,
+          "facility_net_book_B": 35.832,
+          "total_net_book_B": 46.20075
+        },
+        "2040": {
+          "equipment_net_book_B": 0.0,
+          "facility_net_book_B": 25.872,
+          "total_net_book_B": 25.872
+        }
+      }
+    },
+    {
+      "equipment_share": 0.8,
+      "equipment_life": 5,
+      "facility_life": 20,
+      "residuals": {
+        "2030": {
+          "equipment_net_book_B": 59.52,
+          "facility_net_book_B": 22.394999999999992,
+          "total_net_book_B": 81.91499999999999
+        },
+        "2031": {
+          "equipment_net_book_B": 39.599999999999994,
+          "facility_net_book_B": 21.149999999999995,
+          "total_net_book_B": 60.749999999999986
+        },
+        "2035": {
+          "equipment_net_book_B": 0.0,
+          "facility_net_book_B": 16.169999999999995,
+          "total_net_book_B": 16.169999999999995
+        },
+        "2040": {
+          "equipment_net_book_B": 0.0,
+          "facility_net_book_B": 9.944999999999999,
+          "total_net_book_B": 9.944999999999999
+        }
+      }
+    },
+    {
+      "equipment_share": 0.8,
+      "equipment_life": 5,
+      "facility_life": 25,
+      "residuals": {
+        "2030": {
+          "equipment_net_book_B": 59.52,
+          "facility_net_book_B": 22.895999999999997,
+          "total_net_book_B": 82.416
+        },
+        "2031": {
+          "equipment_net_book_B": 39.599999999999994,
+          "facility_net_book_B": 21.899999999999995,
+          "total_net_book_B": 61.499999999999986
+        },
+        "2035": {
+          "equipment_net_book_B": 0.0,
+          "facility_net_book_B": 17.915999999999993,
+          "total_net_book_B": 17.915999999999993
+        },
+        "2040": {
+          "equipment_net_book_B": 0.0,
+          "facility_net_book_B": 12.935999999999996,
+          "total_net_book_B": 12.935999999999996
+        }
+      }
+    },
+    {
+      "equipment_share": 0.8,
+      "equipment_life": 8,
+      "facility_life": 20,
+      "residuals": {
+        "2030": {
+          "equipment_net_book_B": 74.55000000000001,
+          "facility_net_book_B": 22.394999999999992,
+          "total_net_book_B": 96.94500000000001
+        },
+        "2031": {
+          "equipment_net_book_B": 62.1,
+          "facility_net_book_B": 21.149999999999995,
+          "total_net_book_B": 83.25
+        },
+        "2035": {
+          "equipment_net_book_B": 13.825,
+          "facility_net_book_B": 16.169999999999995,
+          "total_net_book_B": 29.994999999999994
+        },
+        "2040": {
+          "equipment_net_book_B": 0.0,
+          "facility_net_book_B": 9.944999999999999,
+          "total_net_book_B": 9.944999999999999
+        }
+      }
+    },
+    {
+      "equipment_share": 0.8,
+      "equipment_life": 8,
+      "facility_life": 25,
+      "residuals": {
+        "2030": {
+          "equipment_net_book_B": 74.55000000000001,
+          "facility_net_book_B": 22.895999999999997,
+          "total_net_book_B": 97.44600000000001
+        },
+        "2031": {
+          "equipment_net_book_B": 62.1,
+          "facility_net_book_B": 21.899999999999995,
+          "total_net_book_B": 84.0
+        },
+        "2035": {
+          "equipment_net_book_B": 13.825,
+          "facility_net_book_B": 17.915999999999993,
+          "total_net_book_B": 31.740999999999993
+        },
+        "2040": {
+          "equipment_net_book_B": 0.0,
+          "facility_net_book_B": 12.935999999999996,
+          "total_net_book_B": 12.935999999999996
+        }
+      }
+    }
+  ],
+  "cohort_ranges": {
+    "2030": {
+      "min_total_net_book_B": 81.91499999999999,
+      "max_total_net_book_B": 101.7045
+    },
+    "2031": {
+      "min_total_net_book_B": 60.749999999999986,
+      "max_total_net_book_B": 90.375
+    },
+    "2035": {
+      "min_total_net_book_B": 16.169999999999995,
+      "max_total_net_book_B": 46.20075
+    },
+    "2040": {
+      "min_total_net_book_B": 9.944999999999999,
+      "max_total_net_book_B": 25.872
+    }
+  },
+  "peer_stock_ratios_not_marginal_coefficients": {
+    "Intel": {
+      "revenue_to_net_PPE": 0.5013850152731136,
+      "revenue_to_in_service_net_PPE": 0.7457634293293448,
+      "net_CIP_to_net_PPE": 0.3276889217750963,
+      "revenue_to_in_service_gross_PPE": 0.2980404319508276
+    },
+    "TSMC": {
+      "revenue_to_net_PPE": 1.0317492284133913,
+      "revenue_to_in_service_net_PPE": 1.7530263437603248,
+      "net_CIP_to_net_PPE": 0.4114468204737642,
+      "revenue_to_in_service_gross_PPE": 0.503426968717156
+    },
+    "GlobalFoundries": {
+      "revenue_to_net_PPE": 0.940191056347778,
+      "revenue_to_in_service_net_PPE": 1.005627128683548,
+      "net_CIP_to_net_PPE": 0.06506991554755641,
+      "revenue_to_in_service_gross_PPE": 0.2074157783818454
+    }
+  },
+  "intel_historical_capital_controls": {
+    "2017_2020_sales_growth_B": 15.106000000000002,
+    "2018_2020_net_fixed_plus_selected_WC_B": 20.772000000000002,
+    "flow_turnover": 0.7272289620643173,
+    "flow_turnover_with_acquisitions": 0.6358546954581807,
+    "annual_revenue_to_net_PPE": {
+      "2017": 1.5266973168892457,
+      "2018": 1.4465860829794186,
+      "2019": 1.2993355721662514,
+      "2020": 1.277618258486882
+    },
+    "normalized_2020_NOPAT_at18pct_B": 19.41596,
+    "2019_2020_average_equity_plus_debt_minus_liquid_B": 93.463,
+    "2019_2020_average_also_subtract_nonoperating_investments_B": 86.1695,
+    "NOPAT_on_first_capital_proxy": 0.20773953329124895,
+    "NOPAT_on_second_capital_proxy": 0.22532288106580634,
+    "scope": "Book-capital return controls, not fully reconstructed operating ROIC: R&D expensed; goodwill included; lease/pension/tax/operating-cash classifications are not separately reconstructed. Uniform 18% ordinary tax is an analyst normalization, not actual reported tax."
+  },
+  "2030_2031_capex_step_bridge": {
+    "capex_change_B": 4.634952773706004,
+    "DA_change_B": 0.8968537211135121,
+    "net_investment_change_B": 1.662868210970828,
+    "less_WC_change_B": 2.075230841621665,
+    "2030_total_incremental_sales_to_net_investment": 1.1624568217562705,
+    "2031_total_incremental_sales_to_net_investment": 0.8098346659685897,
+    "one_year_2031_level_capex_PV26_per_share": 0.5077235360297984
+  },
+  "sensitivity_convention": "Change host capital only. Packaging, revenues, EBIT, D&A, working capital, minorities, leases and claims unchanged. Finite qualifying project basis of $5B/$2B in 2031/32 is preserved inside the remaining capex budget; no extra credit. These are marginal cash controls, not fully re-estimated economic scenarios.",
+  "sensitivities": [
+    {
+      "name": "capital_heavy_060_through2040",
+      "host_turnover": 0.6,
+      "last_changed_year": 2040,
+      "annual_capex_savings_B": {
+        "2031": -4.125061768537654,
+        "2032": -3.9947263147955137,
+        "2033": -3.858813462407346,
+        "2034": -3.6546298995249304,
+        "2035": -3.4338825080415707,
+        "2036": -3.0570616699589936,
+        "2037": -2.9017652321942347,
+        "2038": -2.7091919019715744,
+        "2039": -2.539005995975489,
+        "2040": -2.3426739982313673
+      },
+      "finite_2031_2040_savings_B": -32.616812751638676,
+      "capex_2031_B": 38.76001454224366,
+      "capex_2040_B": 47.445022100167975,
+      "terminal_implied_incremental_return_not_capitalized_RD_ROIC": 0.2307993458699774,
+      "dec2026_price_USD": 53.65023098782465,
+      "dec2026_change_USD": -2.48905485774371,
+      "dec2030_price_USD": 78.74239455119759,
+      "dec2030_change_USD": -3.7277570756024545
+    },
+    {
+      "name": "finite_reserve_100_through2034",
+      "host_turnover": 1.0,
+      "last_changed_year": 2034,
+      "annual_capex_savings_B": {
+        "2031": 2.475037061122592,
+        "2032": 2.3968357888773077,
+        "2033": 2.315288077444407,
+        "2034": 2.192777939714958
+      },
+      "finite_2031_2040_savings_B": 9.379938867159265,
+      "capex_2031_B": 32.15991571258341,
+      "capex_2040_B": 45.102348101936606,
+      "terminal_implied_incremental_return_not_capitalized_RD_ROIC": 0.2307993458699774,
+      "dec2026_price_USD": 57.03241409618856,
+      "dec2026_change_USD": 0.893128250620201,
+      "dec2030_price_USD": 83.80775378744019,
+      "dec2030_change_USD": 1.3376021606401451
+    },
+    {
+      "name": "better_productivity_100_through2040",
+      "host_turnover": 1.0,
+      "last_changed_year": 2040,
+      "annual_capex_savings_B": {
+        "2031": 2.475037061122592,
+        "2032": 2.3968357888773077,
+        "2033": 2.315288077444407,
+        "2034": 2.192777939714958,
+        "2035": 2.060329504824942,
+        "2036": 1.8342370019753957,
+        "2037": 1.7410591393165404,
+        "2038": 1.6255151411829445,
+        "2039": 1.5234035975852933,
+        "2040": 1.40560439893882
+      },
+      "finite_2031_2040_savings_B": 19.5700876509832,
+      "capex_2031_B": 32.15991571258341,
+      "capex_2040_B": 43.696743702997786,
+      "terminal_implied_incremental_return_not_capitalized_RD_ROIC": 0.2307993458699774,
+      "dec2026_price_USD": 57.6327187602146,
+      "dec2026_change_USD": 1.4934329146462417,
+      "dec2030_price_USD": 84.70680587216152,
+      "dec2030_change_USD": 2.2366542453614784
+    },
+    {
+      "name": "stretch_120_through2040",
+      "host_turnover": 1.2,
+      "last_changed_year": 2040,
+      "annual_capex_savings_B": {
+        "2031": 4.125061768537653,
+        "2032": 3.9947263147955128,
+        "2033": 3.858813462407345,
+        "2034": 3.6546298995249296,
+        "2035": 3.43388250804157,
+        "2036": 3.0570616699589928,
+        "2037": 2.9017652321942338,
+        "2038": 2.709191901971574,
+        "2039": 2.5390059959754887,
+        "2040": 2.3426739982313665
+      },
+      "finite_2031_2040_savings_B": 32.61681275163866,
+      "capex_2031_B": 30.509891005168353,
+      "capex_2040_B": 42.75967410370524,
+      "terminal_implied_incremental_return_not_capitalized_RD_ROIC": 0.2307993458699774,
+      "dec2026_price_USD": 58.62834070331209,
+      "dec2026_change_USD": 2.4890548577437315,
+      "dec2030_price_USD": 86.1979087024025,
+      "dec2030_change_USD": 3.7277570756024545
+    },
+    {
+      "name": "physical_growth_zero_through2040_not_investable",
+      "host_turnover": 10.0,
+      "last_changed_year": 2040,
+      "annual_capex_savings_B": {
+        "2031": 11.385170481163922,
+        "2032": 11.025444628835615,
+        "2033": 10.650325156244271,
+        "2034": 10.086778522688805,
+        "2035": 9.477515722194733,
+        "2036": 8.43749020908682,
+        "2037": 8.008872040856085,
+        "2038": 7.4773696494415445,
+        "2039": 7.007656548892348,
+        "2040": 6.465780235118571
+      },
+      "finite_2031_2040_savings_B": 90.02240319452271,
+      "capex_2031_B": 23.249782292542083,
+      "capex_2040_B": 38.636567866818034,
+      "terminal_implied_incremental_return_not_capitalized_RD_ROIC": 0.2307993458699774,
+      "dec2026_price_USD": 63.00907725294103,
+      "dec2026_change_USD": 6.869791407372674,
+      "dec2030_price_USD": 92.75876115546284,
+      "dec2030_change_USD": 10.28860952866279
+    },
+    {
+      "name": "net_growth_zero_through2040_invalid_upper_bound",
+      "host_turnover": null,
+      "last_changed_year": 2040,
+      "annual_capex_savings_B": {
+        "2031": 12.375185305612959,
+        "2032": 11.984178944386539,
+        "2033": 11.576440387222036,
+        "2034": 10.96388969857479,
+        "2035": 10.30164752412471,
+        "2036": 9.171185009876979,
+        "2037": 8.705295696582702,
+        "2038": 8.127575705914722,
+        "2039": 7.617017987926467,
+        "2040": 7.0280219946941
+      },
+      "finite_2031_2040_savings_B": 97.850438254916,
+      "capex_2031_B": 22.259767468093045,
+      "capex_2040_B": 38.074326107242506,
+      "terminal_implied_incremental_return_not_capitalized_RD_ROIC": 0.2307993458699774,
+      "dec2026_price_USD": 63.60645041879953,
+      "dec2026_change_USD": 7.467164573231173,
+      "dec2030_price_USD": 93.65342285360742,
+      "dec2030_change_USD": 11.183271226807378
+    },
+    {
+      "name": "permanent_100_separate_hypothesis",
+      "host_turnover": 1.0,
+      "last_changed_year": 2041,
+      "annual_capex_savings_B": {
+        "2031": 2.475037061122592,
+        "2032": 2.3968357888773077,
+        "2033": 2.315288077444407,
+        "2034": 2.192777939714958,
+        "2035": 2.060329504824942,
+        "2036": 1.8342370019753957,
+        "2037": 1.7410591393165404,
+        "2038": 1.6255151411829445,
+        "2039": 1.5234035975852933,
+        "2040": 1.40560439893882,
+        "2041": 1.447772530906981
+      },
+      "finite_2031_2040_savings_B": 19.5700876509832,
+      "capex_2031_B": 32.15991571258341,
+      "capex_2040_B": 43.696743702997786,
+      "terminal_implied_incremental_return_not_capitalized_RD_ROIC": 0.2860735138486046,
+      "dec2026_price_USD": 58.470948207342566,
+      "dec2026_change_USD": 2.3316623617742067,
+      "dec2030_price_USD": 85.96218830890786,
+      "dec2030_change_USD": 3.492036682107809
+    },
+    {
+      "name": "permanent_120_separate_hypothesis",
+      "host_turnover": 1.2,
+      "last_changed_year": 2041,
+      "annual_capex_savings_B": {
+        "2031": 4.125061768537653,
+        "2032": 3.9947263147955128,
+        "2033": 3.858813462407345,
+        "2034": 3.6546298995249296,
+        "2035": 3.43388250804157,
+        "2036": 3.0570616699589928,
+        "2037": 2.9017652321942338,
+        "2038": 2.709191901971574,
+        "2039": 2.5390059959754887,
+        "2040": 2.3426739982313665,
+        "2041": 2.4129542181783017
+      },
+      "finite_2031_2040_savings_B": 32.61681275163866,
+      "capex_2031_B": 30.509891005168353,
+      "capex_2040_B": 42.75967410370524,
+      "terminal_implied_incremental_return_not_capitalized_RD_ROIC": 0.34042595370993073,
+      "dec2026_price_USD": 60.02538978185869,
+      "dec2026_change_USD": 3.8861039362903327,
+      "dec2030_price_USD": 88.29021276364638,
+      "dec2030_change_USD": 5.820061136846334
+    }
+  ],
+  "checks": {
+    "shared_model_modified": false,
+    "base_values_reproduced": true,
+    "finite_PV_changes_independently_reconciled": true,
+    "all_finite_cases_terminal_unchanged": true
+  }
+}

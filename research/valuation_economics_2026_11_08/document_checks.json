@@ -1,0 +1,39 @@
+{
+  "created_utc": "2026-11-08T22:15:27.331032+00:00",
+  "files": [
+    {
+      "path": "/Users/thomasou/Github/intel-investment-research/artifacts/m37_intel_initial_screen.pdf",
+      "sha256": "3c7669be86d26b8f1990e8a484e15c04e7e611f308ad88ad0e75532f99b1e508",
+      "pages": 10,
+      "words": 2924,
+      "links": 32,
+      "out_of_page_characters": 0
+    },
+    {
+      "path": "/Users/thomasou/Github/intel-investment-research/artifacts/m37_intel_defense_notes.pdf",
+      "sha256": "3f556308ef6da55721bec708b3ddf8e009e3c265924305115eff92ac59855796",
+      "pages": 16,
+      "words": 6031,
+      "links": 50,
+      "out_of_page_characters": 0
+    }
+  ],
+  "main_changed_pages": [
+    3,
+    8,
+    10
+  ],
+  "defense_new_content_pages": [
+    15,
+    16
+  ],
+  "visual_review": {
+    "status": "PASS",
+    "scope": "Final main pages3,8,10 and defense pages15,16 rendered and visually inspected. No clipping, overlap or cramped tables. Earlier14 note bodies unchanged; footer denominator updated to16."
+  },
+  "unchanged_model_sha256": "7ffb6154d2eb4f1e7a1754c9aa9a6bbe0c6777bfbf463b93f1706a14a5fcf8c7",
+  "unchanged_workbook_sha256": "6ee96e61f1f6022ac51b142022149f90960e18e1447fcb20e597dcdde21513e5",
+  "unchanged_comparison_sha256": "de33e8c78a47eaba445a1517fcde1458508c5009c5f9f0afd56ebebf517435b9",
+  "independent_numeric_check_count": 30,
+  "independent_review": "/Users/thomasou/Github/intel-investment-research/research/valuation_economics_2026_11_08/operating_range/publication_check.json"
+}

@@ -1,0 +1,22 @@
+{
+  "reviewed_utc": "2026-11-08T20:45:34.153724+00:00",
+  "file": "/Users/thomasou/Documents/Codex/2026-11-02/lo/output/pdf/m37_intel_defense_notes.pdf",
+  "sha256": "e091b6d90f6d8caa581719435403120e5015570aa5508fe70695f83bf6b7a38b",
+  "pages": 14,
+  "actual_png_pages_visually_inspected": [
+    1,
+    5,
+    6,
+    7,
+    10,
+    12,
+    13
+  ],
+  "all_pages_text_scanned_for_stale_entry_policy": true,
+  "visual_qa": "PASS",
+  "out_of_page_characters": [],
+  "numeric_review": "Current LONG at56.28, target82.47,9.6%CAGR are consistent. Higher-rate6.7%, fundedjoint3.4%, delayedfunded1.3%, addedcapital(0.1%), adversebundle(9.0%) agree with existing calculations. $40 columns explicitly historical; 12% reversecash requirement explicitly diagnostic. 15%/12% policy withdrawal and discretionary modest conviction are clearly disclosed.",
+  "source_method_review": "Future target distinguished from present value; no material undervaluation or alpha asserted. Unchanged favorable-case selection history disclosed onp10.",
+  "findings": [],
+  "edits_performed": false
+}

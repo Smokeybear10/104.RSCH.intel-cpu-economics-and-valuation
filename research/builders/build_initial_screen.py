@@ -84,9 +84,9 @@ BLUE2, BLUE3, GRAY = [HexColor(h) for h in ['#5E99C6', '#B9D0E3', '#969696']]
 logs = []
 screen = OUT / 'm37_intel_initial_screen.pdf'
 c = canvas.Canvas(str(screen), pagesize=(W, H), pageCompression=1)
-c.setTitle('Intel | Server growth and manufacturing recovery')
+c.setTitle('Intel | Server Growth Drives the Recovery')
 c.setAuthor('Thomas Ou')
-c.setSubject('M37 initial screen | Conditional LONG at or below $40 | December 2030 target $82.47')
+c.setSubject('M37 stock pitch | LONG at $56.28 | Estimated December 2030 price $82.47 | Modest conviction')
 
 
 def text(x, top, value, size=12, font='Sans', color=INK, align='left'):
@@ -190,7 +190,7 @@ def outline(x,top,width,height,color=RED,dash=(5,3)):
 
 def foot(value):
     line(L, 679, R, 679, RULE, .5)
-    para(value, top=687, size=8.2, leading=10, color=MUTED)
+    para(value, top=687, size=9, leading=10, color=MUTED)
 
 
 def arrow(x1, y1, x2, y2, color=ACCENT):
@@ -219,11 +219,10 @@ def note(num, title, body, x, top, width, color=ACCENT):
 def table(headers, rows, top, widths, x=L, row_h=34, size=12, highlights=(), alignments=None):
     total = sum(widths)
     alignments = alignments or [0] + [2] * (len(widths) - 1)
-    finance = c.getPageNumber() == 7
     rect(x, top, total, 29, ACCENT)
     left = x
     for i,h in enumerate(headers):
-        para(str(h), left+8, top+7, widths[i]-16, 11.2, 12, WHITE, 'FinanceB' if finance else 'SansB', alignments[i])
+        para(str(h), left+8, top+7, widths[i]-16, 11.2, 12, WHITE, 'SansB', alignments[i])
         left += widths[i]
     y=top+29
     for i,row in enumerate(rows):
@@ -231,8 +230,8 @@ def table(headers, rows, top, widths, x=L, row_h=34, size=12, highlights=(), ali
             rect(x,y,total,row_h,PALE)
         left=x
         for j,v in enumerate(row):
-            font = ('FinanceB' if i in highlights else 'Finance') if finance else ('SansB' if i in highlights else 'Sans')
-            cell_size = size+1 if finance else size
+            font = 'SansB' if i in highlights else 'Sans'
+            cell_size = size
             pp=Paragraph(str(v),ParagraphStyle('cell',fontName=font,fontSize=cell_size,leading=size+3,textColor=INK,alignment=alignments[j]))
             _,ph=pp.wrap(widths[j]-16,500)
             assert ph<=row_h-8,(c.getPageNumber(),str(v),ph,row_h)
@@ -251,12 +250,12 @@ def number(value):
     return f'({-value:.2f})' if value < 0 else f'{value:.2f}'
 
 
-def grid(x, top, width, height, maximum, ticks, minimum=0):
+def grid(x, top, width, height, maximum, ticks, minimum=0, suffix=''):
     def yy(v): return top+height-(v-minimum)/(maximum-minimum)*height
     for v in ticks:
         y=yy(v)
         line(x,y,x+width,y, RULE if v else GRAY,.5 if v else .8)
-        text(x-9,y-5,f'{v:g}',10,color=MUTED,align='right')
+        text(x-9,y-5,f'{v:g}{suffix}',10,color=MUTED,align='right')
     return yy
 
 
@@ -287,6 +286,40 @@ DEFENSE_CASH = json.loads((DEFENSE_RUN / 'valuation/funded_cash_bridge_results.j
 COMBINED_FUNDED = DEFENSE_CASH['joint_plus_CPU_delay']
 COMBINED_CAPITAL = DEFENSE_CASH['joint_plus_CPU_delay_plus_2031_2040_capital060']
 REVERSE_12 = [r for r in REVERSE['reverse_operating_thresholds'] if r['annual_return_hurdle'] == .12]
+VALUATION_RUN = Path('/Users/thomasou/Github/intel-investment-research/research/valuation_comps_2026_11_08')
+PEER_PRODUCTS = json.loads((VALUATION_RUN / 'products/intel_amd_comparison.json').read_text())
+PEER_FOUNDRY = json.loads((VALUATION_RUN / 'foundry/foundry_comps_audit.json').read_text())
+PEER_PACKAGING = json.loads((VALUATION_RUN / 'packaging/packaging_comps_audit.json').read_text())
+VALUATION_UPDATE = json.loads((VALUATION_RUN / 'valuation_results.json').read_text())
+ECONOMICS_RUN = VALUATION_RUN.parent / 'valuation_economics_2026_11_08'
+OPERATING_REVIEW = json.loads((ECONOMICS_RUN / 'operating_range/results.json').read_text())
+CAPITAL_REVIEW = json.loads((ECONOMICS_RUN / 'capital_productivity/results.json').read_text())
+CAPITAL_SOURCES = json.loads((ECONOMICS_RUN / 'capital_productivity/source_inputs.json').read_text())
+SHARE_STRESS = OPERATING_REVIEW['isolated_share_controls']['continued_share_loss_incumbent_2028to2030_ASP']
+SHARE_VALUES = SHARE_STRESS['values']['0.10625']
+SHARE_HURDLES = OPERATING_REVIEW['share_identity']['three_year_ASP_hurdle_from_incumbent2027_and42pctshare']
+assert OPERATING_REVIEW['input_sha256']['active_case.json'] == hashlib.sha256((THESIS / 'root/active_case.json').read_bytes()).hexdigest()
+PRODUCTS = PEER_PRODUCTS['companies']
+FOUNDRIES = {r['ticker']: r for r in PEER_FOUNDRY['companies']}
+PEER_COMPARISON = VALUATION_UPDATE['product_comparison']
+PEER_ROWS = []
+for ticker, group in [('INTC', 'Integrated products + fabs'), ('AMD', 'Fabless CPU / GPU products')]:
+    v = PRODUCTS[ticker]['derived_valuation']
+    PEER_ROWS.append([ticker, group, f"{v['EV_with_book_NCI_TTM_revenue']:.1f}x", f"{v['EV_with_book_NCI_TTM_reported_operating_EBITDA_proxy']:.1f}x", f"{v['price_FY2027_adjusted_EPS']:.1f}x"])
+for ticker, group in [('TSM', 'Leading-edge foundry'), ('GFS', 'Specialty foundry'), ('UMC', 'Mature-node foundry')]:
+    v = FOUNDRIES[ticker]['derived']
+    PEER_ROWS.append([ticker, group, f"{v['ev_ttm_sales']:.1f}x", f"{v['ev_ttm_reported_ebit_plus_da']:.1f}x", 'N/A' if ticker == 'UMC' else f"{v['fy2027_adjusted_pe_at_spot_fx']:.1f}x"])
+v = PEER_PACKAGING['companies']['AMKR']['metrics']
+PEER_ROWS.append(['AMKR', 'Outsourced assembly / test', f"{v['ev_sales']:.1f}x", f"{v['ev_operating_ebitda']:.1f}x", 'N/A'])
+PEER_ROWS.append(['ASX', 'Packaging / test + EMS', 'N/A', 'N/A', 'N/A'])
+PEER_FILINGS = ' | '.join([
+    link('Intel', URL['q3']),
+    link('AMD', PRODUCTS['AMD']['balance_sheet']['source_url']),
+    link('TSMC', PEER_FOUNDRY['sources']['tsm_q3_fs']['url']),
+    link('GFS', PEER_FOUNDRY['sources']['gfs_q3_fs']['url']),
+    link('UMC', PEER_FOUNDRY['sources']['umc_q3_fs']['url']),
+    link('Amkor', URL['amkor']), link('ASE', URL['ase'])])
+PEER_FORECASTS = ' | '.join(link(ticker, f'https://stockanalysis.com/stocks/{ticker.lower()}/forecast/') for ticker in ('INTC', 'AMD', 'TSM', 'GFS'))
 REFERENCE, ENTRY_LIMIT = 56.28, 40.0
 RETURN_YEARS = EXIT_CHECK['quotes_and_horizons']['current']['years_to_exit']
 def price_return(target, entry=REFERENCE):
@@ -300,37 +333,38 @@ FACTORY_FUND = funding_case('Foundry_breakeven_also_applies_to_terminalROC_joint
 assert LIQ['input_files']['active_case']['sha256'] == hashlib.sha256((THESIS/'root/active_case.json').read_bytes()).hexdigest()
 
 # 1. Recommendation and three investment arguments.
-page(1,'Intel: Growing Through Share Loss','Conditional LONG at $40 or below | $82.47 December 2030 target','')
-para('NASDAQ: INTC | Reference: $56.28 at the November 6, 2026 close | Core return at this quote: 9.6% per year',38,122,924,12,16,color=MUTED)
-text(260,159,'Investment Thesis',17,'SansB',align='center')
+page(1,'Intel: Server Growth Drives the Recovery','LONG at $56.28 | $82.47 December 2030 target | Modest conviction','')
+rect(38,115,924,34,PALE)
+para('<b>46.5% potential price appreciation, or 9.6% a year.</b> I favor the operating recovery, with limited valuation cushion at this price.',48,123,904,12.8,17)
+text(260,159,'Why the Business Can Improve',17,'SansB',align='center')
 line(179,179,341,179,INK,1)
-text(738,159,'What Drives the Forecast?',17,'SansB',align='center')
+text(738,159,'What My Forecast Requires',17,'SansB',align='center')
 line(623,179,853,179,INK,1)
 claims=[
- ("Market expansion can absorb Intel's loss of CPU shipment share",
-  '<b>40% industry growth offsets a decline from 50% to 42% share.</b> Intel units still rise 17.6%. The $31.74B revenue forecast also requires 21.9% higher annual ASP.'),
- ('Xeon volume and richer configurations drive sales above consensus',
-  '<b>25% unit growth and 8% ASP growth in 2028</b> lift company sales to $90.01B, versus $83.72B consensus. Cloud deployments support adoption; quantities remain a forecast.'),
- ('Factory recovery increases the profit Intel retains from product sales',
-  '<b>Foundry and added packaging contribute $7.73B of EBIT growth.</b> That is 31.5% of the 2027-30 increase, with $124.5B of capex over the same period.')]
+ ("Intel can sell more server chips even as its market share falls",
+  '<b>2027 units rise 17.6%:</b> industry shipments grow 40% while Intel share falls from 50% to 42%. The $31.74B CPU forecast also needs 21.9% higher annual average selling price (ASP).'),
+ ('Newer Xeon chips can lift Intel\'s average selling price',
+  '<b>25% unit growth and 8% ASP growth in 2028</b> lift company sales to $90.01B, versus $83.72B consensus. Cloud adoption supports demand; these growth rates are my assumptions.'),
+ ('Smaller factory losses can turn more profit into cash',
+  '<b>Factory recovery and added packaging lift operating profit by $7.73B.</b> That is 31.5% of forecast profit growth in 2027-30, while capital spending totals $124.5B.')]
 for i,(claim,argument) in enumerate(claims):
     y=198+i*111
     pth=c.beginPath();pth.moveTo(38,H-y);pth.lineTo(437,H-y);pth.lineTo(469,H-y-46);pth.lineTo(437,H-y-92);pth.lineTo(38,H-y-92);pth.close()
     c.setFillColor(ACCENT);c.drawPath(pth,fill=1,stroke=0)
     text(69,y+20,str(i+1),45,'Sans',WHITE,align='center')
     para(claim,104,y+17,326,15.2,20,WHITE,'SansB')
-    rect(495,y,467,92,HexColor('#F2F2F2'));outline(495,y,467,92,INK,(5,3))
+    rect(495,y,467,92,HexColor('#F2F2F2'))
     para(argument,512,y+12,433,14.1,19)
 rect(38,539,924,28,ACCENT)
-text(500,544,'These drivers put 2028 revenue 7.5% above consensus',16,'SansB',WHITE,align='center')
+text(500,544,'My forecast: 2028 revenue 7.5% above analyst consensus',16,'SansB',WHITE,align='center')
 table(['Company revenue ($B)','My forecast','Consensus','Difference'],[
  ['2027E','72.42','69.27','+4.6%'],['2028E','90.01','83.72','+7.5%']
 ],579,[369,185,185,185],row_h=29,size=13,highlights=(1,))
-foot('Sources: '+link('November 6 quote',URL['fresh_quote'])+'; '+link('Intel Q3 filing',URL['q3'])+'; '+link('TrendForce',URL['trendforce'])+'; '+link('S&P Global via Simply Wall St',URL['sp_forecast'])+'; analyst model. No new position at $56.28. A $40 entry clears my 12% return hurdle in the joint stress on page 7; it is not a forecast of a price decline. Values remain conditional on delivery. Returns exclude dividends.')
+foot('NASDAQ: INTC. Sources: '+link('November 6, 2026 regular-session close',URL['fresh_quote'])+'; '+link('Intel Q3 filing',URL['q3'])+'; '+link('TrendForce',URL['trendforce'])+'; '+link('S&P Global via Simply Wall St',URL['sp_forecast'])+'; author estimates. Returns run from November 6, 2026 to December 31, 2030 and exclude dividends. The same operating forecast gives 6.7% annually at the higher discount rate. Pages 7-9 show valuation and downside; page 10 states the reasons to change the call.')
 c.showPage()
 
 # 3. Business and consensus.
-page(2,'Business Overview','My 2028 sales forecast is $6.3B above consensus','')
+page(2,'Business and Expectations','The disagreement is how much growth becomes earnings and cash','')
 section('Products sell chips; Foundry supplies manufacturing and packaging',38,124,924)
 for x,w,title,body in [
  (48,258,'INTEL PRODUCTS','Xeon server CPUs and client CPUs<br/>Custom silicon and network products'),
@@ -340,34 +374,34 @@ for x,w,title,body in [
     para(body,x+5,195,w-10,12.5,17)
 text(336,185,'+',27,'SansB',align='center');arrow(633,202,683,202,INK)
 text(494,240,'Internal manufacturing revenue is eliminated from consolidated sales',11,'SansI',MUTED,align='center')
-section('CPU sales contribute 60% of revenue growth ($B)',38,270,467)
+section('Server CPUs drive 60% of revenue growth ($B)',38,270,467)
 section('Forecast versus published consensus ($B)',528,270,434)
-legend([('Server CPU',ACCENT),('Client CPU',BLUE2),('Other',GRAY)],71,309,141)
+legend([('Server CPU',ACCENT),('Client products',BLUE2),('Other',GRAY)],71,309,141)
 yy=grid(83,352,384,185,130,[0,40,80,120])
 for i,y in enumerate([2027,2028,2030]):
     r=ROWS[y]; vals=[r['CPU_revenue_B'],r['CCPG_revenue_B'],r['consolidated_revenue_B']-r['CPU_revenue_B']-r['CCPG_revenue_B']];x=112+i*126;cum=0
     for v,col in zip(vals,[ACCENT,BLUE2,GRAY]):
         rect(x,yy(cum+v),53,yy(cum)-yy(cum+v),col)
-        text(x+26.5,(yy(cum+v)+yy(cum))/2-5,f'{v:.1f}',12,'FinanceB',WHITE,align='center');cum+=v
-    text(x+26.5,yy(cum)-19,f'{cum:.2f}',12.5,'FinanceB',align='center');text(x+26.5,546,str(y)+'E',12,align='center')
+        text(x+26.5,(yy(cum+v)+yy(cum))/2-5,f'{v:.1f}',12,'SansB',WHITE,align='center');cum+=v
+    text(x+26.5,yy(cum)-19,f'{cum:.2f}',12.5,'SansB',align='center');text(x+26.5,546,str(y)+'E',12,align='center')
 table(['Company revenue','2027E','2028E'],[
  ['My forecast','72.42','90.01'],['S&P Global consensus','69.27','83.72'],['Difference ($B)','+3.16','+6.30'],['Difference (%)','+4.6%','+7.5%']
 ],310,[234,100,100],x=528,row_h=37,size=12.3,highlights=(0,3))
 outline(864,451,94,36)
-bullet('<b>CPU sales add $28.33B</b> of the $47.33B increase in company revenue from 2027 to 2030.',48,585,447,13.5)
-bullet('<b>Products supply 94%</b> of modeled 2027 external sales. The case does not need a new high-volume external wafer win.',48,628,447,13.5)
-bullet('<b>The measurable disagreement is sales.</b> I have not established a comparable consensus forecast for CPU shipment share or parent cash.',538,496,414,14)
-bullet('Higher product profit must survive <b>factory losses and capital spending</b> before it reaches shareholders.',538,581,414,14)
-foot('Sources: '+link('Intel segment definitions and eliminations',URL['q3'])+'; '+link('S&P Global series via Simply Wall St, November 6',URL['sp_forecast'])+'; analyst model. Other includes other DCAI, net Other, legacy external Foundry and gross new packaging. Existing external business and $7B of gross 2030 packaging revenue remain in the case.')
+bullet('<b>Server CPU sales add $28.33B</b> of the $47.33B increase in company revenue from 2027 to 2030.',48,585,447,13.5)
+bullet('<b>Products make up 94% of my 2027 sales forecast.</b> No major new external wafer customer is needed.',48,628,447,13.5)
+bullet('<b>2027 adjusted EPS: about $2.50 in my model versus $1.80 published consensus.</b> My proxy uses 11% tax and 5.51B shares; analyst adjustments may differ. Stock compensation still costs shareholders in the cash model.',538,496,414,12.6)
+bullet('<b>Analysts already expect cash recovery.</b> Published free cash flow rises from -$4.16B in 2027 to +$4.07B in 2028. Its definition differs from my parent-cash measure; I cannot claim a matched cash-flow beat.',538,592,414,12.6)
+foot('Sources: '+link('Intel segment definitions',URL['q3'])+'; '+link('S&P via Simply Wall St',URL['sp_forecast'])+' (revenue snapshot Nov. 6; cash snapshot Nov. 8); '+link('S&P adjusted EPS via StockAnalysis',URL['consensus'])+' (updated Nov. 5); analyst estimates. Other sales include other DCAI, net Other, legacy external Foundry and new packaging. EPS is a presentation proxy, not guidance or a complete GAAP forecast. Detailed accounting and refreshed consensus are in defense note 6.')
 c.showPage()
 
 # 4. Shipment and market-size requirements.
-page(3,'Thesis 1: A Larger Server CPU Market','Losing eight share points can still mean selling more processors','')
+page(3,'Thesis 1: A Larger Server CPU Market','2027 can grow through share loss; later years need losses to slow','')
 section('1. Market growth can outweigh falling unit share',38,123,470)
 section('2. Volume alone does not reach the sales forecast',532,123,430)
 yy=grid(79,191,400,173,150,[0,50,100,150]);xs=[98,200,302,404]
 for i,((lo,hi),col,label) in enumerate(zip([(0,100),(100,140),(117.6,140),(0,117.6)],[GRAY,BLUE2,RED,ACCENT],['100','+40.0','-22.4','117.6'])):
-    rect(xs[i],yy(hi),48,yy(lo)-yy(hi),col);text(xs[i]+24,yy(hi)-18,label,13,'FinanceB',col,align='center')
+    rect(xs[i],yy(hi),48,yy(lo)-yy(hi),col);text(xs[i]+24,yy(hi)-18,label,13,'SansB',col,align='center')
     if i<3:line(xs[i]+48,yy([100,140,117.6][i]),xs[i+1],yy([100,140,117.6][i]),GRAY,.7,[3,3])
     para(['2026 Intel','Market<br/>growth','Share<br/>50% to 42%','2027 Intel'][i],xs[i]-16,376,80,11,14,align=1)
 text(87,159,'Shipment index: Intel 2026 = 100',11,color=MUTED)
@@ -376,87 +410,81 @@ ry=grid(572,191,358,173,35,[0,10,20,30]);rx=[585,680,775,870]
 vals=[BASE_CPU,unit_sales-BASE_CPU,mix_increment,ROWS[2027]['CPU_revenue_B']];cum=0
 for i,v in enumerate(vals):
     start=0 if i in (0,3) else cum;end=v if i in (0,3) else cum+v
-    rect(rx[i],ry(end),46,ry(start)-ry(end),[GRAY,BLUE2,ACCENT,INK][i]);text(rx[i]+23,ry(end)-18,('+' if i in (1,2) else '')+f'{v:.2f}',13,'FinanceB',align='center')
+    rect(rx[i],ry(end),46,ry(start)-ry(end),[GRAY,BLUE2,ACCENT,INK][i]);text(rx[i]+23,ry(end)-18,('+' if i in (1,2) else '')+f'{v:.2f}',13,'SansB',align='center')
     if i<3:cum=end;line(rx[i]+46,ry(cum),rx[i]+95,ry(cum),GRAY,.7,[3,3])
     para(['2026E CPU<br/>revenue','Unit<br/>growth','Required<br/>ASP / mix','2027E CPU<br/>revenue'][i],rx[i]-18,376,82,11,14,align=1)
 text(579,159,'CPU revenue bridge ($B)',11,color=MUTED)
 outline(764,ry(31.739)-24,68,ry(unit_sales)-ry(31.739)+32)
-bullet('<b>1.40 x 42% / 50% - 1 = 17.6% unit growth.</b> The industry forecast can absorb an eight-point decline in Intel shipment share.',48,429,450,13.5)
-bullet('<b>Annual ASP / mix must rise 21.9%.</b> At 30% industry shipment growth, the same revenue target needs 31.3% ASP growth.',542,429,410,13.5)
-section('Slower market growth puts more pressure on price and mix',38,507,924)
+bullet('<b>1.40 x 42% / 50% - 1 = 17.6% unit growth.</b> Even with eight points of share loss, Intel would sell more chips in this scenario.',48,429,450,13.5)
+bullet('<b>Average selling price must rise 21.9%, including mix.</b> If industry shipments grow only 30%, the same sales target needs 31.3% higher average selling prices, including mix.',542,429,410,13.5)
+section('By 2030, lower share requires much stronger price and mix',38,507,924)
 required=[]
 for g in [.2,.3,.4,.5]:
     units=(1+g)*.42/.50-1;asp=ROWS[2027]['CPU_revenue_B']/BASE_CPU/(1+units)-1
     required.append((g,units,asp))
-table(['Industry shipment growth','20%','30%','40%','50%'],[
- ['Implied Intel unit growth',*[f'{u:.1%}' for _,u,_ in required]],
- ['ASP growth needed for $31.74B sales',*[f'{a:.1%}' for _,_,a in required]]
+table(['Intel shipment share in 2030',*[f"{r['2030_shipment_share']:.0%}" for r in SHARE_HURDLES]],[
+ ['Annual ASP growth needed for $60.07B sales',*[f"{r['required_annual_ASP_growth_2028to2030']:.1%}" for r in SHARE_HURDLES]],
+ ['CPU sales at 5% annual ASP growth ($B)',*[f"{ROWS[2027]['CPU_revenue_B']*1.30*1.20*1.10*r['2030_shipment_share']/.42*1.05**3:.2f}" for r in SHARE_HURDLES]],
 ],544,[420,126,126,126,126],row_h=32,size=12.5,highlights=(1,))
-outline(710,544,126,93)
-para('<b>Counterexample: 10% ASP growth, same unit path.</b> 2027 company sales fall to $69.33B, essentially consensus. Carrying that lower base through unchanged 2028 growth gives $85.84B, only 2.5% above consensus.',48,642,904,12.6,17)
-foot('Source: '+link('TrendForce October 22 outlook',URL['trendforce'])+'; analyst calculations. Industry growth and shares are rounded forecasts. 2026 CPU revenue base: $22.14406B. The shipment bridge checks the quarterly sales forecast rather than independently producing it. ASP includes mix; share is measured in shipments.')
+outline(836,544,126,93)
+para('<b>The later forecast needs share losses to slow.</b> At 33% shipment share and 5% annual ASP growth, 2030 CPU sales reach $49.54B, versus $60.07B in my forecast. Market growth alone does not close that gap.',48,642,904,12.6,17)
+foot('Source: '+link('TrendForce October 22 outlook',URL['trendforce'])+'; analyst calculations. Lower table starts at $31.74B CPU sales and 42% shipment share in 2027, then assumes industry unit growth of 30% / 20% / 10% in 2028-30. That later market path is a diagnostic assumption, not a published forecast. ASP includes mix. The full share-loss scenario and original 2027 sensitivity are in defense note 15.')
 c.showPage()
 
-# 4. Market size and duration.
-page(4,'Thesis 1: How Much Share Is Required?','The $60B CPU forecast needs 40% dollar share in a $150B market','')
-section('Required 2030 CPU revenue share',38,123,461)
-section('Vendor forecasts point to a larger CPU market',523,123,439)
-xx=lambda v:86+(v-120)/100*372;yy=grid(86,203,372,212,55,[20,30,40,50],minimum=20)
-for rev,col in [(ROWS[2030]['CPU_revenue_B'],ACCENT),(49.87783483684855,GRAY)]:
-    pts=[(xx(t),yy(rev/t*100)) for t in [120,150,180,220]]
-    for a,b in zip(pts,pts[1:]):line(*a,*b,col,2.2)
-    for i,((x,y),t) in enumerate(zip(pts,[120,150,180,220])):
-        dot(x,y,4,col)
-        label_x=x+15 if i==0 and col==GRAY else x-13 if i==3 and col==GRAY else x
-        label_y=y-21 if col==ACCENT else y+7 if i==3 else y+15
-        text(label_x,label_y,f'{rev/t:.1%}',12.5,'SansB',col,align='left' if i==0 and col==GRAY else 'right' if i==3 and col==GRAY else 'center')
-legend([('$60.07B forecast',ACCENT),('$49.88B lower case',GRAY)],71,164,220)
-for t in [120,150,180,220]:text(xx(t),428,f'${t}B',12,align='center')
-text(274,453,'Assumed server-CPU market in 2030',12,color=MUTED,align='center')
-outline(xx(150)-30,yy(40.0473)-26,60,43)
-bullet('<b>Different vendor estimates use different dates.</b> AMD describes about $220B in 2030. Intel describes more than $200B over five years from October 2026, approximately 2031.',533,166,419,14)
-bullet('<b>TAM arithmetic does not establish Intel capture.</b> At $150B, Intel needs 40.0% of CPU revenue. A $120B market raises that requirement to 50.1%.',533,274,419,14)
-bullet('<b>Dollar share can exceed unit share</b> if Intel sells richer packages. The ASP premium must be earned; captive Arm treatment in vendor estimates remains unclear.',533,382,419,14)
-section('The model carries CPU growth beyond 2030',38,495,924)
-yg=grid(82,555,409,86,12,[0,6,12]);xg=lambda y:112+(y-2031)/9*366
-points=[]
-for y in range(2031,2041):points.append((xg(y),yg((ROWS[y]['CPU_revenue_B']/ROWS[y-1]['CPU_revenue_B']-1)*100)))
-for a,b in zip(points,points[1:]):line(*a,*b,ACCENT,2)
-for i in [0,4,9]:
-    x,y=points[i];dot(x,y,3.5);g=(ROWS[2031+i]['CPU_revenue_B']/ROWS[2030+i]['CPU_revenue_B']-1)*100
-    text(x,y-18,f'{g:.2f}%',11,'SansB',ACCENT,align='center')
-for y in [2031,2035,2040]:text(xg(y),649,str(y),11,align='center')
-para('<b>$60.07B to $108.03B of CPU sales in 2030-40.</b> Annual growth fades from 10.16% to 3.00%, a 6.0% CAGR. With 92.9% of operating value coming after 2030, sustained profitability matters more than the near-term ramp alone.',533,540,419,14,19)
-foot('Sources: '+link('AMD Q3 prepared remarks, p.3',URL['amd_cpu'])+'; '+link('Intel Q3 prepared remarks',URL['q3remarks'])+'; analyst forecast. Market sizes are scenarios, not observed TAM. Whole-server spending and GPUs are excluded. Revenue share = unit share x Intel ASP / market ASP. Long-run growth and required shares are assumptions.')
+# 4. Comparable-company valuation.
+page(4,'Valuation Compared with Peers','Intel costs more than AMD relative to expected 2027 earnings','')
+table(['Company','Economic reference','TTM EV / sales','TTM EV / (EBIT + D&A)','FY2027 adj. P/E'],PEER_ROWS,126,[92,262,145,221,204],row_h=32,size=12,highlights=(0,),alignments=[0,0,2,2,2])
+para('November 6 closes; trailing periods end September 2026. EV adds book NCI and financial debt, deducts identified cash / marketables, and excludes leases. EBIT + D&A is a reported operating proxy, not adjusted EBITDA; IFRS lease accounting remains different. ASX is excluded pending share / accounting alignment; UMC forward data are stale.',42,388,916,10.5,13.5,color=MUTED)
+section('Share price / expected 2027 adjusted earnings',38,439,461)
+section('Intel must keep spending on its factories',523,439,439)
+bar_x, bar_w = 186, 248
+for i,(label,value,color) in enumerate([
+    ('Intel at $56.28',PRODUCTS['INTC']['derived_valuation']['price_FY2027_adjusted_EPS'],ACCENT),
+    ('AMD at $449.04',PRODUCTS['AMD']['derived_valuation']['price_FY2027_adjusted_EPS'],GRAY),
+]):
+    y=491+i*47
+    text(48,y+3,label,12,'SansB')
+    rect(bar_x,y,bar_w*value/35,20,color)
+    text(bar_x+bar_w*value/35+8,y+3,f'{value:.1f}x',12,'SansB',color)
+text(48,594,'Intel carries a 22.8% forward P/E premium',13,'SansB',ACCENT)
+para("Pricing Intel at AMD's earnings multiple gives <b>$45.82</b>. That is a comparison using analyst forecasts, not my estimate of Intel's value.",48,618,441,12,16)
+text(536,477,'Cash capital spending / sales, past 12 months',12,'SansB')
+for i,(ticker,color) in enumerate([('INTC',ACCENT),('AMD',GRAY)]):
+    v=PRODUCTS[ticker]['derived_TTM']['cash_capex_revenue_pct']; y=503+i*31
+    text(536,y+3,'Intel' if ticker=='INTC' else 'AMD',12,'SansB')
+    rect(596,y,288*v/30,18,color)
+    text(596+288*v/30+8,y+2,f'{v:.1f}%',12,'SansB',color)
+para("<b>EBITDA does not deduct spending on factories.</b> Intel must fund its factories; AMD pays suppliers to manufacture chips. AMD's 2027 earnings also assume much faster growth. I use the cash-flow model to judge Intel's value.",536,574,413,12,16)
+foot('Primary filings: '+PEER_FILINGS+'. Adjusted 2027 forecasts: '+PEER_FORECASTS+' (S&P Global via StockAnalysis; accessed November 8). TSM/UMC ADR and FX adjustments use issuer ratios and Nov. 6 TWD/USD 32.768. GFS deducts current/noncurrent marketables; UMC uses approximate cash-only EV. Detailed inputs, exclusions and market-size analysis are in the defense notes.')
 c.showPage()
 
 # 5. Actual momentum and a testable forecast ramp.
-page(5,'Thesis 2: Underwriting the Xeon Ramp','Retaining the modeled Q4 mix preserves most of the sales upside','')
+page(5,'Thesis 2: Higher-End Xeon Sales Must Last','My forecast depends on higher-end Xeon sales lasting beyond Q4','')
 section('CPU sales: derived actuals and my quarterly forecast ($B)',38,123,575)
-section('Why I expect mix to persist',637,123,325)
-legend([('DCAI less Other',GRAY),('Forecast',ACCENT)],77,162,249)
+section('Why the stronger mix could last',637,123,325)
+legend([('Derived CPU sales',GRAY),('Forecast',ACCENT)],77,162,249)
 yy=grid(79,215,510,188,10,[0,2,4,6,8,10])
 qvals=[4.117,5.311,5.918,CPU_CHECK['owned_Q4']['CPU_B']]+[q['CPU_revenue_B'] for q in CPU_CHECK['quarterly_2027']]
 for i,v in enumerate(qvals):
-    x=92+i*63;col=GRAY if i<3 else BLUE2 if i==3 else ACCENT
+    x=92+i*63;col=GRAY if i<3 else ACCENT
     rect(x,yy(v),37,yy(0)-yy(v),col)
     text(x+18.5,yy(v)-18,f'{v:.2f}',11.5,'SansB',col,align='center')
     text(x+18.5,416,'Q'+str(i%4+1),11,align='center')
 text(205,437,'2026',12,'SansB',align='center');text(457,437,'2027E',12,'SansB',align='center')
 line(267,201,267,411,RED,1,[4,3]);text(276,187,'Forecast begins',10.5,'SansB',RED)
-para('<b>Q4 is an allocation, not CPU guidance.</b> The $6.81B estimate assumes DCAI +17% and Other DCAI +25% sequentially. Intel guided DCAI to mid-teens growth, with purpose-built silicon growing faster.',48,468,555,12.8,17.5)
+para('<b>Q4 CPU sales are my estimate, not company guidance.</b> The $6.81B estimate assumes DCAI +17% and Other DCAI +25% sequentially. Intel guided DCAI to mid-teens growth, with purpose-built silicon growing faster.',48,468,555,12.8,17.5)
 bullet('<b>The transition is visible.</b> Q3 server ASP rose 54% and units 10% year over year. Premium mix drove most of the ASP increase; Granite Rapids is now Intel\'s largest server family.',647,164,305,13.1)
 bullet('<b>Customers have committed.</b> Intel reported signed long-term DCAI agreements, including Google. They support demand persistence; quantities and net-price floors are undisclosed.',647,287,305,13.1)
 bullet('<b>Flat estimated Q4 ASP in 2027:</b> company sales are $71.17B in 2027 and $88.32B in 2028, still 5.5% above 2028 consensus. The 2028 unit and ASP assumptions stay unchanged.',647,410,305,13.1)
 section('A first-half miss makes the required second-half ramp much steeper',38,550,924)
-table(['2027 H1 outcome','H1 CPU sales ($B)','H2 needed for $31.74B','Required H2 / H1'],[
+table(['2027 H1 outcome','H1 CPU sales ($B)','H2 needed for $31.74B','H2 growth vs. H1'],[
  ['My forecast','14.11','17.63','+25.0%'],['5% below forecast','13.40','18.34','+36.8%']
 ],582,[300,208,208,208],row_h=29,size=12.3,highlights=(1,))
-foot('Sources: '+link('Intel Q1',URL['q1'])+' / '+link('Q2',URL['q2'])+' / '+link('Q3 filings',URL['q3'])+'; '+link('Q1 agreements, p.4',URL['q1remarks'])+'; '+link('Q3 product mix and guidance',URL['q3remarks'])+'. CPU residuals inherit rounded Other DCAI; quarterly/YTD totals differ by $14M. Q4 is estimated. Flat-ASP control holds Q4 ASP through 2027 with the same unit path, then applies +25% units / +8% ASP in 2028. Core 2027 growth includes $5.10B of exit carryover and $4.49B of further ramp; no price floor is established.')
+foot('Sources: '+link('Intel Q1',URL['q1'])+' / '+link('Q2',URL['q2'])+' / '+link('Q3 filings',URL['q3'])+'; '+link('Q1 agreements, p.4',URL['q1remarks'])+'; '+link('Q3 product mix and guidance',URL['q3remarks'])+'. CPU sales = Data Center and AI (DCAI) revenue less rounded Other DCAI; quarterly/YTD totals differ by $14M. Q4 is estimated. Flat-ASP scenario holds Q4 ASP through 2027 with the same unit path, then +25% units / +8% ASP in 2028. Core 2027 growth includes $5.10B of exit carryover and $4.49B of further ramp; no price floor is established.')
 c.showPage()
 
 # 6. Distinguish reported improvement from the required factory recovery.
-page(6,'Thesis 3: Factory Recovery Has a Hurdle','A two-year delay lowers the target to $79.59; breakeven alone gives $75.32','')
+page(6,'Thesis 3: Factory Losses Must Shrink','A two-year delay lowers the 2030 estimate to $79.59; breakeven gives $75.32','')
 section('Quarterly Foundry operating loss ($B)',38,123,449)
 section('What drove the Q3 year-over-year improvement?',511,123,451)
 yy=grid(80,193,379,206,3,[0,1,2,3])
@@ -475,65 +503,79 @@ para('<b>Management reports lower node costs:</b> Intel 3 costs down about 15% a
 section('Foundry paths | 2030 target at 10.625%',38,497,487)
 section('Packaging margins alone add little',549,497,413)
 fc=FACTORY_CHECK['cases']['0.10625']
-table(['Foundry path','EBIT ($B)','Target'],[
- ['Owned forecast','2.50',f"${fc['owned_base']['Dec2030_target_USD']:.2f}"],
+table(['Foundry path','2030 EBIT ($B)','Target'],[
+ ['My forecast','2.50',f"${fc['owned_base']['Dec2030_target_USD']:.2f}"],
  ['Recovery two years late','(0.75)',f"${fc['two_year_delay']['Dec2030_target_USD']:.2f}"],
  ['Breakeven; no later profit','0.00',f"${fc['breakeven_only']['Dec2030_target_USD']:.2f}"]
 ],531,[287,100,100],row_h=28,size=10.8,highlights=(0,))
 pack_controls = PACK_CHECK['results']['0.10625']
 table(['Program operating margin','2030 target'],[
- ['20% control',f"${pack_controls['rounded_ASE_ATM_Q3_margin20pct_control']['Dec2030_target_USD']:.2f}"],
- ['Owned: 25%, then 27%','$82.47'],
- ['30% control',f"${pack_controls['Intel_attributed_aspiration30pct_control']['Dec2030_target_USD']:.2f}"]
+ ['20% margin',f"${pack_controls['rounded_ASE_ATM_Q3_margin20pct_control']['Dec2030_target_USD']:.2f}"],
+ ['Forecast: 25% to 27%','$82.47'],
+ ['30% margin',f"${pack_controls['Intel_attributed_aspiration30pct_control']['Dec2030_target_USD']:.2f}"]
 ],531,[281,132],x=549,row_h=28,size=10.8,highlights=(1,))
-para('ASE reported 20% assembly/test/material operating margin; its mix differs from Intel. The 30% packaging control gives <b>9.8% annual return</b>, or 6.8% at the higher discount rate.',48,647,904,11.5,14)
-foot('Sources: '+link('Intel Q2',URL['q2'])+' / '+link('Q3',URL['q3'])+'; '+link('ASE Q3 results',URL['ase'])+'; analyst scenarios. Values use 10.625% unless stated. Factory stresses hold packaging fixed. Packaging controls change total program margins from 2030 onward, including embedded profit; output and capital stay fixed. Peer margins do not validate Intel fees or scale. $7B sales and factory recovery remain forecasts.')
+para('ASE reported 20% assembly/test/material operating margin; its mix differs from Intel. A 30% packaging margin gives <b>9.8% annual return</b>, or 6.8% at the higher discount rate.',48,647,904,11.5,14)
+foot('Sources: '+link('Intel Q2',URL['q2'])+' / '+link('Q3',URL['q3'])+'; '+link('ASE Q3 results',URL['ase'])+'; analyst scenarios. Values use 10.625% unless stated. Factory stresses hold packaging fixed. Base margin: 25% in 2030, 26% in 2031, 27% thereafter. Packaging scenarios change total margins from 2030, including embedded profit; output and capital stay fixed. Peer margins do not validate Intel fees or scale. $7B sales and factory recovery remain forecasts.')
 c.showPage()
 
-# 7. Price discipline and an independently framed exit cash check.
-page(7,'Valuation: Require a Better Entry','At $56.28, core return is 9.6%; the higher-rate case returns 6.7%','')
+# 7. Valuation at the quoted price, with funded downside cases.
+page(7,'Valuation: $82.47 by December 2030','The long depends on earnings and cash growth; the initial valuation cushion is limited','')
 v26,v30=M['values']['2026'],M['values']['2030']
-section('Adjusted present value ($B, except per share)',38,123,533)
-section('Annual returns at $40 under weaker outcomes',595,123,367)
-table(['Value component','Dec. 2026','Dec. 2030'],[
- ['Explicit operating cash value',f'{v26["explicit_operating_PV_B"]:.2f}',f'{v30["explicit_operating_PV_B"]:.2f}'],['Terminal operating cash value',f'{v26["terminal_operating_PV_B"]:.2f}',f'{v30["terminal_operating_PV_B"]:.2f}'],['Financing tax benefits',f'{v26["financing_shield_PV_B"]:.2f}',f'{v30["financing_shield_PV_B"]:.2f}'],['Net assets and commitments',f'{v26["equity_B"]-v26["total_operating_value_B"]-v26["financing_shield_PV_B"]:.2f}',f'{v30["equity_B"]-v30["total_operating_value_B"]-v30["financing_shield_PV_B"]:.2f}'],['Equity value',f'{v26["equity_B"]:.2f}',f'{v30["equity_B"]:.2f}'],['Per share','$56.14','$82.47']
-],160,[303,115,115],row_h=31,size=11.2,highlights=(4,5))
-table(['Scenario','2030 target','Return'],[
- ['Higher-rate core','$73.56','15.8%'],
- ['Selected joint stress','$64.74','12.3%'],
- ['Joint + CPU delay',f"${COMBINED_FUNDED['funded_target_USD']:.2f}",f"{COMBINED_FUNDED['funded_annual_return_at40']:.1%}"],
- ['Joint + CPU + capital',f"${COMBINED_CAPITAL['funded_target_USD']:.2f}",f"{COMBINED_CAPITAL['funded_annual_return_at40']:.1%}"],
- ['Separate adverse bundle','$38.13','(1.1%)'],
-],160,[197,85,85],x=595,row_h=31,size=10.5,highlights=(1,))
-para('<b>$40 is an entry condition, not a downside floor.</b> Rebuild sales, cash and the remaining horizon after material news. The selected stress retains the faster CPU path; weaker operations can miss my return requirement.',605,363,347,12.6,17)
-para('<b>Use both risk methods.</b> The 10.625% rate uses 4.94% Treasury + 1.5 beta x 3.79% ERP. At 11.555%, December 2026 value falls to $48.56. Equity holdings and outstanding commitments are already in the net-asset bridge.',48,396,513,12.8,17.3)
-section('Require 15% in the higher-rate core and 12% in the selected joint stress',38,489,924)
 funded_joint=next(r for r in FACTORY_FUND['target_effects'] if r['asset_rate']==.11555 and r['terminal_ROC']==.15)['funded_Dec2030_target_USD']
-table(['Required annual return','Core $82.47 target','Higher-rate $73.56','Joint stress $64.74'],[
- [f'{h:.0%}',*[f'${target/(1+h)**RETURN_YEARS:.2f}' for target in [v30['price_USD'],73.56082736404235,funded_joint]]] for h in [.1,.12,.15]
-],526,[300,208,208,208],row_h=31,size=12,highlights=(1,))
-outline(546,617,208,31);outline(754,586,208,31)
-foot('Sources: analyst model; '+link('November 6 quote',URL['fresh_quote'])+'; '+link('NYU ERP data',URL['erp_monthly'])+'. Entry = target / (1 + hurdle)^4.1506; hurdles are my judgments. Joint stress uses Foundry breakeven, 15% return on modeled net investment from 2041 and 11.555% rate. Added CPU delay persists; added capital case changes 2031-40 sales/net-investment from 0.80 to 0.60, with separate packaging investment unchanged. First four rows include 8% revolver costs where needed; access is assumed, fees unmodeled. Planning value and quote differ by 55 days.')
+decision_core=DEFENSE_CASH['core']['funded_target_USD']
+decision_joint=DEFENSE_CASH['selected_joint']['funded_target_USD']
+core_limit=decision_core/1.15**RETURN_YEARS
+joint_limit=decision_joint/1.12**RETURN_YEARS
+required_core=REFERENCE*1.15**RETURN_YEARS
+required_joint=REFERENCE*1.12**RETURN_YEARS
+section('Cash-flow valuation ($B, except per share)',38,123,533)
+section('Annualized returns from $56.28',595,123,367)
+table(['Value component','Dec. 2026','Dec. 2030'],[
+ ['Value of operating cash through 2040',f'{v26["explicit_operating_PV_B"]:.2f}',f'{v30["explicit_operating_PV_B"]:.2f}'],
+ ['Value of operating cash from 2041',f'{v26["terminal_operating_PV_B"]:.2f}',f'{v30["terminal_operating_PV_B"]:.2f}'],
+ ['Tax benefits from financing',f'{v26["financing_shield_PV_B"]:.2f}',f'{v30["financing_shield_PV_B"]:.2f}'],
+ ['Net assets and commitments',f'{v26["equity_B"]-v26["total_operating_value_B"]-v26["financing_shield_PV_B"]:.2f}',f'{v30["equity_B"]-v30["total_operating_value_B"]-v30["financing_shield_PV_B"]:.2f}'],
+ ['Equity value',f'{v26["equity_B"]:.2f}',f'{v30["equity_B"]:.2f}'],['Per share','$56.14','$82.47']
+],160,[303,115,115],row_h=31,size=12,highlights=(4,5))
+table(['Scenario','2030 target','Annual %'],[
+ ['Main forecast','$82.47','9.6%'],
+ ['Main, higher discount rate','$73.56','6.7%'],
+ ['Factory + investment stress','$64.74','3.4%'],
+ ['Stress + CPU delay',f"${COMBINED_FUNDED['funded_target_USD']:.2f}",f"{price_return(COMBINED_FUNDED['funded_target_USD']):.1%}"],
+ ['Stress + CPU + extra capital',f"${COMBINED_CAPITAL['funded_target_USD']:.2f}",f"{price_return(COMBINED_CAPITAL['funded_target_USD']):.1%}"],
+ ['Broader operating downside','$38.13','(9.0%)'],
+],160,[197,85,85],x=595,row_h=31,size=10.6,highlights=(0,))
+para('<b>The adverse cases matter.</b> Combined setbacks can erase the return or produce a loss. No probabilities are assigned to these scenarios.',605,392,347,12.4,16.5)
+para('<b>A higher discount rate reduces value.</b> At 11.555%, December 2026 value is $48.56 versus $56.14 at 10.625%. The operating forecast is unchanged.',48,396,513,12.8,17.3)
+section('What the target means for the recommendation',38,469,924)
+table(['Date','Price / value','Meaning'],[
+ ['November 6, 2026','$56.28','Reference price for the LONG recommendation'],
+ ['December 31, 2026','$56.14','Model planning value; little initial valuation cushion'],
+ ['December 31, 2030','$82.47','Forecast exit value; 46.5% appreciation over 4.15 years'],
+],506,[230,150,544],row_h=32,size=11.9,alignments=[0,2,0],highlights=(2,))
+para('<b>I accept a modest-return long on the preferred operating forecast.</b> The thesis requires server demand, richer product mix and factory recovery to produce cash. It does not establish a large present discount or an above-market expected return.',48,643,904,11.8,15.2)
+foot('Sources: author model; '+link('November 6 quote',URL['fresh_quote'])+'; '+link('NYU ERP data',URL['erp_monthly'])+'. Main operating rate: 10.625%; other displayed cases: 11.555%. Funded cases include 8% revolver costs where required; future access is assumed and fees are unmodeled. The broader downside is a separate adverse bundle. Planning value and quote differ by 55 days. APV values financing tax benefits separately; detailed assumptions are in the defense notes.')
 c.showPage()
 
 # 8. Scenario effects and their economic channels.
-page(8,'Downside Cases','A lower entry improves returns; it does not remove operating risk','')
-text(38,128,'Change from the investment case',11.5,'SansB');text(535,128,'December 2026 value / share',11.5,'SansB',align='center');text(823,128,'2030 target',10.5,'SansB',align='right');text(957,128,'Annual return',10.5,'SansB',align='right');line(38,151,962,151,INK,1)
+page(8,'What Could Go Wrong','Slower sales or factory recovery would lower the estimated share price','')
+text(38,128,'Change from the investment case',11.5,'SansB');text(535,128,'December 2026 value / share',11.5,'SansB',align='center');text(823,128,'2030 target',10.5,'SansB',align='right');text(957,117,'Annual return',10.5,'SansB',align='right');text(957,132,'from $56.28',10.5,'SansB',align='right');line(38,151,962,151,INK,1)
 delay=next(r for r in JOINT_CHECK['cases'] if r['case'].startswith('2027 ramp delayed') and r['rate']==.10625)
 joint=next(r for r in JOINT_CHECK['cases'] if r['case'].startswith('Foundry breakeven') and r['rate']==.11555 and r['terminal_ROC_assumption']==.15)
 scenarios=[('Investment case',56.14,82.47,'9.6%'),
  ('CPU ramp one quarter late; no catch-up',delay['planning_value_USD'],delay['target2030_USD'],f"{price_return(delay['target2030_USD']):.1%}"),
  ('Foundry breakeven; no later profit',51.30550520634877,75.32398954283198,'7.3%'),
- ('Alternative operating rate: 11.555%',48.56,73.56,'6.7%'),
- ('Foundry zero + 15% terminal return + rate',joint['planning_value_USD'],joint['target2030_USD'],f"{price_return(joint['target2030_USD']):.1%}"),
+ ('Higher discount rate: 11.555%',48.56,73.56,'6.7%'),
+ ('Shipment share falls to 33% by 2030',SHARE_VALUES['2026']['price_USD'],SHARE_VALUES['2030']['price_USD'],f"{price_return(SHARE_VALUES['2030']['price_USD']):.1%}"),
+ ('Factory breakeven; more investment; 11.555% rate',joint['planning_value_USD'],joint['target2030_USD'],f"{price_return(joint['target2030_USD']):.1%}"),
  ('One $3B packaging program absent',50.97,74.80,'7.1%'),
- ('Joint downside: slower case + 11.555%',25.22,38.13,'(9.0%)')]
+ ('Broader operating downside + 11.555% rate',25.22,38.13,'(9.0%)')]
 x0=361;px=lambda v:x0+328*v/65
 for i,(label,value,target,ret) in enumerate(scenarios):
-    y=165+i*37
-    if i==0:rect(38,y-3,924,33,PALE)
-    if i==6:line(38,y-6,962,y-6,INK,1)
-    text(46,y+7,label,10.8,'SansB' if i==0 else 'Sans');rect(x0,y+1,px(value)-x0,23,ACCENT if i==0 else RED if i==6 else BLUE2)
+    y=165+i*32.5
+    if i==0:rect(38,y-3,924,29.5,PALE)
+    if i==len(scenarios)-1:line(38,y-6,962,y-6,INK,1)
+    text(46,y+7,label,10.8,'SansB' if i==0 else 'Sans');rect(x0,y+1,px(value)-x0,23,ACCENT if i==0 else RED if i==len(scenarios)-1 else BLUE2)
     text(740,y+6,f'${value:.2f}',11,'SansB',align='right');text(823,y+6,f'${target:.2f}',11,align='right');text(957,y+6,ret,11,align='right')
 line(px(56.28),156,px(56.28),416,RED,1,[3,3]);text(px(56.28),427,'$56.28 reference quote',10,'SansB',RED,align='center')
 section('The operating results that would change my forecast',38,463,924)
@@ -542,12 +584,12 @@ table(['Risk','How it reaches shareholders','What I would monitor'],[
  ['<b>Factory / packaging</b>','Committed manufacturing costs limit flexibility; a missed program leaves capital underused.','2028 group EBIT of $24.59B; Foundry reaches $2.50B profit in 2030.'],
  ['<b>Duration / discount rate</b>','92.9% of operating value comes after 2030, magnifying the effect of a higher required return.','Revalue at both 10.625% and 11.555%; test slower long-run CPU growth.']
 ],501,[194,365,365],row_h=47,size=12,alignments=[0,0,0])
-foot('Source: analyst model; scenarios have no assigned probabilities. CPU delay, factory and joint stresses retain $124.5B near-term capex. Terminal return means return on modeled net investment; R&D remains expensed. Changes start in 2041. This table precedes incremental funding costs; pages 7 and 9 show the broader combined, funded stress. The joint downside is a separate adverse bundle. Packaging stress retains committed costs; scenario losses are not additive.')
+foot('Sources: '+link('Intel Q3 2026 10-Q',URL['q3'])+'; author estimates. Separate scenarios, not additive. The share-loss case keeps margins and $124.5B near-term capex; 2028-30 shares are 39% / 36% / 33%, industry growth 30% / 20% / 10%, and ASP growth 8% / 4% / 2%. Values precede extra borrowing costs; share-case quarterly funding is untested. Terminal-return stress starts in 2041. Share assumptions: defense note 15; funded stresses: pages 7 and 9.')
 c.showPage()
 
 # 9. Show how operating profit survives investment and reaches parent cash.
-page(9,'Cash Conversion: What Intel Must Deliver','$38.94B of EBIT becomes $19.45B of recurring operating cash','')
-section('2030 cash bridge | $B, before financing',38,123,585)
+page(9,'Turning Profit into Cash','$38.94B of operating profit leaves $19.45B after investment and other costs','')
+section('Where the 2030 operating profit goes ($B)',38,123,585)
 section('The cash recovery comes later',647,123,315)
 bridge=DEFENSE_CASH['core']['cash_bridge']['2030']
 norm=bridge['normalized_parent_operating_cash_B'];tax=bridge['ordinary_operating_tax_B'];invest=bridge['net_operating_investment_B'];leases=bridge['lease_and_minority_cash_B'];credits=bridge['net_finite_credits_B']
@@ -556,44 +598,41 @@ cy=grid(75,196,538,209,45,[0,15,30,45])
 for i,(label,lo,hi,col) in enumerate(cash_bars):
     x=85+i*76
     rect(x,cy(hi),42,cy(lo)-cy(hi),col)
-    value=hi-lo;text(x+21,cy(hi)-19,('-' if i in (1,2,3) else '+' if i==5 else '')+f'{value:.2f}',11.4,'FinanceB',col,align='center')
+    value=hi-lo;text(x+21,cy(hi)-19,('-' if i in (1,2,3) else '+' if i==5 else '')+f'{value:.2f}',11.4,'SansB',col,align='center')
     para(label,x-12,418,68,10.7,13.5,align=1)
     if i in (0,1,2):line(x+42,cy(lo if i else hi),x+76,cy(lo if i else hi),GRAY,.7,[3,3])
 table(['Parent cash ($B)','2027','2028','2030'],[
  ['Recurring','(12.24)','(2.42)','19.45'],['Finite net credits','2.12','6.17','3.61'],['With credits','(10.12)','3.75','23.06']
 ],163,[126,63,63,63],x=647,row_h=33,size=10.2,highlights=(0,))
-para('<b>Net investment includes working capital.</b> $30.00B capex - $21.81B depreciation + $3.16B working capital = $11.35B in 2030. Total 2027-30 physical capex is $124.5B.',48,470,565,12.8,17)
-bullet('<b>92.9% of operating value is after 2030.</b> The model then assumes $0.80 of incremental sales per dollar of net investment, with packaging modeled separately.',657,322,295,12.8)
-bullet('<b>Follow group cash, not just product margins.</b> More sales must cover factory costs and replacement investment. The capital stress on page 7 tests that dependence.',657,435,295,12.8)
+para('<b>Net investment includes the increase in working capital.</b> $30.00B capex - $21.81B depreciation + $3.16B added working capital = $11.35B in 2030. Total 2027-30 physical capex is $124.5B.',48,470,565,12.8,17)
+bullet('<b>92.9% of operating value is after 2030.</b> In 2031-40, the model assumes $0.80 of incremental sales per dollar of net investment, with packaging modeled separately.',657,322,295,12.8)
+bullet('<b>Supplier funding is included.</b> The working-capital allowance covers the disclosed substrate program, including about $3.3B due by end-2027. Exact payment timing and accounting remain undisclosed.',657,435,295,12.8)
 section('Financing the combined CPU delay and factory stress',38,554,924)
 bullet('<b>$2.65B peak draw; $126M interest at 8%.</b> The model draws in Q2-Q3 2028 and repays in Q4. Debt preserves the $20B buffer; it adds no net asset value.',48,594,445,12.5)
 bullet('<b>$15B committed capacity is disclosed.</b> $5B matures in August 2029 and $10B in August 2031. Future access is assumed; pricing, fees and covenant terms remain unverified.',515,594,437,12.5)
 foot('Sources: '+link('Intel Q3 facilities, cash and claims',URL['q3'])+'; analyst operating and funding model. Recurring means parent operating cash after tax, net investment, leases and minorities, excluding finite credits and financing. R&D remains expensed. Combined stress retains $124.5B near-term capex; its 2030 recurring cash is $15.33B. Funding assumes full-quarter interest on new draws, no immediate tax benefit or incremental fees. $20B is an assumed quarter-end buffer, not a covenant; daily liquidity is not established.')
 c.showPage()
 
-# 10. Show the original reanalysis as an inspectable, labeled exhibit.
-page(10,'Workload Cost Comparison','AMD-powered AWS servers cost less in these five builds','')
-section('Calculated cost per successful build (US cents)',38,123,495)
-section('Same cloud size does not mean equal physical cores',557,123,405)
-legend([('AMD-powered AWS server',RED),('Intel-powered AWS server',ACCENT)],49,161,247)
-by={}
-for r in BENCH['records']:
-    if r['instance'] in ('m8a.2xlarge','m8i.2xlarge'):by.setdefault(r['date'],{})[r['instance']]=r
-cx=lambda v:139+(v-1.25)/.40*350
-for v in [1.3,1.4,1.5,1.6]:line(cx(v),198,cx(v),421,RULE,.5);text(cx(v),433,f'{v:.1f}',10,align='center')
-for i,(date,pair) in enumerate(sorted(by.items())):
-    y=218+i*45;av=pair['m8a.2xlarge']['normalized_on_demand_EC2_EBS_USD']*100;iv=pair['m8i.2xlarge']['normalized_on_demand_EC2_EBS_USD']*100
-    text(48,y-5,__import__('datetime').date.fromisoformat(date).strftime('%b %d'),10.5)
-    line(cx(av),y,cx(iv),y,GRAY,1.4);dot(cx(av),y,4,RED);dot(cx(iv),y,4,ACCENT)
-    text(cx(av),y-18,f'{av:.3f}',9.8,'SansB',RED,align='center');text(cx(iv),y-18,f'{iv:.3f}',9.8,'SansB',ACCENT,align='center')
-text(317,457,'Lower normalized cost is better | paired dates in 2026',10,color=MUTED,align='center')
-table(['Purchased shape','Intel','AMD'],[['vCPU / memory','8 / 32 GiB','8 / 32 GiB'],['Physical cores','4 + SMT','8'],['Mean cost / success','1.555 cents','1.382 cents'],['Median job duration','114 sec','87 sec']],162,[193,106,106],x=557,row_h=32,size=10.7,highlights=(1,2))
-bullet('<b>AMD costs 11.2% less on average.</b> Changing the shutdown window reduces the advantage to 7.8%, with the same direction.',567,339,385,14)
-bullet('<b>I retain Intel shipment-share losses.</b> This result is consistent with competitive pressure; it cannot estimate the size of those losses or Intel\'s supplier margins.',567,433,385,14)
-section('Five paired public Rust builds | Original analysis of public records',38,543,924)
-bullet('<b>Same vCPU and memory, different cores.</b> Intel m8i.2xlarge has four physical cores plus SMT; AMD m8a.2xlarge has eight. All ten primary logs passed 45 tests.',48,584,441,13.5)
-bullet('<b>Normalized cost, not an invoice.</b> Mainly spot executions were repriced at common on-demand EC2 + EBS rates. This is one workload, not enterprise-wide total cost.',515,584,437,13.5)
-foot('Sources: '+link('Runs-On benchmark methodology',URL['runson'])+'; '+link('frozen raw logs and harness (CC BY 4.0)',URL['runson_raw'])+'; '+link('AWS on-demand rate file',URL['aws_prices'])+'. Reanalysis of five paired public records, not a new experiment. Cost includes estimated billed runtime and EBS at common on-demand rates; it is not an equal-physical-core comparison or an actual invoice.')
+# 10. State the current recommendation and the evidence that can overturn it.
+page(10,'Recommendation: Long Intel','Buy at the $56.28 reference price for the server-led earnings recovery','')
+section('The return I am underwriting',38,123,449)
+section('Why I favor the recovery',511,123,451)
+table(['Measure','Investment case'],[
+ ['Reference price / date','$56.28 / Nov. 6, 2026'],
+ ['December 2030 target','$82.47'],
+ ['Potential price appreciation','46.5%'],
+ ['Annualized price return','9.6%'],
+],161,[247,202],row_h=31,size=12,highlights=(1,3))
+para('<b>Server growth can exceed share losses in 2027.</b> After that, the forecast needs share losses to slow and richer Xeon mix to persist. Factory recovery must turn those sales into cash.',521,163,431,13.1,18)
+para('<b>Conviction is modest.</b> The same operations return 6.7% at the higher discount rate. Current valuation leaves little room for execution errors.',521,266,431,13.1,18)
+section('Earnings and cash milestones that can change the call',38,369,924)
+table(['Checkpoint','What I need to see','Response if the thesis weakens'],[
+ ['Q4 2026 and H1 2027 CPU delivery','$6.81B Q4 CPU sales and $14.11B in H1 2027; track units and mix separately.','Reset the revenue path after a miss. Do not assume later quarters recover lost sales.'],
+ ['2028 profit and longer-term CPU share','$90.01B company revenue and $24.59B group EBIT; share losses slow beyond 2027.','Cut CPU sales if share heads toward 33% by 2030 without stronger price and mix. Reassess the long.'],
+ ['Capital spending and cash conversion','$124.5B capex in 2027-30; $19.45B recurring parent cash in 2030.','Revalue after higher spending or weaker cash. Exit if the durable cash recovery no longer supports the investment.'],
+],406,[236,344,344],row_h=64,size=11.7,alignments=[0,0,0],highlights=(0,))
+para('<b>Meeting these milestones supports the $82.47 case.</b> A higher target requires additional durable cash: for example, contracted foundry profit after paying for capacity. Technical progress alone does not establish that value.',48,641,904,12.2,16)
+foot('Sources: author estimates and '+link('Intel Q3 operating disclosures',URL['q3'])+'. These checkpoints are model forecasts, not company guidance or announced reporting dates. Returns exclude dividends and are conditional on the forecast. Recommendation reviewed November 8. The defense notes explain the investment judgment and valuation limits.')
 
 c.save()
 
@@ -601,11 +640,11 @@ if '--screen-only' in __import__('sys').argv:
     reader=PdfReader(screen)
     assert len(reader.pages)==10
     extracted='\n\n'.join(p.extract_text() for p in reader.pages)
-    for required in ['82.47','56.14','73.56','48.56','92.9%','56.28','40.45','55 days','31.74','90.01']:
+    for required in ['82.47','56.14','73.56','48.56','92.9%','56.28','55 days','31.74','90.01']:
         assert required in extracted,required
     (TMP/'valuation_resolution_review/main_text.txt').write_text(extracted)
     (TMP/'valuation_resolution_review/layout_boxes.json').write_text(json.dumps(logs,indent=2)+'\n')
-    receipt={'built_utc':datetime.now(timezone.utc).isoformat(),'path':str(screen),'pages':len(reader.pages),'links':sum(len(p.get('/Annots',[])) for p in reader.pages),'sha256':hashlib.sha256(screen.read_bytes()).hexdigest(),'source_model_sha256':hashlib.sha256((THESIS/'root/active_case.json').read_bytes()).hexdigest(),'visual_qa':'pending','scope':'Nov6 price refresh, conditional entry decision, independent exit cash-yield check and committed-revolver funding stress; operating forecast unchanged'}
+    receipt={'built_utc':datetime.now(timezone.utc).isoformat(),'path':str(screen),'pages':len(reader.pages),'links':sum(len(p.get('/Annots',[])) for p in reader.pages),'sha256':hashlib.sha256(screen.read_bytes()).hexdigest(),'source_model_sha256':hashlib.sha256((THESIS/'root/active_case.json').read_bytes()).hexdigest(),'visual_qa':'pending','scope':'Current-price LONG with modest conviction; former entry rule withdrawn, operating forecast and valuation unchanged'}
     (TMP/'valuation_resolution_review/build_receipt.json').write_text(json.dumps(receipt,indent=2)+'\n')
     print(json.dumps(receipt,indent=2))
     raise SystemExit(0)
@@ -623,7 +662,7 @@ styles = {
 
 def p(value: str, style: str = 'body') -> Paragraph:
     value = value.replace('D&A', 'D&amp;A').replace('Q&A', 'Q&amp;A').replace('S&P', 'S&amp;P').replace('R&D', 'R&amp;D')
-    value = value.replace('B oth', 'Both').replace('B usiness', 'Business').replace(',$', ', $')
+    value = value.replace('Both', 'Both').replace('Business', 'Business').replace(',$', ', $')
     return Paragraph(value, styles[style])
 
 
@@ -661,17 +700,17 @@ def build_letter(destination: Path, pages: list, label: str) -> None:
 
 
 notes_pages = [
-    [p('The recommendation and the 30-second answer', 'title'), p('Conditional LONG at $40 or below | Current $56.28 | December 2030 target $82.47', 'sub'),
-     p('Intel can increase CPU sales while losing share. I forecast $90B of company sales in 2028, about 7.5% above the published S&P estimate, but the current price does not compensate enough for execution risk. I would enter at $40 or below while the operating thesis remains intact. The $82.47 core 2030 target yields 9.6% annually at $56.28; the higher-rate case yields 6.7%.'),
-     *qa('Why is the LONG conditional?', 'The operating thesis survives, but the verified November 6 close rose to $56.28 from $52.25. The claims audit found no justified value uplift, and the cash-yield check did not establish cheapness. I require a better entry instead of increasing the target. The forecast was previously the favorable case; all scenario values were known before its selection.'),
+    [p('The recommendation and the 30-second answer', 'title'), p('LONG at $56.28 | Modest conviction | December 2030 target $82.47', 'sub'),
+     p('I recommend a modest-conviction long at the $56.28 reference price. Intel can grow while losing CPU share, and my 2028 sales forecast is 7.5% above consensus. My preferred operating case gives $82.47 in December 2030: 46.5% potential price appreciation, or 9.6% annually. The return depends on earnings and cash delivery; the present valuation cushion is limited.'),
+     *qa('Why recommend a long with only modest conviction?', 'I favor the server demand, mix and factory recovery in the operating forecast and accept its modeled 9.6% annual appreciation. The higher-rate case gives 6.7%, and the selected funded factory stress gives 3.4%. This is a discretionary investment judgment, not demonstrated alpha. The former 15% core and 12% stressed-return gates were withdrawn on November 8; the model and discount rates were not changed.'),
      *qa('What are the three claims?', 'Intel can grow through share loss. New Xeon adoption can sustain richer mix beyond the immediate shortage. Factory recovery can turn sales into cash without a new high-volume external wafer win. That last statement still includes existing external business and $7B of gross packaging sales by 2030.'),
-     *qa('What is the actual disagreement with expectations?', '$72.42B of company sales in 2027 versus $69.267B, and $90.01B in 2028 versus $83.719B in the public S&P Global series. Those are +4.6% and +7.5%. No matched CPU-unit, CPU-share or cash-flow consensus has been established. The pitch does not claim the market ignores capex or PC weakness.'),
-     *qa('How confident should I sound?', 'Confident about the calculations and the reasoning chain; measured about forecasts. This is a conditional investment judgment: no new position at $56.28, and no prediction that the stock reaches $40. It is not a proven bargain or a quantified chance of winning. A correct future forecast is not required to defend a reasonable thesis, but its assumptions must be stated.'),
+     *qa('What is the actual disagreement with expectations?', 'The November 6 revenue snapshot gives a 4.6% / 7.5% forecast advantage in 2027 / 2028. A November 8 refresh leaves it about 4.8% / 7.5%. The 2027 adjusted-EPS proxy is $2.50 versus published $1.80, with accounting differences. Analysts already forecast free cash flow turning positive in 2028. I have not established a matched parent-cash beat or a CPU-share consensus. See note 6.'),
+     *qa('Judge: Are you claiming Intel is materially undervalued?', 'No. December 2026 model value is $56.14, close to the November 6 quote, and the dates differ. I am underwriting future operating growth at a roughly full initial valuation. The $82.47 future target is not a present value. An already-forecast quarter validates delivery; it does not automatically create additional upside. This limits the strength of the recommendation.'),
      p(link('S&P forecast series', URL['sp_forecast']) + ' | ' + link('Public bear case already discussing the risks', URL['ifast']), 'small')],
     [p('Market growth, share and customer value', 'title'), p('Keep CPU units, CPU dollars, full servers and GPUs separate', 'sub'),
      *qa('How does Intel grow while losing eight share points?', 'TrendForce estimates Intel shipment share at 50% in 2026 and 42% in 2027, with industry shipment growth above 40%. At an illustrative 40%, Intel shipments rise 1.40 x 42/50 -1 =17.6%. Rounded source estimates are not exact bounds. This is a forecast consistency test, not an observed shipment series.'),
      *qa('How much ASP growth does our revenue need?', 'The long uses an estimated 2026 CPU base of $22.144B and 2027 CPU sales of $31.739B. With 17.6% unit growth, required annual ASP growth is 21.88%. The earlier lower case uses its own $21.858B base and needs 18.29%. Mixing the long revenue with the lower base would overstate its required ASP. ASP includes mix. The quarterly model needs 4.1% weighted ASP growth above estimated Q4; the annual bridge implies Q4 ASP already 17.1% above the 2026 average. That exit premium is conditional, not observed.'),
-     *qa('Why not just multiply Intel share by the $220B TAM?', 'AMD projects a roughly $220B server-CPU market in 2030. Intel discusses over $200B in about 2031. B oth are vendor forecasts; the treatment of captive/custom Arm chip value is not fully specified. A $150B scenario requires 40.0% revenue share for our $60.07B forecast; a $120B pool requires 50.1%. Neither proves delivery, and shipment share is not revenue share.'),
+     *qa('Why not just multiply Intel share by the $220B TAM?', 'AMD projects a roughly $220B server-CPU market in 2030. Intel discusses over $200B in about 2031. Both are vendor forecasts; the treatment of captive/custom Arm chip value is not fully specified. A $150B scenario requires 40.0% revenue share for our $60.07B forecast; a $120B pool requires 50.1%. Neither proves delivery, and shipment share is not revenue share.'),
      *qa('What independently supports CPU demand?', 'AMD\'s November 3 Q3 prepared remarks now forecast server revenue doubling in 2027, raised from more than 70% growth. This supports demand and stronger competing capture. The 97% Q3 Data Center growth includes GPUs and is not a CPU estimate. TrendForce supplies a separate shipment forecast; distinct sources can still share assumptions.'),
      *qa('Do better processors automatically mean more Intel revenue?', 'No. More work per core and IPU offload can reduce required CPU content. Google multigeneration collaboration and current cloud deployments support adoption, while AWS testimonials show value in specific workloads. They do not reveal Intel net prices or supplier margins.'),
      p(link('TrendForce and its chart', URL['trendforce']) + ' | ' + link('AMD Q3 prepared remarks, pp.3-5', URL['amd_cpu']) + ' | ' + link('Google collaboration', URL['google_lta']) + ' | ' + link('AWS X8i', URL['aws']), 'small')],
@@ -679,7 +718,7 @@ notes_pages = [
      *qa('What actually turns $60.07B of CPU sales into cash?', 'In 2030, CPU product profit is about $26.52B. Other DCAI adds $2.90B, client profit $10.30B, Foundry $2.50B and net packaging $1.18B, less $4.45B of Other/corporate cost. Group EBIT is $38.94B. Deduct $5.84B tax,$11.35B net investment and $2.30B lease/minority cash; add $3.61B net credits to reach $23.06B parent cash before financing.'),
      *qa('Does the CPU margin already include all factory economics?', 'No. Product profit includes internal manufacturing charges. Add Foundry profit and eliminate internal revenue to evaluate the group. The near-term 50% revenue-to-EBIT response is an analyst group convention, informed by management incremental gross-profit commentary, not a measured CPU elasticity. Do not add a second factory absorption penalty for the same revenue miss.'),
      *qa('How much depends on factories and packaging?', 'Foundry improves from a $4B loss in 2027 to $2.5B profit in 2030. Together with added packaging, that supplies 31.5% of group EBIT improvement. The $7B packaging program assumes two $3B families and $1B smaller work; neither public orders nor an interview establish those fee amounts. Embedded $2B sales/$0.5B profit is removed from the incremental addition.'),
-     *qa('What does the same capex budget imply?', 'B oth operating cases spend $124.5B of physical capex in 2027-30. The stronger case needs more saleable output from that budget, so manufacturing yield and utilization are material assumptions. The model does not turn missed revenue into an immediate capex refund. After 2030, host growth investment uses $0.80 of incremental sales per $1 of net investment.'),
+     *qa('What does the same capex budget imply?', 'Both operating cases spend $124.5B of physical capex in 2027-30. The stronger case needs more saleable output from that budget, so manufacturing yield and utilization are material assumptions. The model does not turn missed revenue into an immediate capex refund. After 2030, host growth investment uses $0.80 of incremental sales per $1 of net investment.'),
      *qa('What about credits, grants, SBC and minority claims?', '2027-30 cash after financing totals $27.20B and includes $17.92B of finite net capital credits. Mechanically excluding those credits leaves $9.28B; it is not a fresh tax-policy scenario. Mobileye grant receivables sit inside working capital once. Economic SBC stays in costs; minority cash is an explicit allowance, not reported NCI earnings treated as distributions.'),
      *qa('Does the quarterly cash test leave enough room?', 'Base quarter-end cash bottoms at $31.19B in Q2 2028. Front-loading spending and delaying receipts lowers the minimum to $20.36B in Q3 2028, only $0.36B above the chosen $20B buffer. Adding the one-quarter CPU delay takes the low to $18.54B. An illustrative 8% revolver draws up to $1.50B, preserves $20B quarter-end cash and repays in Q4 2028 at $64M interest cost. Access is assumed; incremental fees are not modeled.'),
      p(link('Intel Q3 financial and claim disclosures', URL['q3']) + ' | ' + link('MediaTek packaging engineering discussion, pp.7-8', URL['mediatek']) + ' | ' + link('Mobileye grant timing', URL['mobileye']), 'small')],
@@ -696,35 +735,38 @@ notes_pages = [
      *qa('What are the later cash tests?', 'The 2028 thesis needs $90.01B company sales,$24.59B group EBIT and $3.75B parent unlevered cash before financing. In 2030 it needs $60.07B CPU sales and $2.50B Foundry profit. These are analyst monitoring thresholds, not company guidance or announced earnings dates. More capital or slower delivery should reduce the target through the same model.'),
      *qa('What original work can I honestly claim?', 'Original reanalysis of five paired public Rust build records, not an experiment run by us. All ten primary logs passed 45 tests. At normalized on-demand EC2+EBS rates, AMD cloud shapes were 11.2% cheaper on average; an alternative shutdown window gives 7.8%. Intel used four physical cores with SMT and AMD eight. This is a purchasable-shape comparison, not an equal-core architecture test, actual invoice or production-wide TCO result.'),
      *qa('Did an original interview validate the thesis?', 'No completed interview is claimed. Public customer reports and reproducible reanalysis are the evidence available. Do not call an unanswered email or a quoted analyst question a completed interview.'),
-     *qa('What remains before submission?', 'Include a current resume with the ten-page PDF. Thomas Ou, Class of 2028 is already included. The official page directs email submission and does not require an interview, three supplements or special approval for an entry-price condition. The conditional LONG must still be persuasive on its merits. The deadline is November 9, 2026; no exact hour or timezone is published. Nothing has been submitted.'),
+     *qa('What remains before submission?', 'Include a current resume with the ten-page PDF. Thomas Ou, Class of 2028 is already included. The official page directs email submission and asks for a long or short recommendation. It does not require an interview or three supplements. The explicit LONG still has to be persuasive on its merits. The deadline is November 9, 2026; no exact hour or timezone is published. Nothing has been submitted.'),
      p(link('Frozen public benchmark archive', URL['runson_raw']) + ' | ' + link('M37 rules', URL['rules']), 'small')],
 ]
 notes_pages.append([
-    p('Entry discipline and financing the stress','title'),
-    p('November 6, 2026 | Reference $56.28 | Conditional LONG at $40 or below','sub'),
-    *qa('Why $40, and what does that number establish?',
-        'The joint case combines Foundry breakeven, 15% return on modeled net investment from 2041, an 11.555% operating rate and the revolver response. Its 2030 target is $64.74. I require 15% annually in the higher-rate core and 12% in this joint stress. Entry ceilings are $41.18 and $40.45; I round down to $40. These are judgmental hurdles, not M37 requirements or a floor. Setting the terminal return assumption equal to the discount rate lowers the 12% entry ceiling to $39.01; it does not establish that all economic rents vanish.'),
-    doc_table(['Case','2030 target','Return at $56.28','Return at $40'],[
-        ['Core operating case','$82.47',f'{price_return(82.47015162680005):.1%}',f'{price_return(82.47015162680005,40):.1%}'],
-        ['Same operations; 11.555% rate','$73.56',f'{price_return(73.56082736404235):.1%}',f'{price_return(73.56082736404235,40):.1%}'],
-        ['Joint factory / investment / financing stress','$64.74',f'{price_return(funded_joint):.1%}',f'{price_return(funded_joint,40):.1%}'],
-        ['Separate adverse operating bundle','$38.13',f'{price_return(38.13):.1%}',f'{price_return(38.13,40):.1%}'],
-    ],[228,84,102,102]),Spacer(1,8),
-    *qa('Does a second valuation method show Intel is cheap?',
-        'No. The model turns $38.94B of 2030 EBIT into $19.45B of parent operating cash after tax, investment, leases and minorities. Finite net credits add $3.61B separately. Core DCF implies about 20 times forward 2031 cash, or a 5.00% yield. Earning 12% from $56.28 needs a $90.08 exit and roughly 22 times that same cash. These are diagnostics, not observed peer evidence.'),
-    *qa('Can Intel fund the modeled cash-buffer shortfall?',
-        'Intel discloses $15B of committed revolvers, including $5B maturing in August 2029. At an assumed 8%, CPU delay plus timing alone draws $1.50B and costs $64M. Adding the factory stress raises borrowing to $2.65B and interest to $126M, repaid in Q4 2028. Amended pricing, fees and covenants were not located in reviewed filings. Access is assumed and fees unmodeled. Capacity and maturity fit do not establish legal availability. Debt creates no planning-value uplift.'),
-    *qa('Was value missing from assets or lease treatment?',
-        'No justified positive correction was established. Equity holdings, SLP receivables, cash income, minorities, Ireland and escrow were already addressed. A $0.9B tax-receivable mapping residual cannot be added without excluding overlap. Lease cash is a capacity-funding assumption, not proven duplicate rent; it is not an asset-level lease schedule.'),
-    *qa('What would change the entry decision?',
-        'Price alone is insufficient. Reassess $6.81B Q4 CPU sales, $14.11B H1 2027 sales, saleable output and group cash conversion. A 5% H1 miss raises required H2/H1 growth to 36.8%; do not presume catch-up. Recalculate the entry after earnings or material news and update the horizon for a later entry. No price decline or order execution is forecast.'),
-    p(link('November 6 regular-session quote',URL['fresh_quote'])+' | '+link('Intel Q3 facilities and claims',URL['q3'])+' | '+link('M37 rules',URL['rules']),'small'),
+    p('Earnings growth is not the same as cheap cash flow','title'),
+    p('Fresh expectations review | November 8, 2026','sub'),
+    doc_table(['Published S&P aggregate ($B)','2027','2028'],[
+        ['Revenue, November 8 snapshot','69.13','83.77'],
+        ['Free cash flow, vendor definition','(4.16)','4.07'],
+        ['My company revenue forecast','72.42','90.01'],
+        ['My revenue difference','+4.8%','+7.5%'],
+    ],[308,104,104]),Spacer(1,7),
+    p('Source: Simply Wall St. The screen retains its dated November 6 revenue comparison. This refresh barely changes the gap. Vendor free cash flow is not reconciled to my economic parent-cash definition; it establishes that a recovery is already expected, not that my cash forecast beats consensus.','small'),
+    *qa('How far above earnings expectations is the model?',
+        'My 2027 adjusted-EPS proxy is $2.50 versus the public S&P estimate of $1.80, updated November 5. The proxy uses 11% normalized tax, 5.51B planning shares and identified adjustment addbacks. It is not an exact reconstruction of analyst accounting. Economic stock compensation remains charged in valuation. The 2028 proxy is $4.15; a matched public adjusted consensus was not established.'),
+    doc_table(['Same $82.47 target; different denominators','2030 measure','Multiple'],[
+        ['Adjusted EPS proxy, 11-18% tax','$5.92-$6.44','12.8-13.9x P/E'],
+        ['Owner cash, excluding finite capital credits','$17.99B','25.3x equity / cash'],
+        ['Owner cash, including finite capital credits','$21.61B','21.0x equity / cash'],
+    ],[278,119,119]),Spacer(1,7),
+    p("The earnings extension holds 5.51B shares and existing interest / minority conventions. Cash rows are after financing and economic stock compensation; they differ from the screen's $19.45B before financing. These are contemporaneous 2030 ratios, not observed or forward peer multiples. No new EPS forecast changes the cash valuation.",'small'),
+    *qa('Why does the low P/E fail to prove undervaluation?',
+        "In 2030, physical capex exceeds depreciation by $8.19B and working capital absorbs $3.16B. Lease cash and minority claims also matter. An adjusted earnings multiple can hide those uses of cash. AMD's current 2027 multiple has a different horizon, growth path and manufacturing model; applying it to Intel's 2030 EPS would not be an independent valuation."),
+    *qa('Does the forward cash cross-check support the target?',
+        'The $418.46B operating value at December 2030 is 20.2 times $20.73B recurring 2031 parent operating cash, before financing and excluding finite credits. This makes the DCF assumption explicit. It does not show that public peers trade at that cash multiple.'),
+    p(link('S&P revenue and cash series',URL['sp_forecast'])+' | '+link('S&P adjusted EPS',URL['consensus'])+' | '+link('Intel accounting disclosures',URL['q3'])+'; analyst model and presentation bridge.','small'),
 ])
 
 notes_pages.append([
-    p('What would justify buying at $56.28?', 'title'),
-    p('Reverse requirements; no forecast increase or new recommendation', 'sub'),
-    p('A 12% annual price return to December 2030 requires a $90.08 exit. The table isolates an additional stream of parent operating cash, starting in 2031 and growing 3% forever. Existing cash flows, finite credits, financing and net assets are unchanged. The cash is after tax, investment, leases and minorities. This is one equivalent way to close the gap, not a unique market-implied forecast.'),
+    p('Cash Needed for a 12% Return', 'title'),
+    p('An illustrative cash requirement, not a condition on the current LONG', 'sub'),
+    p('A 12% annual return from $56.28 requires a $90.08 exit, above the $82.47 main forecast. No such increase has been adopted. The former 15% / 12% entry policy is withdrawn. This table isolates extra parent cash from 2031 growing 3% forever, after tax, investment, leases and minorities. All other cash, finite credits, financing and net assets stay fixed. It is one equivalent cash requirement, not a unique market-implied forecast.'),
     doc_table(['Requirement ($B unless stated)','10.625% rate','11.555% rate'],[
         ['Additional normalized 2031 cash','+3.20','+7.79'],
         ['Equivalent total normalized 2031 cash','23.92','28.51'],
@@ -786,25 +828,170 @@ notes_pages.append([
 ])
 
 notes_pages.append([
-    p('Defending the entry and cash conversion', 'title'),
-    p('Keep the return requirements fixed; update the business forecast when evidence changes', 'sub'),
-    doc_table(['Scenario','2030 target','Annual return at $40'],[
-        ['Selected funded factory / terminal / rate stress','$64.74','12.3%'],
-        ['Add the existing CPU delay; fund the gap','$59.50','10.0%'],
-        ['Also increase 2031-40 investment needs','$56.08','8.5%'],
-        ['Previously disclosed lower case; higher rate','$53.43','7.2%'],
-        ['Previously disclosed adverse operating bundle','$38.13','-1.1%'],
+    p('Defending the long and cash conversion', 'title'),
+    p('A positive central forecast still permits weak returns and losses', 'sub'),
+    doc_table(['Scenario','2030 target','Annual return at $56.28'],[
+        ['Selected funded factory / terminal / rate stress','$64.74','3.4%'],
+        ['Add the existing CPU delay; fund the gap','$59.50','1.3%'],
+        ['Also increase 2031-40 investment needs','$56.08','(0.1%)'],
+        ['Previously disclosed lower case; higher rate','$53.43','(1.2%)'],
+        ['Previously disclosed adverse operating bundle','$38.13','(9.0%)'],
     ],[300,92,124]), Spacer(1,7),
     p('First three cases include illustrative 8% revolver costs where required; access is assumed and fees unmodeled. Capital control changes 2031-40 sales/net-investment from 0.80 to 0.60 on the delayed path, with separate packaging investment unchanged. All retain $124.5B of near-term capex. Returns use November 6, 2026 to December 31, 2030; cases are unweighted.','small'),
-    *qa('Judge: Why keep $40 if joint setbacks miss your hurdle?',
-        'It meets my chosen 15% hurdle in the higher-rate core and 12% in the selected factory/terminal stress. It is a price for a particular operating view, not insurance against every failure. If slower CPU delivery becomes my preferred forecast, I must recalculate entry. The joint stress with CPU delay has a funded 12% ceiling of $37.17; that diagnostic is not a new recommendation.'),
+    *qa('Judge: Why own Intel when these cases disappoint?',
+        'I favor the operating recovery in the central forecast, but acknowledge that setbacks can erase its return. The long is a modest-conviction directional judgment, not a claim that every scenario is profitable. I have not assigned probabilities or demonstrated expected outperformance. If delayed CPU delivery and weak capital efficiency become my preferred forecast, I would reassess or exit the long.'),
     *qa('Judge: Does borrowing solve the combined downside?',
         'It solves the modeled timing gap only. The combined CPU/factory case draws $2.65B, incurs $126M of interest and repays in Q4 2028. Its target remains $59.50. Added capital needs lower it to $56.08. Debt proceeds and the liability offset; legal access, fees and daily liquidity are not established by the quarterly model.'),
     *qa('Judge: What demonstrates that earnings reach shareholders?',
         'The core converts $38.94B EBIT into $19.45B of 2030 parent operating cash after tax, net investment, leases and minorities; finite net credits add $3.61B separately. The combined CPU/factory case has $15.33B before credits. Core cash without credits is negative in 2027 and 2028. Reported product-profit improvement supports the mechanism; these future cash levels and durable capital efficiency remain forecasts.'),
     *qa('Judge: What is the rule after new earnings?',
-        'First rebuild CPU revenue, mix and group cash without presumed catch-up. Then rerun both risk rates and the same stress definitions, using the remaining horizon. The updated entry ceiling is the lower of the higher-rate target discounted at 15% and the selected stress target discounted at 12%. Keep those hurdles fixed. Reaching $40 after a fundamental miss does not automatically qualify.'),
-    p('The present action remains no new position at $56.28. This is a defensible conditional decision, not an established current-price mispricing or a quantified chance of winning. The forecast and return requirements were selected with prior scenario results known.','small'),
+        'Rebuild CPU revenue, mix and group cash without presumed catch-up. Rerun both risk rates and the same stress definitions using the remaining horizon. Compare the revised returns and downside with the investment alternatives. A falling quote does not offset an unrecognized deterioration in durable cash; reduce or exit when that deterioration breaks the thesis.'),
+    p('The current recommendation is LONG at $56.28, with modest conviction. The former $40 entry condition is withdrawn. The operating case was selected after earlier outputs were known, and was previously described as favorable. The new decision is not a blind forecast, a new source of upside or proof of expected alpha.','small'),
+])
+
+benchmark_pairs={}
+for record in BENCH['records']:
+    if record['instance'] in ('m8a.2xlarge','m8i.2xlarge'):
+        benchmark_pairs.setdefault(record['date'],{})[record['instance']]=record
+notes_pages.append([
+    p('Public workload evidence: Intel and AMD', 'title'),
+    p('Five paired Rust builds | Original reanalysis of public records', 'sub'),
+    doc_table(['Date in 2026','Intel: cents / build','AMD: cents / build'],[
+        [date,*[f'{pair[instance]["normalized_on_demand_EC2_EBS_USD"]*100:.3f}' for instance in ('m8i.2xlarge','m8a.2xlarge')]]
+        for date,pair in sorted(benchmark_pairs.items())
+    ],[196,160,160]),Spacer(1,8),
+    doc_table(['Purchased shape','Intel m8i.2xlarge','AMD m8a.2xlarge'],[
+        ['vCPU / memory','8 / 32 GiB','8 / 32 GiB'],
+        ['Physical cores','4 plus SMT','8'],
+        ['Mean normalized cost / success','1.555 cents','1.382 cents'],
+        ['Median job duration','114 seconds','87 seconds'],
+    ],[196,160,160]),Spacer(1,8),
+    *qa('What does the result establish?',
+        'AMD costs 11.2% less on average in these builds; changing the shutdown window reduces the advantage to 7.8%, with the same direction. All ten primary logs passed 45 tests. This is consistent with competitive pressure, which the Intel thesis allows through shipment-share loss. It cannot estimate the size of that loss or Intel supplier margins.'),
+    *qa('What are the comparison limits?',
+        'Same advertised vCPU and memory, different physical cores. Mainly spot executions were repriced at common on-demand EC2 plus EBS rates, using estimated billed runtime. This is a purchasable-shape comparison for one workload, not an equal-core architecture test, an actual invoice or enterprise-wide total cost. No new experiment or completed interview is claimed.'),
+    p('Measurements: RunsOn, benchmark data under CC BY 4.0; this attribution does not extend the data license to upstream harness code. '+link('Methodology',URL['runson'])+' | '+link('Frozen records',URL['runson_raw'])+' | '+link('AWS pricing',URL['aws_prices']),'small'),
+])
+
+peer_key_rows = []
+for ticker in ('INTC', 'AMD'):
+    v = PRODUCTS[ticker]['derived_valuation']; t = PRODUCTS[ticker]['derived_TTM']
+    peer_key_rows.append([ticker, f"{v['market_cap_usd_million']/1000:.2f}", f"{v['EV_with_book_NCI_usd_million']/1000:.2f}", f"{t['revenue']/1000:.2f}", f"{t['reported_operating_EBITDA_proxy']/1000:.2f}"])
+for ticker in ('TSM','GFS','UMC'):
+    v = FOUNDRIES[ticker]['derived']
+    peer_key_rows.append([ticker, f"{v['equity_value_usdm']/1000:,.2f}", f"{v['enterprise_value_usdm']/1000:,.2f}", f"{v['ttm_revenue_usdm']/1000:.2f}", f"{v['ttm_reported_ebit_plus_da_usdm']/1000:.2f}"])
+v=PEER_PACKAGING['companies']['AMKR']['metrics']; t=PEER_PACKAGING['companies']['AMKR']['ttm_usd_bn']
+peer_key_rows.append(['AMKR',f"{v['equity_usd_bn']:.2f}",f"{v['simple_ev_ex_leases_usd_bn']:.2f}",f"{t['revenue']:.2f}",f"{t['operating_ebitda']:.2f}"])
+peer_key_rows.append(['ASX','Excluded','Excluded','Excluded','Excluded'])
+notes_pages.append([
+    p('Peer valuation: what is actually comparable','title'),
+    p('November 6, 2026 closes | Historical balance-sheet proxy, not a sum-of-the-parts target','sub'),
+    doc_table(['USD billions','Equity','EV proxy','TTM revenue','EBIT + D&A'],peer_key_rows,[68,104,104,120,120]),Spacer(1,7),
+    p('<b>Calculation.</b> EV = listed price x outside shares / ADR ratio + financial debt + book NCI - identified cash and marketables. Intel / AMD TTM ends September 26; others September 30. FY2025 + 9M2026 - 9M2025, or 9M2026 + Q4 2025. Operating EBIT + cash-flow D&A keeps SBC and reported charges; it is not company adjusted EBITDA. No lease capitalization is added. IFRS lease depreciation prevents full accounting uniformity.','small'),
+    p('<b>Key claims ($B).</b> Intel debt / cash / NCI: 50.134 / 54.005 / 16.642; AMD: 7.079 / 15.776 / 0; GFS: 1.136 / 3.212 / 0.057; Amkor: 2.467 / 2.376 / 0.037. GFS cash includes $0.957B noncurrent marketables. UMC deducts cash only; its EV is approximate. Book NCI is not market value. Intel escrow/warrant contingencies and strategic holdings are not valued in this proxy.','small'),
+    *qa('How are ADRs and dates handled?',
+        'TSM and UMC use five ordinary shares per ADS; all TWD balances and trailing flows use the November 6 CBC rate of 32.768. This is spot translation, not a future FX forecast. Latest disclosed outside shares differ in date from the market close. TSM uses June shares corroborated by September capital; UMC reflects the October capital reduction and treasury shares.'),
+    *qa('Why are some cells N/A?',
+        'ASE quarter-end issued shares include subsidiary treasury; March treasury of 72.941M is not a verified September count. Its quarterly operating-income summary also differs from full IFRS operating profit. Exclude its headline multiples. ASE/Amkor 2027 estimates are unavailable publicly; UMC estimates were last updated in July. No 2028 estimates were inferred from gated data.'),
+    *qa('What does the forward comparison establish?',
+        'S&P Global adjusted 2027 EPS is $1.80 for Intel and $17.64 for AMD; TSM is TWD149.53 per ordinary share, converted to $22.82 per ADS; GFS is $2.60. Different adjustment policies, growth and dilution still matter. Intel needs $2.21 EPS at $56.28 to equal AMD\'s current multiple. A $45.82 equal-multiple price is diagnostic only; it is not the DCF target or a required entry price.'),
+    p('Primary statements: '+PEER_FILINGS+'. Forecasts: '+PEER_FORECASTS+'. '+link('CBC FX',PEER_FOUNDRY['sources']['fx']['url'])+'. FY2025 sources and every input locator are retained in the research data.','small'),
+])
+
+sensitivity_rates=sorted({r['operating_rate'] for r in VALUATION_UPDATE['DCF_sensitivity']})
+sensitivity_returns=sorted({r['terminal_modeled_return'] for r in VALUATION_UPDATE['DCF_sensitivity']})
+sensitivity_cells={(r['operating_rate'],r['terminal_modeled_return']):r for r in VALUATION_UPDATE['DCF_sensitivity']}
+def dcf_grid(field):
+    headers=['Operating rate','10.625%','15.0%','20.0%','23.08% core']
+    rows=[[f'{rate:.3%}',*[f"${sensitivity_cells[(rate,ret)][field]:.2f}" for ret in sensitivity_returns]] for rate in sensitivity_rates]
+    result=doc_table(headers,rows,[120,99,99,99,99])
+    result.setStyle(TableStyle([('BACKGROUND',(4,2),(4,2),HexColor('#DCE6F1'))]))
+    return result
+notes_pages.append([
+    p('DCF sensitivity: risk rate and terminal investment','title'),
+    p('Columns: return on modeled terminal net investment | Both grids use the same operating forecast','sub'),
+    p('<b>December 2026 planning value per share</b>'),
+    dcf_grid('planning_value'),Spacer(1,12),
+    p('<b>December 2030 target price per share</b>'),
+    dcf_grid('target2030'),Spacer(1,10),
+    p('The shaded cells reproduce the existing core: $56.14 planning value and $82.47 target at 10.625% operating discount rate and 23.08% terminal modeled return. At 11.555%, unchanged core operations give $48.56 and $73.56. These dates differ from the November 6 quote; future target prices are not present values.'),
+    *qa('What changes in the grid?',
+        'Only the operating discount rate and terminal return assumption. Hold operations through 2040, 3% terminal growth, 2041 NOPAT, lease/minority cash, finite credits and financing policy fixed. Terminal net investment = 3% x 2041 NOPAT / modeled return. Lower terminal return requires more investment and leaves less parent cash.'),
+    *qa('What does this grid not test?',
+        'It is not a WACC sensitivity, a fully capitalized economic ROIC analysis or a bear operating case. R&D stays expensed. No CPU miss, Foundry delay or extra financing stress is added here. The separate funded operating stresses remain necessary. No probability weights or new target are assigned.'),
+    p('Source: the existing cash-flow model, independently recalculated November 8. Rate calibration: '+link('NYU implied ERP series',URL['erp_monthly'])+'. Operating forecasts and DCF targets are unchanged. The former $40 entry condition is withdrawn.','small'),
+])
+
+tam_values=[120,150,180,220]
+notes_pages.append([
+    p('Market size and duration: the full share test','title'),
+    p('Preserved from the former main-screen page 4 | Market size is a scenario, not a revenue forecast','sub'),
+    p('<b>The $60B CPU forecast needs 40% revenue share in a $150B market.</b> Required share is forecast Intel CPU revenue divided by the assumed server-CPU market. The lower operating case is shown separately; its revenue is not mixed with the core.'),
+    doc_table(['2030 server-CPU market',*[f'${t}B' for t in tam_values]],[
+        ['$60.07B core CPU sales',*[f"{ROWS[2030]['CPU_revenue_B']/t:.1%}" for t in tam_values]],
+        ['$49.88B lower CPU case',*[f'{49.87783483684855/t:.1%}' for t in tam_values]],
+    ],[180,84,84,84,84]),Spacer(1,8),
+    *qa('What do vendor market estimates say?',
+        'AMD describes roughly $220B in 2030. Intel describes more than $200B over five years from October 2026, approximately 2031. These are different dates and vendor estimates. Whole-server spending and GPUs are excluded from this CPU comparison.'),
+    *qa('Why does a larger market not guarantee Intel revenue?',
+        'The core needs 40.0% revenue share at $150B and 50.1% at $120B. Revenue share can exceed shipment share with richer configurations, but Intel must earn that premium. Revenue share = shipment share x Intel ASP / market ASP. Vendor estimates do not clearly specify the treatment of customers\' in-house Arm CPU value.'),
+    p('<b>The model carries CPU growth beyond 2030.</b> CPU sales rise from $60.07B in 2030 to $108.03B in 2040, a 6.0% CAGR. Annual growth fades from 10.16% to 3.00%. The full annual path is retained below.'),
+    doc_table(['Year','CPU sales ($B)','Growth','Year','CPU sales ($B)','Growth'],[
+        [str(y),f"{ROWS[y]['CPU_revenue_B']:.2f}",f"{ROWS[y]['CPU_revenue_B']/ROWS[y-1]['CPU_revenue_B']-1:.2%}",
+         str(y+5),f"{ROWS[y+5]['CPU_revenue_B']:.2f}",f"{ROWS[y+5]['CPU_revenue_B']/ROWS[y+4]['CPU_revenue_B']-1:.2%}"] for y in range(2031,2036)
+    ],[55,105,98,55,105,98]),Spacer(1,6),
+    p('92.9% of December 2026 operating value comes after 2030. Sustained profitability and adequate growth investment therefore matter more than the immediate ramp alone. Long-run growth and required shares remain analyst assumptions.','small'),
+    p('Sources: '+link('AMD Q3 prepared remarks, p.3',URL['amd_cpu'])+' | '+link('Intel Q3 prepared remarks',URL['q3remarks'])+'; analyst forecast and share calculations.','small'),
+])
+
+implied_shares = [.42]
+for market_growth, unit_growth in zip([.30,.20,.10],[.25,.18,.12]):
+    implied_shares.append(implied_shares[-1]*(1+unit_growth)/(1+market_growth))
+notes_pages.append([
+    p('How much share can Intel lose?', 'title'),
+    p('The 2027 demand argument does not settle the 2028-30 share question', 'sub'),
+    p('<b>The $60.07B CPU forecast needs about 40% shipment share in 2030 if average selling prices rise 5% annually after 2027.</b> This assumes industry units grow 30%, 20% and 10% in 2028-30. Those later growth rates are my diagnostic assumptions, not a published industry forecast.'),
+    doc_table(['Shipment-share test','2027','2028','2029','2030'],[
+        ['Industry unit growth','Starting point','30%','20%','10%'],
+        ['Share implied by the core unit path',*[f'{s:.1%}' for s in implied_shares]],
+        ['Continued-share-loss scenario','42%','39%','36%','33%'],
+        ['ASP growth in both paths','Same base','8%','4%','2%'],
+    ],[180,84,84,84,84]),Spacer(1,8),
+    p('The core unit path implies 40.4% share in 2030 under this market path. Its 8% / 4% / 2% ASP increases compound to about 4.6% annually; the main-screen table uses a constant 5% for a separate sensitivity. Revenue = 2027 CPU sales x cumulative industry-unit growth x (2030 share / 42%) x cumulative ASP growth. Shipment share and revenue share are different.' ,'small'),
+    *qa('What happens if share keeps falling?',
+        f"At 33% share and the same ASP path, 2030 CPU sales fall to ${SHARE_STRESS['CPU_annual_2027to2030']['2030']:.2f}B and group EBIT to ${SHARE_STRESS['2030_EBIT_B']:.2f}B. The target falls to ${SHARE_VALUES['2030']['price_USD']:.2f}, or {price_return(SHARE_VALUES['2030']['price_USD']):.1%} annually. At the higher rate it is ${SHARE_STRESS['values']['0.11555']['2030']['price_USD']:.2f}. CPU margins, other profit and $124.5B near-term capex stay fixed. The lower CPU revenue base persists after 2030, with the original growth rates and recalculated investment. Annual cash stays positive; quarterly funding has not been tested for this case."),
+    *qa('What supports slower share losses?',
+        'AWS x8i and Google C4 show commercial deployment of newer Xeon products. They support adoption, but do not establish future fleet share. AMD now expects its 2027 server revenue to double, evidence of a strong competitor as well as demand. I would lower the CPU forecast if share keeps falling without enough price and mix improvement.'),
+    p('<b>Original 2027 sensitivity, retained from the screen</b>'),
+    doc_table(['Industry unit growth','20%','30%','40%','50%'],[
+        ['Implied Intel unit growth',*[f'{u:.1%}' for _,u,_ in required]],
+        ['ASP needed for $31.74B CPU sales',*[f'{a:.1%}' for _,_,a in required]],
+    ],[180,84,84,84,84]),Spacer(1,6),
+    p('At only 10% ASP growth on the original 2027 unit path, company sales are $69.33B, essentially the November 6 consensus. Carrying that lower base into 2028 gives $85.84B, only 2.5% above that consensus. These are separate checks, not additive forecast cuts.','small'),
+    p('Sources: '+link('TrendForce shipment estimates',URL['trendforce'])+' | '+link('AMD server outlook',URL['amd_cpu'])+' | '+link('AWS x8i',URL['aws'])+' | '+link('Google C4',URL['google'])+'; analyst calculations.','small'),
+])
+
+capital_cases = {r['name']: r for r in CAPITAL_REVIEW['sensitivities']}
+notes_pages.append([
+    p('Can existing factories make the stock cheaper?', 'title'),
+    p('Better use of capacity helps, but it does not justify a large target increase', 'sub'),
+    p('From 2031, the model assigns $1.25 of net operating investment to each $1 of added sales in the main business, a 0.8 sales-to-investment ratio. Net investment means capex less depreciation plus the increase in working capital. Raising the ratio to 1.0 means $1 of net investment per added sales dollar. Packaging keeps its separate investment policy. Revenue, profit margins and 2027-30 spending stay fixed.'),
+    doc_table(['Capital-productivity assumption','Dec. 2026 value','Dec. 2030 target'],[
+        ['Existing 0.8 ratio','$56.14','$82.47'],
+        *[[label,f"${capital_cases[key]['dec2026_price_USD']:.2f}",f"${capital_cases[key]['dec2030_price_USD']:.2f}"] for label,key in [
+            ['1.0 in 2031-34 only','finite_reserve_100_through2034'],
+            ['1.0 in 2031-40 only','better_productivity_100_through2040'],
+            ['1.0 permanently from 2031','permanent_100_separate_hypothesis'],
+        ]],
+    ],[286,115,115]),Spacer(1,8),
+    *qa('Why not assume the new factories make later growth nearly free?',
+        'Intel reported $34.54B of construction in progress at year-end 2025, so substantial investment had not yet entered service. A factory shell is not perpetual production capacity: equipment must enter service, meet demand and eventually be replaced. The model already funds $124.5B in 2027-30. A temporary improvement in utilization is more defensible than treating all later growth as free.'),
+    *qa('Do historical results support a higher investment ratio?',
+        'A reconstructed 2018-20 Intel comparison gives about $0.73 of added sales per dollar of net fixed investment and selected working-capital uses. That is not a clean marginal forecast: timing, acquisitions and the product mix differ. TSMC had 2025 sales equal to 1.03 times net property and equipment, but that average stock ratio is not the same as incremental sales divided by net investment. Neither comparison establishes a permanent 1.0 ratio for Intel. I retain 0.8 and show 1.0 as upside.'),
+    *qa('If current model value is about $56, why is the 2030 target $82?',
+        'Cash accumulates and future profits move closer. The model rises from $56.14 at December 2026 to $82.47 at December 2030, or 10.09% annually. Buying at the $56.28 November 6 quote gives 9.64% because the price and holding period differ. That rise is largely the return for bearing the modeled risk, not proof of mispricing. Debt repayment reduces both cash and debt; it must not be counted again as extra upside.'),
+    p('The capital tests change net investment, not R&D expense. The implied incremental return on terminal net investment rises to 28.6% in the permanent 1.0 case, versus 23.1% in the existing case. That is a stronger operating assumption, not a fully capitalized economic ROIC measure. None of these tests changes the published target.','small'),
+    p('Sources: '+link('Intel 2025 capital assets',CAPITAL_SOURCES['manufacturer_2025']['Intel']['source'])+' | '+link('Intel 2020 historical statements',CAPITAL_SOURCES['intel_2020_historical']['source'])+' | '+link('TSMC 2025 annual filing',CAPITAL_SOURCES['manufacturer_2025']['TSMC']['source'])+'; independent capital and equity-return calculations, November 8.','small'),
 ])
 
 build_letter(OUT / 'm37_intel_defense_notes.pdf', notes_pages, 'DEFENSE NOTES')
@@ -819,34 +1006,34 @@ if '--pitch-and-notes' in __import__('sys').argv:
     print(json.dumps(files,indent=2));raise SystemExit(0)
 
 comparison_pages = [
-    [p('The pitch now includes an entry decision', 'title'), p('Comparison with public winning pitches | November 6, 2026', 'sub'),
-     p('The screen remains a conditional LONG at $40 or below. The November 6 price of $56.28 does not meet that entry rule. New research quantifies the recurring cash needed to justify buying now and compares packaging margins with reported industry economics. The operating forecast is unchanged: $82.47 core target, or $73.56 at the higher discount rate.'),
-     doc_table(['Area', 'Useful pattern in examples', 'Revised Intel pitch'], [
-         ['Business mechanism', 'Connect a specific driver to revenue and cash.', 'Market units x Intel unit share x ASP; then consolidated profit and investment.'],
-         ['Disagreement', 'Use a comparable dated expectation.', '2028 sales $90.01B versus S&P $83.72B, a 7.5% difference.'],
-         ['Recommendation', 'Own a forecast and show what changes it.', 'Conditional LONG at $40 or below; $82.47 core 2030 target; no new position at $56.28.'],
-         ['Evidence', 'Research constrains the forecast.', 'Unit/mix bridge; customer alternatives; packaging margin controls; contrary workload results retained.'],
-         ['Cash', 'Make growth investment visible.', '$124.5B near-term physical capex; tax, credits, minority cash and SBC counted once.'],
-         ['Failure tests', 'Tie risks to observable milestones.', 'Q4/H1 CPU, 2028 group profit/cash, 2030 factory recovery.'],
+    [p('A clear recommendation, with a valuation limit', 'title'), p('Comparison with public winning pitches | November 8, 2026', 'sub'),
+     p('The screen recommends LONG at the $56.28 reference price, with modest conviction and an $82.47 December 2030 target. The $40 entry condition is withdrawn. The main forecast gives 46.5% potential appreciation, or 9.6% annually; the higher-rate case gives $73.56 and 6.7%. This clarifies the directional judgment. It does not create new valuation upside or evidence of expected outperformance.'),
+     doc_table(['Area', 'Useful pattern in examples', 'Current Intel pitch'], [
+         ['Business mechanism', 'Connect drivers to revenue and cash.', 'Market units x Intel unit share x ASP; then consolidated profit and investment.'],
+         ['Disagreement', 'Compare with dated expectations.', '2028 sales $90.01B versus S&P $83.72B, a 7.5% difference.'],
+         ['Recommendation', 'State a direction and what changes it.', 'LONG at $56.28; $82.47 target; modest conviction and limited valuation cushion.'],
+         ['Peer valuation', 'Match dates, accounting and businesses.', 'Intel 31.3x versus AMD 25.5x 2027 adjusted earnings; no blanket cheapness claim.'],
+         ['Cash', 'Make growth investment visible.', '$124.5B near-term capex; tax, credits, minority cash and SBC counted once.'],
+         ['Failure tests', 'Tie risks to observable checkpoints.', 'Q4/H1 CPU delivery, 2028 group profit and later cash conversion.'],
      ], [90, 185, 241]), Spacer(1, 10),
-     p('The comparison is a selected sample across different competitions, horizons and rules. It cannot estimate the probability of winning M37. The conditional entry is a completed investment judgment under chosen return requirements. Its competition appeal still depends on the reasoning; no published special-approval requirement was found.', 'small'),
+     p('These examples come from different competitions, mandates and horizons. They cannot estimate a winning probability. A clear LONG answers the directional prompt more directly, but whether the return compensates for Intel execution risk remains the central investment judgment.', 'small'),
      p(link('Official M37 rules', URL['rules']) + ' | ' + link('UNC award archive', URL['unc']) + ' | ' + link('CFA past champions', URL['cfa']), 'small')],
-    [p('What the examples teach', 'title'), p('Borrow the reasoning, not their conclusions or numerical targets', 'sub'),
-     *qa('WMS | UNC 2024 first place', 'The deck connects material conversion, mix and market access to a forecast above consensus. Intel now has a similarly explicit sales disagreement, but its public market forecast is not proprietary evidence. The reader can check each step. ' + link('Official deck', URL['wms'])),
-     *qa('JBI | Columbia 2023 first place', 'Its renovation-versus-construction distinction explains why a business might be misclassified. Intel\'s analogous distinction is that lost shipment share need not mean shrinking sales. This is an analytical interpretation of public data, not a claim every investor misunderstands it. ' + link('Official deck', URL['jbi'])),
-     *qa('Cargojet | Waterloo 2024 global winner', 'Fleet utilization, routes and capital spending explain cash generation. Intel\'s counterpart is saleable factory output at a funded capital budget. The revised cash page makes the dependence visible rather than treating revenue as free cash. ' + link('Official presentation', URL['cargo'])),
-     *qa('What remains weaker?', 'The pitch does not establish a compelling entry at $56.28 under my chosen return requirements. A 12% annual return requires an equivalent $3.20B additional recurring cash stream from 2031 at the core rate, or $7.79B at the higher rate. Research has not justified adopting that increase. The 12% requirement is my judgment, not an M37 rule; 9.6% is not inherently an inadequate return.'),
-     *qa('What should stay out of the main ten pages?', 'Long accounting explanations, the whole source ledger and every scenario combination. Put them in the workbook and defense notes. The main screen should remain about the three claims and the consequences if they fail.')],
-    [p('What the research establishes', 'title'), p('A completed decision can still depend on uncertain forecasts', 'sub'),
-     *qa('The entry decision is made', 'Conditional LONG at $40 or below; no new position at the $56.28 reference quote. Core annual appreciation is 9.6%, or 6.7% at the higher discount rate. The chosen return requirements demand more compensation for execution risk. Research has not justified raising the forecast or adding omitted asset value. This is a decision, not a pending search for a higher target.'),
-     *qa('CPU growth and factory recovery remain forecasts', 'The model assumes $31.74B of 2027 CPU sales, $7B gross packaging sales and $2.50B of Foundry profit in 2030. Exact mix and customer economics are not observed. These assumptions have explicit stresses and monitoring thresholds. They are not facts that another research pass can make certain.'),
-     *qa('Calculations and asset treatment have been checked', 'Cash-flow and valuation reconciliations passed. Equity holdings, receivables, cash income and minority claims were reviewed; no justified extra asset value was established. R&D stays expensed, so the terminal metric is return on modeled net investment. A negative finding closes an investigation without increasing the target.'),
-     *qa('Financing has a defined evidence limit', 'Disclosed revolver capacity and maturities fit the illustrative draw. Amended pricing, fees and covenants were not located in reviewed filings. The 6%/8%/10% scenarios measure interest; future access is assumed and incremental fees are not modeled. That limits the funding claim without turning it into an endless research task.'),
-     *qa('Only one required package item is outstanding', 'The current resume is not yet included. The ten-page screen has Thomas Ou, Class of 2028 and a 2030 horizon. The official page requires neither an interview nor three supplements, and no special approval rule for an entry condition was found. The defense notes and comparison are preparation materials. Nothing has been submitted.'),
-     *qa('What would reopen the analysis?', 'Material earnings, customer terms, capital needs, a calculation error or a changed price and horizon. An interview reply could contribute evidence, but silence is not a blocker. A conditional long may be less compelling than a strong current-price opportunity; more sensitivity tables alone do not solve that competition weakness.')],
+    [p('What the examples teach', 'title'), p('Use their analytical structure; keep the conclusion grounded in Intel', 'sub'),
+     *qa('WMS | UNC 2024 first place', 'The deck connects material conversion, mix and market access to an above-consensus forecast. Intel has an explicit sales disagreement, but the underlying industry estimates are public and the execution path remains uncertain. ' + link('Official deck', URL['wms'])),
+     *qa('JBI | Columbia 2023 first place', 'Its renovation-versus-construction distinction explains potential business misclassification. Intel has a useful distinction between shipment share and absolute CPU revenue. This is an interpretation of public data, not proof that investors have missed it. ' + link('Official deck', URL['jbi'])),
+     *qa('Cargojet | Waterloo 2024 global winner', 'Fleet utilization and capital spending explain cash generation. Intel needs saleable factory output and sustained cash after funding capacity. The cash bridge makes that dependence visible. ' + link('Official presentation', URL['cargo'])),
+     *qa('What remains weaker?', 'The model gives $56.14 at December 2026, close to the $56.28 November 6 reference quote. It does not establish a large current valuation discount. Intel also trades above AMD on 2027 adjusted P/E. A 9.6% central annual return falls to 6.7% at a higher discount rate and can disappear under combined setbacks. The policy revision does not eliminate these economic limits.'),
+     *qa('What belongs outside the main screen?', 'Detailed accounting, the source ledger, historical policy and the full sensitivity set belong in the workbook and defense notes. The ten-page screen should explain the three business claims, valuation and reasons to change the recommendation.')],
+    [p('What changed, and what did not', 'title'), p('The recommendation changed through judgment; the financial forecast did not', 'sub'),
+     *qa('The $40 rule was discretionary', 'It required 15% annually in the higher-rate core and 12% in one adverse case. Neither the user nor M37 required those hurdles. They were chosen after seeing model outputs. On November 8, the recommendation changed to a modest-conviction LONG that accepts the existing modeled return. This is a policy revision, not new evidence of mispricing.'),
+     *qa('The operating case is still demanding', 'It assumes $31.74B of 2027 CPU sales, $7B gross packaging sales and $2.50B Foundry profit in 2030. The forecast was previously called favorable and selected after earlier outputs were known. Public data support the mechanisms, but not certainty about future mix, fees or delivery.'),
+     *qa('The new research tests earnings against cash', 'The 2027 adjusted-EPS proxy is $2.50 versus published $1.80, with accounting differences. Yet analysts already expect free cash flow to recover in 2028. The $82.47 target is about 13 times modeled 2030 adjusted earnings but 25 times economic owner cash excluding finite credits. Higher earnings alone do not establish a bargain.'),
+     *qa('Commitments and alternatives were checked', 'The existing working-capital allowance includes the substrate program; deducting it again would double count. A refreshed SpaceX screen did not establish a stronger replacement: its better return depends on higher future rental renewal prices. Neither check supplies additional Intel valuation upside.'),
+     *qa('What remains before submission?', 'Attach a current resume to the ten-page screen. Thomas Ou, Class of 2028 is included. Defense notes, comparison and workbook are preparation materials; M37 does not request three separate supplements. Nothing has been submitted.'),
+     *qa('When should the recommendation change?', 'When CPU delivery, mix, factory economics or investment needs materially alter durable cash and the return at the available price. Price declines alone do not strengthen the case. No winning probability or guaranteed return is claimed.')],
 ]
 build_letter(OUT / 'm37_intel_pitch_comparison.pdf', comparison_pages, 'COMPARATIVE REVIEW')
-manifest = {'built_utc': datetime.now(timezone.utc).isoformat(), 'submitted': False, 'recommendation_finalized': True, 'recommendation': 'CONDITIONAL LONG AT OR BELOW $40', 'conviction': 'conditional entry only', 'administratively_ready': False, 'model_sha256': hashlib.sha256((THESIS / 'root/active_case.json').read_bytes()).hexdigest(), 'files': [], 'visual_qa': 'pending'}
+manifest = {'built_utc': datetime.now(timezone.utc).isoformat(), 'submitted': False, 'recommendation_finalized': True, 'recommendation': 'LONG AT $56.28 REFERENCE PRICE', 'conviction': 'modest; limited initial valuation cushion', 'administratively_ready': False, 'model_sha256': hashlib.sha256((THESIS / 'root/active_case.json').read_bytes()).hexdigest(), 'files': [], 'visual_qa': 'pending'}
 for name, expected in [('m37_intel_initial_screen.pdf', 10), ('m37_intel_defense_notes.pdf', len(notes_pages)), ('m37_intel_pitch_comparison.pdf', 3)]:
     file = OUT / name
     reader = PdfReader(file)

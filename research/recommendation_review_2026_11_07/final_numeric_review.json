@@ -1,0 +1,208 @@
+{
+  "reviewed_utc": "2026-11-07T06:05:13.751847+00:00",
+  "scope": "Read-only quant and recommendation-boundary review of main1/7/10anddefense1/7/10. PDF text inspected in full on these pages; not a visual layout review or new source-evidence audit.",
+  "verdict": "pass",
+  "blocking_issues": [],
+  "documents": {
+    "m37_intel_initial_screen.pdf": {
+      "path": "/Users/thomasou/Documents/Codex/2026-11-02/lo/output/pdf/m37_intel_initial_screen.pdf",
+      "sha256": "7753a57e632bf4cdd732da9a376101adc793f4b4cefd03ceed3a7755ece2416b",
+      "pages": 10,
+      "pages_reviewed": [
+        1,
+        7,
+        10
+      ]
+    },
+    "m37_intel_defense_notes.pdf": {
+      "path": "/Users/thomasou/Documents/Codex/2026-11-02/lo/output/pdf/m37_intel_defense_notes.pdf",
+      "sha256": "0098257b3b7536990375ffee7899dbbdbebf6dca776aa0cc9470c64f9a71851e",
+      "pages": 11,
+      "pages_reviewed": [
+        1,
+        7,
+        10
+      ]
+    }
+  },
+  "checks": [
+    {
+      "check": "main page count",
+      "passed": true,
+      "evidence": "Ten-page screen retained."
+    },
+    {
+      "check": "explicit current action",
+      "passed": true,
+      "evidence": "Main1 promotes the no-initiation action rather than hiding it in a footer."
+    },
+    {
+      "check": "dual policy source definition",
+      "passed": true,
+      "evidence": "Unchanged15%higher-rate core and12%selected funded joint requirements."
+    },
+    {
+      "check": "entry ceilings",
+      "passed": true,
+      "evidence": "Recomputed41.18and40.45; lower ceiling rounded down to40."
+    },
+    {
+      "check": "current-price target higher-rate core",
+      "passed": true,
+      "evidence": "Independently computed target=100.527629052675; printed100.53."
+    },
+    {
+      "check": "current-price target funded joint",
+      "passed": true,
+      "evidence": "Independently computed target=90.081895820912; printed90.08."
+    },
+    {
+      "check": "required target increase higher-rate core",
+      "passed": true,
+      "evidence": "Computed36.659187579794%; printed36.7%."
+    },
+    {
+      "check": "required target increase funded joint",
+      "passed": true,
+      "evidence": "Computed39.148729638617%; printed39.1%."
+    },
+    {
+      "check": "main10 annual return core entry56.28",
+      "passed": true,
+      "evidence": "Computed9.642918931071%."
+    },
+    {
+      "check": "main10 annual return core entry40",
+      "passed": true,
+      "evidence": "Computed19.044434826824%."
+    },
+    {
+      "check": "main10 annual return higher entry56.28",
+      "passed": true,
+      "evidence": "Computed6.664122580714%."
+    },
+    {
+      "check": "main10 annual return higher entry40",
+      "passed": true,
+      "evidence": "Computed15.810216589572%."
+    },
+    {
+      "check": "main10 annual return joint entry56.28",
+      "passed": true,
+      "evidence": "Computed3.430722078710%."
+    },
+    {
+      "check": "main10 annual return joint entry40",
+      "passed": true,
+      "evidence": "Computed12.299562740856%."
+    },
+    {
+      "check": "generic diagnostic distinguished",
+      "passed": true,
+      "evidence": "Notes7 explicitly separates12%cash diagnostic from dual policy; notes10 repeats the distinction."
+    },
+    {
+      "check": "generic diagnostic extra cash rate0.10625",
+      "passed": true,
+      "evidence": "Extra2031cash=3.197979176354B, growing3%perpetually; core baseline target at the indicated rate."
+    },
+    {
+      "check": "generic diagnostic total cash rate0.10625",
+      "passed": true,
+      "evidence": "Totalcash=23.923499327294B; increase=15.430151586369%."
+    },
+    {
+      "check": "generic diagnostic extra cash rate0.11555",
+      "passed": true,
+      "evidence": "Extra2031cash=7.787709509733B, growing3%perpetually; core baseline target at the indicated rate."
+    },
+    {
+      "check": "generic diagnostic total cash rate0.11555",
+      "passed": true,
+      "evidence": "Totalcash=28.513229660674B; increase=37.575459882389%."
+    },
+    {
+      "check": "delay stress ceiling",
+      "passed": true,
+      "evidence": "Recomputed37.173292565850; clearly diagnostic rather than new recommendation."
+    },
+    {
+      "check": "no automatic new forecast",
+      "passed": true,
+      "evidence": "Reverse targets and margin/cash burdens are requirements or diagnostics, not selected forecast changes."
+    },
+    {
+      "check": "price fall not automatic purchase",
+      "passed": true,
+      "evidence": "Both price and underlying case must qualify; milestones are checkpoints."
+    },
+    {
+      "check": "remaining horizon update",
+      "passed": true,
+      "evidence": "No implication of fixing4.1506years after new reporting dates."
+    },
+    {
+      "check": "conditional direction does not imply short",
+      "passed": true,
+      "evidence": "No bearish reversal manufactured from failing long return requirements."
+    },
+    {
+      "check": "selection chronology disclosed",
+      "passed": true,
+      "evidence": "No falsely prospective or precommitted policy claim."
+    }
+  ],
+  "math": {
+    "reference_quote_USD": 56.28,
+    "horizon_years": 4.1505817932922655,
+    "core_target_USD": 82.47015162680005,
+    "higher_rate_target_USD": 73.56082736404235,
+    "selected_funded_joint_target_USD": 64.7378499644682,
+    "required_current_price_higher_core_target_USD": 100.52762905267535,
+    "required_current_price_joint_target_USD": 90.08189582091165,
+    "required_higher_core_increase": 0.36659187579794383,
+    "required_joint_increase": 0.3914872963861744,
+    "ceilings_USD": [
+      41.182741531474775,
+      40.445931591445024
+    ],
+    "generic12pct_cash_diagnostics": [
+      {
+        "asset_rate": 0.10625,
+        "extra2031cash_B": 3.1979791763535657,
+        "total2031cash_B": 23.92349932729449,
+        "increase": 0.15430151586368654
+      },
+      {
+        "asset_rate": 0.11555,
+        "extra2031cash_B": 7.78770950973328,
+        "total2031cash_B": 28.513229660674202,
+        "increase": 0.37575459882389123
+      }
+    ]
+  },
+  "material_rounding_correction": {
+    "prior_error": "39.2%wasanincorrectone-decimalroundingof39.1487296386%.",
+    "correct_value": "39.1%",
+    "final_main10_and_defense1_verified": true
+  },
+  "sources": [
+    "data/active_case.json",
+    "data/decision_policy.json",
+    "data/expected_results.json",
+    "src/intel_research/model.py",
+    "research/history/intel_fundamental_rebuild_2026_11_06/valuation/valuation_rebuild_results.json"
+  ],
+  "runtime_input_sha256": {
+    "active_case.json": "7ffb6154d2eb4f1e7a1754c9aa9a6bbe0c6777bfbf463b93f1706a14a5fcf8c7",
+    "decision_policy.json": "17befdc0af3bf445c448483d3532e3827b40d0fabb133868799c678573fb8a6c",
+    "cpu_ramp.json": "da0f7983a9cdedee6983225e0741529a061976423ca264cf815145d5df55b55c",
+    "host_policy.json": "e300b5feb6fd2ad08d02bc73cf2b836c5e3e45711c2ac6a4151bb7dc2c6459db",
+    "packaging_policy.json": "896ca70ede809c52d30ea3a4919b7ab84218e5ce8fc8e99fbc2a42fbe2e4fcbb",
+    "quarterly_base.json": "3ea5c6fe2b84027655be3b1c2d1b13be81bba1cf0d874f42667f236c60759f89",
+    "quarterly_policy.json": "36280437fdc7a30d2ac51528fa97fdd4f2342def0cc80e6257c3d1560126f3bc",
+    "funding_policy.json": "4003cf8e553cc8771cd5150bab4658db554c3badc4c5eb02bb549b6e996c53e8"
+  },
+  "remaining_investment_limit": "The revised pages make the current action and price-or-evidence conditions explicit. They do not claim to establish a current-price bargain, an executable short or a probability of winning.",
+  "changes": "Only this review record written. No PDF, model, Git history or other source changed."
+}

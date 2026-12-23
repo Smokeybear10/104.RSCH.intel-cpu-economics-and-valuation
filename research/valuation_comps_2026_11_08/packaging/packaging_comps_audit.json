@@ -1,0 +1,725 @@
+{
+  "as_of": "2026-11-06 regular market close",
+  "researched_on": "2026-11-08",
+  "output_units": "USD billions for derived monetary amounts unless otherwise named; ratios unrounded",
+  "sources": {
+    "amkr_q3": {
+      "url": "https://www.sec.gov/Archives/edgar/data/1047127/000104712726000052/amkr-20260930.htm",
+      "title": "Amkor Q3 2026 Form 10-Q",
+      "period_end": "2026-09-30",
+      "type": "primary SEC filing",
+      "access_date": "2026-11-08"
+    },
+    "amkr_fy": {
+      "url": "https://www.sec.gov/Archives/edgar/data/1047127/000104712726000014/amkr-20251231.htm",
+      "title": "Amkor FY2025 Form 10-K",
+      "period_end": "2025-12-31",
+      "type": "primary audited SEC filing",
+      "access_date": "2026-11-08"
+    },
+    "amkr_stats": {
+      "url": "https://stockanalysis.com/stocks/amkr/statistics/",
+      "title": "Amkor statistics",
+      "type": "secondary market-data screen",
+      "price_timestamp": "2026-11-06 16:00 EST",
+      "access_date": "2026-11-08"
+    },
+    "amkr_forecast": {
+      "url": "https://stockanalysis.com/stocks/amkr/forecast/",
+      "title": "Amkor forecast",
+      "type": "secondary S&P Global consensus redistribution",
+      "provider_updated": "2026-10-28",
+      "access_date": "2026-11-08"
+    },
+    "asx_q3": {
+      "url": "https://www.sec.gov/Archives/edgar/data/1122411/000095010326016324/dp255760_6k.htm",
+      "title": "ASE Q3 2026 earnings release on Form 6-K",
+      "period_end": "2026-09-30",
+      "type": "primary unaudited Taiwan-IFRS earnings summary",
+      "publication_date": "2026-10-29",
+      "access_date": "2026-11-08"
+    },
+    "asx_fy": {
+      "url": "https://www.sec.gov/Archives/edgar/data/1122411/000119312526135585/d50802d20f.htm",
+      "title": "ASE FY2025 Form 20-F",
+      "period_end": "2025-12-31",
+      "type": "primary audited IFRS SEC filing",
+      "publication_date": "2026-04-01",
+      "access_date": "2026-11-08"
+    },
+    "asx_q4_release": {
+      "url": "https://www.sec.gov/Archives/edgar/data/1122411/000095010326001662/dp241167_6k.htm",
+      "title": "ASE FY2025 earnings presentation",
+      "period_end": "2025-12-31",
+      "type": "primary unaudited issuer earnings presentation",
+      "publication_date": "2026-02-05",
+      "access_date": "2026-11-08"
+    },
+    "asx_q1": {
+      "url": "https://www.sec.gov/Archives/edgar/data/1122411/000119312526329634/d174900d6k.htm",
+      "title": "ASE March 2026 interim statements",
+      "period_end": "2026-03-31",
+      "type": "primary SEC financial statements",
+      "access_date": "2026-11-08"
+    },
+    "asx_stats": {
+      "url": "https://stockanalysis.com/stocks/asx/statistics/",
+      "title": "ASE statistics",
+      "type": "secondary market-data screen",
+      "price_timestamp": "2026-11-06 16:00 EST",
+      "access_date": "2026-11-08"
+    },
+    "asx_forecast": {
+      "url": "https://stockanalysis.com/stocks/asx/forecast/",
+      "title": "ASE forecast",
+      "type": "secondary S&P Global consensus redistribution",
+      "provider_updated": "2026-10-12",
+      "access_date": "2026-11-08"
+    },
+    "fx": {
+      "url": "https://www.cbc.gov.tw/tw/mp-1.html",
+      "title": "Central Bank of the Republic of China (Taiwan), important indicators",
+      "type": "primary official FX",
+      "date": "2026-11-06",
+      "locator": "Important indicators: NTD/USD interbank closing exchange rate, 2026-11-06, 32.768",
+      "access_date": "2026-11-08"
+    }
+  },
+  "methodology": {
+    "ttm_period": "2025-10-01/2026-09-30",
+    "ttm_formula": "FY2025 + nine months ended Sep30,2026 - nine months ended Sep30,2025",
+    "simple_ev_formula": "regular close * outside shares / ADS ratio + carrying financial debt + book NCI - verified cash and short-term investments",
+    "lease_convention": "Main simple EV excludes finance and operating leases; Amkor lease-inclusive variants supplied. ASE current lease amounts unresolved. Not a lease-normalized EV comparison.",
+    "ebitda_formula": "Operating EBIT + cash-flow depreciation and amortization. No SBC add-back. Distinct from issuer adjusted EBITDA.",
+    "fx_convention": "ASE all TWD TTM flows and balance data translated at Nov6 CBC32.768TWD/USD. This is a spot-translated comparison, not reported historical USD revenue.",
+    "cash_flow_convention": "Gross PP&E cash and net PP&E cash are separate. Net PP&E deducts asset-sale proceeds but not grants. Neither measure is maintenance capex.",
+    "nci": "Book noncontrolling interest is a practical proxy, not a market-value appraisal.",
+    "limitations": "No pension deficit, option value, post-quarter capital events or residual equity-method asset valuation adjustments. Financial debt uses carrying values, not fair values. TTM balances/flows are historical and do not establish forward fair value."
+  },
+  "companies": {
+    "AMKR": {
+      "name": "Amkor Technology",
+      "group": "outsourced assembly and test",
+      "status": "usable primary-filed simple EV; lease treatment explicit",
+      "inputs": {
+        "price_usd": {
+          "value": 32.82,
+          "unit": "USD/share",
+          "period": "2026-11-06 regular close",
+          "source_id": "amkr_stats",
+          "locator": "Price header; exclude $32.85 after-hours quote"
+        },
+        "shares_outstanding": {
+          "value": 247810189,
+          "unit": "common shares",
+          "period": "2026-10-20",
+          "source_id": "amkr_q3",
+          "locator": "Cover, rendered line51",
+          "note": "Latest cover-date shares; not weighted average or float; assumes no material subsequent change through Nov6"
+        },
+        "cash": {
+          "value": 1603015,
+          "unit": "USD thousands",
+          "period": "2026-09-30",
+          "source_id": "amkr_q3",
+          "locator": "Consolidated balance sheet, cash and cash equivalents"
+        },
+        "st_investments": {
+          "value": 773181,
+          "unit": "USD thousands",
+          "period": "2026-09-30",
+          "source_id": "amkr_q3",
+          "locator": "Consolidated balance sheet, short-term investments at fair value"
+        },
+        "current_debt": {
+          "value": 149502,
+          "unit": "USD thousands",
+          "period": "2026-09-30",
+          "source_id": "amkr_q3",
+          "locator": "Balance sheet, short-term borrowings and current long-term debt"
+        },
+        "long_debt": {
+          "value": 2317733,
+          "unit": "USD thousands",
+          "period": "2026-09-30",
+          "source_id": "amkr_q3",
+          "locator": "Balance sheet, long-term debt",
+          "note": "Carrying amount, net of issuance costs"
+        },
+        "principal_debt": {
+          "value": 2495821,
+          "unit": "USD thousands",
+          "period": "2026-09-30",
+          "source_id": "amkr_q3",
+          "locator": "Note11, total contractual debt before $28.586M debt costs"
+        },
+        "nci": {
+          "value": 36526,
+          "unit": "USD thousands",
+          "period": "2026-09-30",
+          "source_id": "amkr_q3",
+          "locator": "Balance sheet, non-controlling interests in subsidiaries",
+          "note": "Book NCI proxy; not market value"
+        },
+        "st_finance_lease": {
+          "value": 43841,
+          "unit": "USD thousands",
+          "period": "2026-09-30",
+          "source_id": "amkr_q3",
+          "locator": "Note10 accrued expenses"
+        },
+        "lt_finance_lease": {
+          "value": 117700,
+          "unit": "USD thousands",
+          "period": "2026-09-30",
+          "source_id": "amkr_q3",
+          "locator": "Note1, Leases; $117.7M",
+          "note": "Rounded issuer note"
+        },
+        "st_operating_lease": {
+          "value": 21279,
+          "unit": "USD thousands",
+          "period": "2026-09-30",
+          "source_id": "amkr_q3",
+          "locator": "Balance sheet"
+        },
+        "lt_operating_lease": {
+          "value": 62221,
+          "unit": "USD thousands",
+          "period": "2026-09-30",
+          "source_id": "amkr_q3",
+          "locator": "Balance sheet"
+        },
+        "fy2025_revenue": {
+          "value": 6707981,
+          "unit": "USD thousands",
+          "period": "2025-01-01/2025-12-31",
+          "source_id": "amkr_fy",
+          "locator": "Consolidated statements of income"
+        },
+        "fy2025_ebit": {
+          "value": 467385,
+          "unit": "USD thousands",
+          "period": "2025-01-01/2025-12-31",
+          "source_id": "amkr_fy",
+          "locator": "Consolidated statements of income"
+        },
+        "fy2025_da": {
+          "value": 642008,
+          "unit": "USD thousands",
+          "period": "2025-01-01/2025-12-31",
+          "source_id": "amkr_fy",
+          "locator": "Consolidated statements of cash flows"
+        },
+        "fy2025_cfo": {
+          "value": 1095606,
+          "unit": "USD thousands",
+          "period": "2025-01-01/2025-12-31",
+          "source_id": "amkr_fy",
+          "locator": "Consolidated statements of cash flows"
+        },
+        "fy2025_gross_ppe_cash": {
+          "value": 904614,
+          "unit": "USD thousands",
+          "period": "2025-01-01/2025-12-31",
+          "source_id": "amkr_fy",
+          "locator": "Consolidated statements of cash flows"
+        },
+        "fy2025_ppe_sale_proceeds": {
+          "value": 110279,
+          "unit": "USD thousands",
+          "period": "2025-01-01/2025-12-31",
+          "source_id": "amkr_fy",
+          "locator": "Consolidated statements of cash flows"
+        },
+        "fy2025_parent_net_income": {
+          "value": 373895,
+          "unit": "USD thousands",
+          "period": "2025-01-01/2025-12-31",
+          "source_id": "amkr_fy",
+          "locator": "Consolidated statements of income"
+        },
+        "ytd2026_revenue": {
+          "value": 5573223,
+          "unit": "USD thousands",
+          "period": "2026-01-01/2026-09-30",
+          "source_id": "amkr_q3",
+          "locator": "Consolidated statements of income"
+        },
+        "ytd2026_ebit": {
+          "value": 524852,
+          "unit": "USD thousands",
+          "period": "2026-01-01/2026-09-30",
+          "source_id": "amkr_q3",
+          "locator": "Consolidated statements of income"
+        },
+        "ytd2026_da": {
+          "value": 537115,
+          "unit": "USD thousands",
+          "period": "2026-01-01/2026-09-30",
+          "source_id": "amkr_q3",
+          "locator": "Consolidated statements of cash flows"
+        },
+        "ytd2026_cfo": {
+          "value": 868345,
+          "unit": "USD thousands",
+          "period": "2026-01-01/2026-09-30",
+          "source_id": "amkr_q3",
+          "locator": "Consolidated statements of cash flows"
+        },
+        "ytd2026_gross_ppe_cash": {
+          "value": 1236806,
+          "unit": "USD thousands",
+          "period": "2026-01-01/2026-09-30",
+          "source_id": "amkr_q3",
+          "locator": "Consolidated statements of cash flows"
+        },
+        "ytd2026_ppe_sale_proceeds": {
+          "value": 35993,
+          "unit": "USD thousands",
+          "period": "2026-01-01/2026-09-30",
+          "source_id": "amkr_q3",
+          "locator": "Consolidated statements of cash flows"
+        },
+        "ytd2026_parent_net_income": {
+          "value": 447717,
+          "unit": "USD thousands",
+          "period": "2026-01-01/2026-09-30",
+          "source_id": "amkr_q3",
+          "locator": "Consolidated statements of income"
+        },
+        "ytd2025_revenue": {
+          "value": 4819935,
+          "unit": "USD thousands",
+          "period": "2025-01-01/2025-09-30",
+          "source_id": "amkr_q3",
+          "locator": "Consolidated statements of income"
+        },
+        "ytd2025_ebit": {
+          "value": 282417,
+          "unit": "USD thousands",
+          "period": "2025-01-01/2025-09-30",
+          "source_id": "amkr_q3",
+          "locator": "Consolidated statements of income"
+        },
+        "ytd2025_da": {
+          "value": 476277,
+          "unit": "USD thousands",
+          "period": "2025-01-01/2025-09-30",
+          "source_id": "amkr_q3",
+          "locator": "Consolidated statements of cash flows"
+        },
+        "ytd2025_cfo": {
+          "value": 451126,
+          "unit": "USD thousands",
+          "period": "2025-01-01/2025-09-30",
+          "source_id": "amkr_q3",
+          "locator": "Consolidated statements of cash flows"
+        },
+        "ytd2025_gross_ppe_cash": {
+          "value": 472531,
+          "unit": "USD thousands",
+          "period": "2025-01-01/2025-09-30",
+          "source_id": "amkr_q3",
+          "locator": "Consolidated statements of cash flows"
+        },
+        "ytd2025_ppe_sale_proceeds": {
+          "value": 5142,
+          "unit": "USD thousands",
+          "period": "2025-01-01/2025-09-30",
+          "source_id": "amkr_q3",
+          "locator": "Consolidated statements of cash flows"
+        },
+        "ytd2025_parent_net_income": {
+          "value": 202134,
+          "unit": "USD thousands",
+          "period": "2025-01-01/2025-09-30",
+          "source_id": "amkr_q3",
+          "locator": "Consolidated statements of income"
+        }
+      },
+      "ttm_usd_bn": {
+        "revenue": 7.461269,
+        "ebit": 0.70982,
+        "da": 0.702846,
+        "cfo": 1.512825,
+        "gross_ppe_cash": 1.668889,
+        "ppe_sale_proceeds": 0.14113,
+        "parent_net_income": 0.619478,
+        "operating_ebitda": 1.412666,
+        "net_ppe_cash": 1.527759,
+        "cfo_less_gross_ppe": -0.15606399999999998,
+        "cfo_less_net_ppe": -0.014934000000000003
+      },
+      "metrics": {
+        "equity_usd_bn": 8.133130402980001,
+        "interest_bearing_debt_carrying_usd_bn": 2.467235,
+        "cash_st_investments_usd_bn": 2.376196,
+        "book_nci_usd_bn": 0.036526,
+        "simple_ev_ex_leases_usd_bn": 8.260695402980001,
+        "ev_sales": 1.107143490333883,
+        "ev_ebit": 11.63773266881745,
+        "ev_operating_ebitda": 5.847592709798354,
+        "gross_cash_capex_sales": 0.22367361369761635,
+        "net_cash_capex_sales": 0.2047586007152403,
+        "ebit_margin": 0.09513395107454242,
+        "operating_ebitda_margin": 0.18933320860030647,
+        "equity_over_ttm_parent_income": 13.129006038923094,
+        "ev_incl_finance_leases_usd_bn": 8.422236402980001,
+        "ev_incl_all_leases_usd_bn": 8.505736402980002,
+        "ev_using_principal_debt_usd_bn": 8.289281402980002,
+        "ev_operating_ebitda_incl_finance_leases": 5.961944580658132,
+        "ev_operating_ebitda_incl_all_leases": 6.021052678396735,
+        "ev_sales_incl_finance_leases": 1.1287940969532129,
+        "ev_ebit_incl_finance_leases": 11.865312900425462
+      },
+      "fy2027_adjusted_eps": null,
+      "fy2027_pe": null,
+      "fy2028_adjusted_eps": null,
+      "forward_exclusion": "StockAnalysis publicly exposes FY2026 EPS2.50, marked non-GAAP adjusted. FY2027 and2028 are Upgrade/Pro. Generic forward P/E11.98 does not verify calendar-year2027 basis.",
+      "provider_screen_for_audit_only": {
+        "ev_usd_bn": 8.47,
+        "ev_ebitda": 6.0,
+        "ev_ebit": 11.94,
+        "forward_pe": 11.98,
+        "ttm_ebit_usd_bn": 0.70943
+      },
+      "audit_observations": [
+        "Exact filing TTM operating EBIT is709.820M, versus screen709.43M; not silently reconciled.",
+        "Provider total debt2.71B approximately includes carrying financial debt2.467235B + finance leases0.161541B + operating leases0.0835B =2.712276B. Thus public6.00x and our simple ex-lease ratio use different numerators.",
+        "Primary issuer EBITDA adds interest and taxes to net income and therefore retains other income. EBIT+D&A avoids that difference.",
+        "Convertibles principal1.15B is included as debt; strike106.37USD is above32.82close and Q3filing says early conversion triggers unmet. No if-converted shares added.",
+        "TTM gross cashPP&E1.669B exceeds CFO1.513B; positive EBITDA does not imply excess cash after expansion.",
+        "FY2025 advanced-products share82.8% includes flip-chip,memory,wafer-level and related test, not only leading-edge AI chiplet packaging."
+      ],
+      "comparison_use": "Relevant OSAT economic benchmark for outsourced assembly/test margins and cash needs. Does not prove Intel advanced-packaging unit value or justify adding a packaging EV onto consolidated Intel DCF."
+    },
+    "ASX": {
+      "name": "ASE Technology Holding",
+      "group": "packaging/testing plus electronics manufacturing services",
+      "status": "conditional illustration only; exact Sep30 net shares and eligible financial assets unresolved",
+      "headline_ev_sales": null,
+      "headline_ev_ebitda": null,
+      "inputs": {
+        "price_usd": {
+          "value": 31.63,
+          "unit": "USD/ADS",
+          "period": "2026-11-06 regular close",
+          "source_id": "asx_stats",
+          "locator": "Price header; exclude $32.15 after-hours quote"
+        },
+        "ordinary_shares_per_ads": {
+          "value": 2,
+          "unit": "ordinary shares/ADS",
+          "period": "2025 annual filing",
+          "source_id": "asx_fy",
+          "locator": "Cover, registered securities footnote"
+        },
+        "issued_shares_including_subsidiary_treasury": {
+          "value": 4488092493,
+          "unit": "ordinary shares",
+          "period": "2026-09-30",
+          "source_id": "asx_q3",
+          "locator": "3Q26 Results Highlights, shares/EPS paragraph",
+          "note": "Includes treasury stock owned by subsidiaries; not confirmed net outside shares"
+        },
+        "last_verified_subsidiary_treasury_shares": {
+          "value": 72941000,
+          "unit": "ordinary shares",
+          "period": "2026-03-31",
+          "source_id": "asx_q1",
+          "locator": "Note equity, Treasury shares, page63",
+          "note": "Same balance also FY2024/FY2025; carrying this count to Sep30 is an explicit assumption, not verified fact"
+        },
+        "q3_weighted_average_basic_shares": {
+          "value": 4403114522,
+          "unit": "ordinary shares",
+          "period": "Q3 2026",
+          "source_id": "asx_q3",
+          "locator": "3Q26 Results Highlights, shares/EPS paragraph",
+          "note": "NOT appropriate period-end market-cap denominator"
+        },
+        "fx_twd_per_usd": {
+          "value": 32.768,
+          "unit": "TWD/USD",
+          "period": "2026-11-06 Taiwan interbank close",
+          "source_id": "fx",
+          "locator": "Important indicators",
+          "note": "Same date, earlier timezone than New York close; translate all TWD flows/balances at this spot convention"
+        },
+        "cash": {
+          "value": 88421,
+          "unit": "TWD millions",
+          "period": "2026-09-30",
+          "source_id": "asx_q3",
+          "locator": "Summary consolidated balance sheet"
+        },
+        "current_financial_assets_unclassified": {
+          "value": 19517,
+          "unit": "TWD millions",
+          "period": "2026-09-30",
+          "source_id": "asx_q3",
+          "locator": "Summary consolidated balance sheet",
+          "note": "NOT automatically eligible short-term cash investments: composition/restrictions not verified; exclusion makes EV conservative"
+        },
+        "st_borrowings": {
+          "value": 70428,
+          "unit": "TWD millions",
+          "period": "2026-09-30",
+          "source_id": "asx_q3",
+          "locator": "Summary consolidated balance sheet"
+        },
+        "current_long_debt": {
+          "value": 5141,
+          "unit": "TWD millions",
+          "period": "2026-09-30",
+          "source_id": "asx_q3",
+          "locator": "Summary consolidated balance sheet"
+        },
+        "bonds": {
+          "value": 42201,
+          "unit": "TWD millions",
+          "period": "2026-09-30",
+          "source_id": "asx_q3",
+          "locator": "Summary consolidated balance sheet"
+        },
+        "lt_borrowings": {
+          "value": 276633,
+          "unit": "TWD millions",
+          "period": "2026-09-30",
+          "source_id": "asx_q3",
+          "locator": "Summary consolidated balance sheet"
+        },
+        "nci": {
+          "value": 31088,
+          "unit": "TWD millions",
+          "period": "2026-09-30",
+          "source_id": "asx_q3",
+          "locator": "Summary consolidated balance sheet",
+          "note": "Book NCI proxy; not market value"
+        },
+        "fy2025_full_ifrs_operating_profit": {
+          "value": 51420.826,
+          "unit": "TWD millions",
+          "period": "FY2025",
+          "source_id": "asx_fy",
+          "locator": "Consolidated statement of profit or loss, PROFIT FROM OPERATIONS"
+        },
+        "fy2025_other_operating_income": {
+          "value": 665.293,
+          "unit": "TWD millions",
+          "period": "FY2025",
+          "source_id": "asx_fy",
+          "locator": "Consolidated statement of profit or loss, OTHER OPERATING INCOME AND EXPENSES, NET",
+          "note": "Subtract to match quarterly management earnings-summary operating-income convention"
+        },
+        "fy2025_revenue": {
+          "value": 645387.71,
+          "unit": "TWD millions",
+          "period": "2025-01-01/2025-12-31",
+          "source_id": "asx_fy",
+          "locator": "Consolidated statements of income/revenue segment tables"
+        },
+        "fy2025_ebit_comparable_management": {
+          "value": 50755.533,
+          "unit": "TWD millions",
+          "period": "2025-01-01/2025-12-31",
+          "source_id": "asx_fy",
+          "locator": "Consolidated statements of income/revenue segment tables",
+          "note": "FY2025 audited operating profit less other operating income to align with quarterly earnings release"
+        },
+        "fy2025_da": {
+          "value": 67439.837,
+          "unit": "TWD millions",
+          "period": "2025-01-01/2025-12-31",
+          "source_id": "asx_fy",
+          "locator": "Consolidated statements of cash flows"
+        },
+        "fy2025_cfo": {
+          "value": 142249.287,
+          "unit": "TWD millions",
+          "period": "2025-01-01/2025-12-31",
+          "source_id": "asx_fy",
+          "locator": "Consolidated statements of cash flows"
+        },
+        "fy2025_net_ppe_cash": {
+          "value": 162149.388,
+          "unit": "TWD millions",
+          "period": "2025-01-01/2025-12-31",
+          "source_id": "asx_fy",
+          "locator": "Consolidated statements of cash flows"
+        },
+        "fy2025_ems_revenue": {
+          "value": 257192.747,
+          "unit": "TWD millions",
+          "period": "2025-01-01/2025-12-31",
+          "source_id": "asx_fy",
+          "locator": "Consolidated statements of income/revenue segment tables"
+        },
+        "ytd2026_revenue": {
+          "value": 608887,
+          "unit": "TWD millions",
+          "period": "2026-01-01/2026-09-30",
+          "source_id": "asx_q3",
+          "locator": "Consolidated statements of income/revenue segment tables"
+        },
+        "ytd2026_ebit_comparable_management": {
+          "value": 71765,
+          "unit": "TWD millions",
+          "period": "2026-01-01/2026-09-30",
+          "source_id": "asx_q3",
+          "locator": "Consolidated statements of income/revenue segment tables"
+        },
+        "ytd2026_da": {
+          "value": 60929,
+          "unit": "TWD millions",
+          "period": "2026-01-01/2026-09-30",
+          "source_id": "asx_q3",
+          "locator": "Consolidated statements of cash flows"
+        },
+        "ytd2026_cfo": {
+          "value": 133863,
+          "unit": "TWD millions",
+          "period": "2026-01-01/2026-09-30",
+          "source_id": "asx_q3",
+          "locator": "Consolidated statements of cash flows"
+        },
+        "ytd2026_net_ppe_cash": {
+          "value": 249792,
+          "unit": "TWD millions",
+          "period": "2026-01-01/2026-09-30",
+          "source_id": "asx_q3",
+          "locator": "Consolidated statements of cash flows"
+        },
+        "ytd2026_ems_revenue": {
+          "value": 219769,
+          "unit": "TWD millions",
+          "period": "2026-01-01/2026-09-30",
+          "source_id": "asx_q3",
+          "locator": "Consolidated statements of income/revenue segment tables"
+        },
+        "ytd2025_revenue": {
+          "value": 467472,
+          "unit": "TWD millions",
+          "period": "2025-01-01/2025-09-30",
+          "source_id": "asx_q3",
+          "locator": "Consolidated statements of income/revenue segment tables"
+        },
+        "ytd2025_ebit_comparable_management": {
+          "value": 33065,
+          "unit": "TWD millions",
+          "period": "2025-01-01/2025-09-30",
+          "source_id": "asx_q3",
+          "locator": "Consolidated statements of income/revenue segment tables"
+        },
+        "ytd2025_da": {
+          "value": 49614,
+          "unit": "TWD millions",
+          "period": "2025-01-01/2025-09-30",
+          "source_id": "asx_q3",
+          "locator": "Consolidated statements of cash flows"
+        },
+        "ytd2025_cfo": {
+          "value": 71444,
+          "unit": "TWD millions",
+          "period": "2025-01-01/2025-09-30",
+          "source_id": "asx_q3",
+          "locator": "Consolidated statements of cash flows"
+        },
+        "ytd2025_net_ppe_cash": {
+          "value": 124373,
+          "unit": "TWD millions",
+          "period": "2025-01-01/2025-09-30",
+          "source_id": "asx_q3",
+          "locator": "Consolidated statements of cash flows"
+        },
+        "ytd2025_ems_revenue": {
+          "value": 188638,
+          "unit": "TWD millions",
+          "period": "2025-01-01/2025-09-30",
+          "source_id": "asx_q3",
+          "locator": "Consolidated statements of income/revenue segment tables"
+        },
+        "fy2025_leap_revenue_usd": {
+          "value": 1.6,
+          "unit": "USD billions",
+          "period": "FY2025",
+          "source_id": "asx_q4_release",
+          "locator": "2025 Recap presentation slide4",
+          "note": "Issuer leading-edge advanced packaging/testing category; 13% of ATM revenue. It is not all ASE revenue."
+        }
+      },
+      "ttm_twd_millions": {
+        "revenue": 786802.71,
+        "ebit_comparable_management": 89455.533,
+        "da": 78754.837,
+        "cfo": 204668.287,
+        "net_ppe_cash": 287568.38800000004,
+        "ems_revenue": 288323.747,
+        "operating_ebitda_comparable_management": 168210.37,
+        "cfo_less_net_ppe": -82900.10100000002
+      },
+      "ttm_spot_translated_usd_bn": {
+        "revenue": 24.011313171386718,
+        "ebit_comparable_management": 2.7299662170410155,
+        "da": 2.4034068908691406,
+        "cfo": 6.245980438232422,
+        "net_ppe_cash": 8.775890747070312,
+        "ems_revenue": 8.798942474365232,
+        "operating_ebitda_comparable_management": 5.133373107910156,
+        "cfo_less_net_ppe": -2.5299103088378914
+      },
+      "conditional_metrics": {
+        "assumed_outside_ordinary_shares": 4415151493,
+        "assumed_equity_usd_bn": 69.825620861795,
+        "interest_bearing_debt_carrying_usd_bn": 12.036224365234375,
+        "verified_cash_usd_bn": 2.698394775390625,
+        "book_nci_usd_bn": 0.94873046875,
+        "conditional_cash_only_ev_ex_leases_usd_bn": 80.11218092038875,
+        "conditional_ev_sales": 3.3364348025686117,
+        "conditional_ev_management_ebit": 29.345484358125717,
+        "conditional_ev_management_operating_ebitda": 15.60614808943883,
+        "net_cash_capex_sales": 0.36548982908307476,
+        "management_ebit_margin": 0.1136949985848422,
+        "ems_share_of_ttm_revenue": 0.36644986517649386,
+        "unadjusted_share_cash_only_ev_upper_bound_usd_bn": 81.26574283538875,
+        "conditional_ev_if_all_current_financial_assets_cash_eligible_usd_bn": 79.51656934812313
+      },
+      "fy2027_adjusted_eps": null,
+      "fy2027_pe": null,
+      "fy2028_adjusted_eps": null,
+      "forward_exclusion": "StockAnalysis publicly exposes only FY2026, EPS21.21 inTWD, non-GAAP adjusted; FY2027/2028 Upgrade/Pro. Displayed FY2026PE48.87 not ADS-normalized. Generic forwardPE16.93 cannot stand in for2027.",
+      "provider_screen_for_audit_only": {
+        "equity_usd_bn": 70.69,
+        "ev_usd_bn": 80.97,
+        "shares_ordinary_rounded": 4400000000,
+        "ev_ebitda": 15.6,
+        "ev_ebit": 28.85,
+        "forward_pe": 16.93
+      },
+      "audit_observations": [
+        "31.63 *4.40B/2 =69.586B, not provider70.69B. Latest issued4.488092493B includes treasury. Current marketcap is not fully reconciled.",
+        "Conditional outside share count carries March31 treasury72.941M forward toSep30. This assumption must appear wherever conditional multiples are shown.",
+        "FY2025 audited IFRS profit from operations51.420826B TWD includes0.665293B other operating income. Quarterly earnings summaries exclude that category. Annual EBIT is adjusted to50.755533B to align; do not call resulting TTM full IFRS operating profit.",
+        "Q3 and9M2026 release figures are preliminary Taiwan-IFRS summary data;9M2026 is retrospectively adjusted. Full reviewed Sep30 statements were not located in three research routes.",
+        "Current financial assets19.517B TWD may include instruments that are not unrestricted cash investments; main conditional EV deducts cash only.",
+        "ASE reports IFRS lease depreciation in D&A. Excluding lease liabilities is therefore a deliberate simplification, not full GAAP/IFRS lease comparability.",
+        "Trailing EMS revenue is36.6% of consolidated revenue. A whole-company multiple is not an advanced-packaging pure-play multiple.",
+        "The issuer custom EBITDA includes additional impairment/investment adjustments; the prior15.6xscreen is not an audited normalized multiple."
+      ],
+      "comparison_use": "Use operating/capital-intensity benchmark; if exact trading multiple is required, label indicative or leaveN/A until current treasury and investment eligibility are confirmed. No direct Intel packaging SOTP uplift."
+    }
+  },
+  "pitch_implications": [
+    "Packaging comparisons support a capital-intensity challenge to optimistic Intel terminal cash flow. A mature positive-EBITDA manufacturer can still consume cash during expansion.",
+    "ASE and Amkor differ in service mix, margin, geographic production and capital spending. A mean of their multiples would hide business differences.",
+    "Use separately grouped packaging benchmarks and explicit2027P/E N/A values rather than mixing generic forward estimates with product peers."
+  ],
+  "validation": {
+    "ttm_reconstruction": "Every TTM monetary field is FY2025 + YTD2026 - YTD2025. EBIT+D&A checked independently against sums.",
+    "ads_cap": "ASX conditional equity = (4,488,092,493 - 72,941,000) / 2 * $31.63. The March treasury count is not verified for September.",
+    "secondary_reconciliation": "AMKR secondary 6.00x approximately reflects lease-inclusive debt; ASE 15.60x coincides with conditional result but its source numerator/FX differs, so coincidence does not resolve primary inputs.",
+    "balance_claim_dates": "All debt, cash, NCI and lease data are Sep30,2026; share count dates differ and are recorded explicitly.",
+    "format": "JSON parsed and arithmetic assertions passed."
+  }
+}

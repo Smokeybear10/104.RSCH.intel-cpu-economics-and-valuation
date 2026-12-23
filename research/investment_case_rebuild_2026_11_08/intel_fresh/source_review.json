@@ -1,0 +1,31 @@
+{
+  "review_date": "2026-11-08",
+  "purpose": "Fresh Intel underwriting: seek a missing cash driver capable of changing the current-price recommendation.",
+  "sources": [
+    {
+      "url": "https://www.intc.com/filings-reports/all-sec-filings/content/0000050863-26-000191/intc-20260926.htm",
+      "title": "Intel Q3 2026 Form 10-Q",
+      "locators": ["Note 5: Interest and Other, Net", "Note 2: Corporate Unallocated Expenses", "Note 14: Commitments", "Liquidity and Capital Resources"],
+      "facts": "Quarterly interest income was $461M. Corporate unallocated expense includes SBC. Subsequent substrate agreements require an estimated $5.3–6.1B, including approximately $3.3B paid by end2027; some terms remain unfinished. Supplier arrangements can require prepayments.",
+      "inference": "Interest income could be higher than the model's $1B annual convention, but even annualizing Q3 throughout the forecast adds only $0.52 to the2030 target. Starting cash is already in present value. The substrate program is explicitly reserved in the original cash policy: no justified second deduction. Expense SBC once; existing corporate charges already do. These are not new sources of large upside."
+    },
+    {
+      "url": "https://d1io3yog0oux5.cloudfront.net/_47986fe477a6ac84fe34efbcbf38dd13/intel/db/887/9273/prepared_remarks/Q3%2726_Prepared_Remarks.pdf",
+      "title": "Intel Q3 2026 prepared earnings remarks",
+      "locators": ["Page 6: Outlook", "Page 7: Capital spending", "Page 2: Foundry"],
+      "facts": "2026 gross capex is expected at $20B and 2027 spending is expected to rise substantially. Equipment purchase orders increased nearly40% sequentially. Management expects capacity shortages into2028. Intel describes prospective18A-P and14A customers, without disclosed contract economics.",
+      "inference": "The forecast already raises2027 capex52.5% to$30.5B and spends$124.5B over2027–30. No quantitative guidance supports reducing that budget. Customer progress supports a research hypothesis but does not establish incremental revenue, cash conversion, or the required factory funding."
+    },
+    {
+      "url": "https://www.intel.com/content/www/us/en/newsroom/news/intel-foundry/what-is-the-intel-14a-pdk-0-9-and-why-it-matters.html",
+      "title": "Intel: What is the14A PDK0.9?",
+      "locator": "Introduction and PDK maturity explanation",
+      "facts": "PDK0.9 provides a more mature silicon-validated design environment and moves toward1.0 and high-volume readiness.",
+      "inference": "Technical qualification progress is meaningful, but a design kit is not a volume contract. Giving Intel an external-foundry value premium requires additional customer and investment evidence."
+    }
+  ],
+  "valuation_conclusion": "No verified correction large enough to change the verdict. The current model remains a9.6% annualized base-case price return, not demonstrated material mispricing.",
+  "new_economic_bridge": "To reach12% annualized return without reducing the discount rate requires$41.94B more2030 equity, equivalent to$3.20B of new2031 recurring cash growing3% forever before any incremental upfront investment. A hypothetical20%-EBIT-margin external business with18% tax and0.8 sales/net-capital turnover needs$24.54B of2030 revenue if upstream funding costs nothing, or$91.42B if all starting net capital must also be paid. Those are illustrative break-even conditions, not forecasts; the current evidence cannot verify them.",
+  "recommended_use": "Make the earnings-to-cash distinction more legible and explicitly connect the substrate commitment to the existing budget. Do not raise the target or add an uncontracted14A valuation to manufacture conviction. The model's forecasting detail exceeds the strength of its current-price investment edge.",
+  "scope": "No shared model, PDF, workbook or pitch edits. Only files in this research directory."
+}

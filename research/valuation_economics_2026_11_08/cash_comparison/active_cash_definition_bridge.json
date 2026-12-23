@@ -1,0 +1,122 @@
+{
+  "calculated_utc": "2026-11-08T22:03:16.855476+00:00",
+  "scope": "Refresh the historical cash-definition diagnostic using unchanged active operating case and Nov8 public forecasts. No full GAAP consensus claim.",
+  "prior_work": "research/history/intel_hour_verification_2026_11_04/cash_flow_definition_bridge.json",
+  "variables": {
+    "L": "Portion of existing1B all-in lease/supplier cash allowance outside CFO; unknown0to1.",
+    "X": "Portion of modeled capital-credit receipts classified in CFO; unknown0toexistinggrossreceipts.",
+    "E": "Portion of modeled total PPE cash classified as financing rather than investing; not projected from past ratios."
+  },
+  "identities": {
+    "vendor_FCF": "Economic ownercash + identifiedSBC + minorityreserve - grosscapitalreceipts + L + X + E",
+    "CFO": "vendor_FCF + physicalcapex + capitalizedinterest - E"
+  },
+  "rows": [
+    {
+      "year": 2027,
+      "owner_cash_B": -11.628799771022797,
+      "economic_SBC_addback_B": 2.6,
+      "minority_reserve_addback_B": 1.1,
+      "gross_capital_credit_receipts_B": 3.0,
+      "gross_PPE_with_capitalized_interest_B": 31.5,
+      "base_vendor_FCF_before_L_X_E_B": -10.928799771022797,
+      "base_CFO_before_L_X_B": 20.571200228977204,
+      "public_CFO_B": 23.557,
+      "public_FCF_B": -4.159,
+      "public_CFO_minus_FCF_residual_B": 27.715999999999998,
+      "L_plus_X_needed_to_match_CFO_B": 2.985799771022794,
+      "E_needed_if_CFO_matched_B": 3.7840000000000025,
+      "X_if_L1_to_match_CFO_B": 1.9857997710227941,
+      "classification_examples": [
+        {
+          "financing_PPE_E_B": 0,
+          "vendor_like_FCF_if_L1_X0_B": -9.928799771022797,
+          "vendor_like_FCF_if_L1_Xall_B": -6.928799771022797,
+          "label": "Classification illustration, not a forecast; keep economic cash unchanged."
+        },
+        {
+          "financing_PPE_E_B": 2.151,
+          "vendor_like_FCF_if_L1_X0_B": -7.7777997710227975,
+          "vendor_like_FCF_if_L1_Xall_B": -4.7777997710227975,
+          "label": "Classification illustration, not a forecast; keep economic cash unchanged."
+        },
+        {
+          "financing_PPE_E_B": 3.026,
+          "vendor_like_FCF_if_L1_X0_B": -6.9027997710227975,
+          "vendor_like_FCF_if_L1_Xall_B": -3.9027997710227975,
+          "label": "Classification illustration, not a forecast; keep economic cash unchanged."
+        }
+      ],
+      "conditional_CFO_range_B": [
+        20.571200228977204,
+        24.571200228977204
+      ],
+      "minimum_CFO_gap_to_public_B": -2.985799771022794,
+      "E_to_match_FCF_at_L1_X0_B": 5.7697997710227975,
+      "simultaneous_match_feasible_with_L1_nonnegative_X": true
+    },
+    {
+      "year": 2028,
+      "owner_cash_B": 2.2615975956696266,
+      "economic_SBC_addback_B": 2.8,
+      "minority_reserve_addback_B": 1.1,
+      "gross_capital_credit_receipts_B": 7.199999999999999,
+      "gross_PPE_with_capitalized_interest_B": 33.75,
+      "base_vendor_FCF_before_L_X_E_B": -1.0384024043303732,
+      "base_CFO_before_L_X_B": 32.71159759566963,
+      "public_CFO_B": 32.289,
+      "public_FCF_B": 4.068,
+      "public_CFO_minus_FCF_residual_B": 28.221000000000004,
+      "L_plus_X_needed_to_match_CFO_B": -0.42259759566962884,
+      "E_needed_if_CFO_matched_B": 5.528999999999996,
+      "X_if_L1_to_match_CFO_B": -1.4225975956696288,
+      "classification_examples": [
+        {
+          "financing_PPE_E_B": 0,
+          "vendor_like_FCF_if_L1_X0_B": -0.03840240433037323,
+          "vendor_like_FCF_if_L1_Xall_B": 7.161597595669626,
+          "label": "Classification illustration, not a forecast; keep economic cash unchanged."
+        },
+        {
+          "financing_PPE_E_B": 2.151,
+          "vendor_like_FCF_if_L1_X0_B": 2.1125975956696266,
+          "vendor_like_FCF_if_L1_Xall_B": 9.312597595669626,
+          "label": "Classification illustration, not a forecast; keep economic cash unchanged."
+        },
+        {
+          "financing_PPE_E_B": 3.026,
+          "vendor_like_FCF_if_L1_X0_B": 2.9875975956696266,
+          "vendor_like_FCF_if_L1_Xall_B": 10.187597595669626,
+          "label": "Classification illustration, not a forecast; keep economic cash unchanged."
+        }
+      ],
+      "conditional_CFO_range_B": [
+        32.71159759566963,
+        40.91159759566963
+      ],
+      "minimum_CFO_gap_to_public_B": 0.42259759566962884,
+      "E_to_match_FCF_at_L1_X0_B": 4.106402404330373,
+      "simultaneous_match_feasible_with_L1_nonnegative_X": false
+    }
+  ],
+  "limitations": [
+    "The identity is a conditional accounting bridge, not a reconstructed full GAAP cashflow statement. PackagingSBC isunsplit; tax/lease/booktimingandcreditclassificationremainunallocated.",
+    "CFOandFCFareaggregateconsensusestimates and may usedifferentpanels. Theirresidualisnotanindependentlyverifiedcapexforecast.",
+    "Amountsneededtomatchpublicfiguresarealgebraicrequirements, notselectedassumptions. Do notchooseclassificationsto manufactureagreement.",
+    "HistoricalFY2025financingPPE3.026B andTTM2.151Bshowclassificationdifferencesofthissizeoccur. They do notestablishfutureamounts."
+  ],
+  "conclusion": "2027 public CFO/FCF can be matched algebraically with L1, X1.986B and financing PPE3.784B, but these are not verified future classifications. In2028 the minimum conditional CFO32.712B already exceeds public32.289B by0.423B, so these classification variables alone cannot match both aggregates. At L1,X0 the model can match vendorFCF using4.106B financingPPE, while CFO remains1.423B higher. This is a bounded diagnostic of earnings/capital/cash differences, not proof of exactly matched consensus or a justifiedDCFupgrade.",
+  "shared_model_changed": false,
+  "sources": [
+    "https://simplywall.st/stocks/us/semiconductors/nasdaq-intc/intel/future",
+    "https://www.intc.com/filings-reports/annual-reports/content/0000050863-26-000011/intc-20251227.htm",
+    "https://www.intc.com/filings-reports/all-sec-filings/content/0000050863-26-000191/intc-20260926.htm"
+  ],
+  "publication_decision": "Do not replace the main pitch with a claimed precise cash-flow beat. Historical definition reconciliation is established; future terms/taxes, aggregatepanelcomposition and cashclassification remain incomplete. Record the improved bounds rather than repeating that no useful comparison is possible.",
+  "independent_review": "../capital_productivity/cash_bridge_independent_review.json",
+  "capitalized_interest_classification": {
+    "conclusion": "Capitalized cash interest classified as investing under US GAAP; the proposed CFO-K alternative was checked and withdrawn before publication.",
+    "primary_taxonomy_reference": "https://www.sec.gov/Archives/edgar/data/910606/000095017025101867/R9.htm",
+    "production_claim": "No claimed precise CFO beat added to the pitch."
+  }
+}

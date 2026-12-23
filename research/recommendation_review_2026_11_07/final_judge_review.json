@@ -1,0 +1,152 @@
+{
+  "reviewed_utc": "2026-11-07T06:05:27.055164+00:00",
+  "status": "PASS",
+  "scope": "Read-only visual/content review of nine assigned renders, reinspection of corrected defense page1, corresponding final PDF text, and recomputation of all new decision-policy quantities. This is not a new audit of every unchanged forecast or primary source.",
+  "artifacts": {
+    "main": {
+      "path": "/Users/thomasou/Documents/Codex/2026-11-02/lo/output/pdf/m37_intel_initial_screen.pdf",
+      "sha256": "7753a57e632bf4cdd732da9a376101adc793f4b4cefd03ceed3a7755ece2416b",
+      "pages": 10,
+      "text_pages_reviewed": [
+        1,
+        7,
+        10
+      ]
+    },
+    "defense": {
+      "path": "/Users/thomasou/Documents/Codex/2026-11-02/lo/output/pdf/m37_intel_defense_notes.pdf",
+      "sha256": "0098257b3b7536990375ffee7899dbbdbebf6dca776aa0cc9470c64f9a71851e",
+      "pages": 11,
+      "text_pages_reviewed": [
+        1,
+        7,
+        10,
+        11
+      ]
+    },
+    "comparison": {
+      "path": "/Users/thomasou/Documents/Codex/2026-11-02/lo/output/pdf/m37_intel_pitch_comparison.pdf",
+      "sha256": "42a4ace285a08e054f6171d96c928c62347b699654a76ee25a74f6693bfd1403",
+      "pages": 3,
+      "text_pages_reviewed": [
+        1,
+        2
+      ]
+    }
+  },
+  "visual_reviews": [
+    {
+      "render": "/Users/thomasou/Documents/Codex/2026-11-02/lo/tmp/pdfs/intel_long/recommendation_review/main-01.png",
+      "sha256": "cc31422f27c8a278477ab9d805c33c1d555ef7ecf15dd032001dcaf3f4e6e95a",
+      "readable": true,
+      "clipping": false,
+      "overlap": false,
+      "verdict": "Current action is prominent, readable and distinct from the conditional-long headline. Thesis and numeric support remain intact; no clipping or overlap."
+    },
+    {
+      "render": "/Users/thomasou/Documents/Codex/2026-11-02/lo/tmp/pdfs/intel_long/recommendation_review/main-07.png",
+      "sha256": "583c1bc3cf7b6f2a77077eec3f4fafaf1024f6a524548a44188b76019c1f5e4a",
+      "readable": true,
+      "clipping": false,
+      "overlap": false,
+      "verdict": "Two selected hurdles and the lower entry ceiling are explicit. Weaker outcomes remain visible. Annual-return label corrected. Tables and footnotes fit."
+    },
+    {
+      "render": "/Users/thomasou/Documents/Codex/2026-11-02/lo/tmp/pdfs/intel_long/recommendation_review/main-10.png",
+      "sha256": "58af02edf4bebb65e333fc31799a25ad7afd3c374bbfc4326d796fc0127cc44e",
+      "readable": true,
+      "clipping": false,
+      "overlap": false,
+      "verdict": "Current-price and entry-price returns, required targets, action matrix and missed-entry statement form a coherent conclusion. The page does not imply an established current opportunity or a short. All rows fit."
+    },
+    {
+      "render": "/Users/thomasou/Documents/Codex/2026-11-02/lo/tmp/pdfs/intel_long/recommendation_review/defense-01.png",
+      "sha256": "08fbb1fcf5340e9b6be534bfb28142fee0b40dd1d920de531add9def3cfcf186",
+      "readable": true,
+      "clipping": false,
+      "overlap": false,
+      "verdict": "Reinspected after 39.2% was corrected to 39.1%. Current action and dual-hurdle requirements agree with main pages. Text fits."
+    },
+    {
+      "render": "/Users/thomasou/Documents/Codex/2026-11-02/lo/tmp/pdfs/intel_long/recommendation_review/defense-07.png",
+      "sha256": "303ddec40d57ed885bfeda77d55fe62dfda1a45040ffeb390e3efa30fddfb3c1",
+      "readable": true,
+      "clipping": false,
+      "overlap": false,
+      "verdict": "Generic 12% cash diagnostic is explicitly distinguished from the adopted two-test policy. Layout is readable; no conflicting claim of sufficient current-price upside."
+    },
+    {
+      "render": "/Users/thomasou/Documents/Codex/2026-11-02/lo/tmp/pdfs/intel_long/recommendation_review/defense-10.png",
+      "sha256": "193b130f8e3c204ae38b8a89f048c5c7c08b29bcbcebb833cafe06458dedebec",
+      "readable": true,
+      "clipping": false,
+      "overlap": false,
+      "verdict": "Existing stresses remain intact and fixed-hurdle updating is explicit. New final paragraph agrees with main10 and distinguishes defense7. Footer correctly says10/11."
+    },
+    {
+      "render": "/Users/thomasou/Documents/Codex/2026-11-02/lo/tmp/pdfs/intel_long/recommendation_review/defense-11.png",
+      "sha256": "dd568dc6ad8d9cd8776f9b3357532227f2a58a9362d12c03ff36b2aaf0b89128",
+      "readable": true,
+      "clipping": false,
+      "overlap": false,
+      "verdict": "Five paired values and summary metrics preserved. Comparable-shape limits, public-record provenance and data-only CC BY scope remain explicit. Footer correctly says11/11."
+    },
+    {
+      "render": "/Users/thomasou/Documents/Codex/2026-11-02/lo/tmp/pdfs/intel_long/recommendation_review/comparison-01.png",
+      "sha256": "6ed7d5ee8e77ce0656549484ad284ed9fd9b6b4352addb3ef275a28bb3650903",
+      "readable": true,
+      "clipping": false,
+      "overlap": false,
+      "verdict": "Describes the actual revised pages and preserved benchmark. Explicitly limits the improvement to decision clarity."
+    },
+    {
+      "render": "/Users/thomasou/Documents/Codex/2026-11-02/lo/tmp/pdfs/intel_long/recommendation_review/comparison-02.png",
+      "sha256": "9b8a9c9549b943b22aa6d202abe6ecb9bc5f6e1e0e35594fb90f2a7918e5c4ec",
+      "readable": true,
+      "clipping": false,
+      "overlap": false,
+      "verdict": "Current-price gap uses the adopted two-test requirements; earlier cash diagnostics are distinguished. No competing-entrant ranking or winning probability is asserted."
+    }
+  ],
+  "numeric_checks": {
+    "horizon_years": 4.1505817932922655,
+    "selected_cases": [
+      {
+        "case_at11_555pct": "core",
+        "target_USD": 73.56082736404235,
+        "annual_hurdle": 0.15,
+        "entry_ceiling_USD": 41.182741531474775,
+        "required_target_at56_28_USD": 100.52762905267535,
+        "required_target_increase_pct": 36.659187579794384,
+        "annual_return_at56_28": 0.06664122580714049,
+        "annual_return_at40": 0.1581021658957209
+      },
+      {
+        "case_at11_555pct": "selected_joint",
+        "target_USD": 64.7378499644682,
+        "annual_hurdle": 0.12,
+        "entry_ceiling_USD": 40.445931591445024,
+        "required_target_at56_28_USD": 90.08189582091165,
+        "required_target_increase_pct": 39.14872963861744,
+        "annual_return_at56_28": 0.034307220787102244,
+        "annual_return_at40": 0.12299562740856129
+      }
+    ],
+    "headline_core_target_USD": 82.47015162680005,
+    "headline_core_annual_return_at40": 0.1904443482682434,
+    "benchmark_source": "research/history/intel_two_hour_completion_2026_11_06/workload/matched_build_results.json",
+    "benchmark_summary_and_pair_preservation": "Passed: displayed paired costs agree with prior page10; means, medians, normalized comparison and shutdown-window sensitivity agree with frozen benchmark record.",
+    "rounding_correction": "Funded-joint required uplift is39.14872963861744%, correctly39.1% at one decimal. Corrected PDF and PNG rechecked."
+  },
+  "argument_judgment": {
+    "improvement": "The screen now states the present action immediately, derives40 from the two selected tests, and closes with conditions for acting after price or evidence changes. This is materially clearer and more useful than closing on a tangential benchmark.",
+    "forecast_integrity": "Required100.53/90.08targets are labeled requirements, not adopted targets. No changed forecast, probability, claimed market belief, or current short is introduced.",
+    "decision_boundary": "Lower price after a fundamental miss requires rebuilding the forecast. Meeting an already forecast quarter is not itself incremental upside. Missing an entry is explicitly accepted.",
+    "remaining_limit": "The operating case still does not establish an attractive entry at56.28 under the adopted policy. The recommendation weakness is better explained and bounded, not eliminated by the revision.",
+    "rules_boundary": "The official rules neither expressly permit nor prohibit conditional entries; no approval or guaranteed acceptance is claimed.",
+    "rules_source": "https://www.m37.com/spc2026"
+  },
+  "blocking_findings": [],
+  "nonblocking_findings": [],
+  "edits_performed": "Only this review JSON written; no PDF/code/model/Git modifications."
+}

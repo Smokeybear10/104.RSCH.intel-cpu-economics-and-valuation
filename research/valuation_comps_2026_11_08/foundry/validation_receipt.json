@@ -1,0 +1,34 @@
+{
+  "validated_date": "2026-11-08",
+  "artifact": "foundry_comps_audit.json",
+  "checks": [
+    {
+      "ticker": "TSM",
+      "source_references_resolve": true,
+      "adr_equity_math": true,
+      "ev_bridge_math": true,
+      "ttm_ebit_plus_da_math": true,
+      "ratios_recompute": true,
+      "no_2028_guess": true
+    },
+    {
+      "ticker": "GFS",
+      "source_references_resolve": true,
+      "adr_equity_math": true,
+      "ev_bridge_math": true,
+      "ttm_ebit_plus_da_math": true,
+      "ratios_recompute": true,
+      "no_2028_guess": true
+    },
+    {
+      "ticker": "UMC",
+      "source_references_resolve": true,
+      "adr_equity_math": true,
+      "ev_bridge_math": true,
+      "ttm_ebit_plus_da_math": true,
+      "ratios_recompute": true,
+      "no_2028_guess": true
+    }
+  ],
+  "scope": "Arithmetic and source-link completeness; not independent audit of issuer disclosures or a statement that all accounting conventions are harmonized."
+}

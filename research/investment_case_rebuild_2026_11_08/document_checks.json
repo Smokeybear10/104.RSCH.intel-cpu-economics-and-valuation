@@ -1,0 +1,31 @@
+{
+  "files": [
+    {
+      "path": "/Users/thomasou/Github/intel-investment-research/artifacts/m37_intel_initial_screen.pdf",
+      "sha256": "6cf08a8e7bf6a25d96ac541c3df3ec6651440c03ceee4b764b21b783acdbaaca",
+      "pages": 10,
+      "words": 2853,
+      "links": 32,
+      "out_of_page_characters": 0
+    },
+    {
+      "path": "/Users/thomasou/Github/intel-investment-research/artifacts/m37_intel_defense_notes.pdf",
+      "sha256": "c0c4c3bd7ca02abce4913814eb06fd6c0d0be2bd9fbfe36bb2e4680d9403ea70",
+      "pages": 14,
+      "words": 5172,
+      "links": 43,
+      "out_of_page_characters": 0
+    },
+    {
+      "path": "/Users/thomasou/Github/intel-investment-research/artifacts/m37_intel_pitch_comparison.pdf",
+      "sha256": "de33e8c78a47eaba445a1517fcde1458508c5009c5f9f0afd56ebebf517435b9",
+      "pages": 3,
+      "words": 834,
+      "links": 6,
+      "out_of_page_characters": 0
+    }
+  ],
+  "main_pages": 10,
+  "unchanged_operating_model": true,
+  "unchanged_financial_workbook": true
+}

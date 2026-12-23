@@ -1,0 +1,110 @@
+{
+  "completed_utc": "2026-11-08T19:30:10.843838+00:00",
+  "task": "Add peer valuation and further DCF sensitivity to the Intel M37 pitch.",
+  "artifacts": [
+    {
+      "path": "artifacts/m37_intel_initial_screen.pdf",
+      "sha256": "909ff7e320afeaa22e6bf97baf1f016892dc2831fe9c5c8d095a19e65103b5b1",
+      "pages": 10,
+      "links": 31,
+      "words": 2865,
+      "out_of_page_characters": 0
+    },
+    {
+      "path": "artifacts/m37_intel_defense_notes.pdf",
+      "sha256": "ec7fdb3df7065ec669375f6f297ad30175e06b23062d0fc1a5c77f0cafc20a61",
+      "pages": 14,
+      "links": 43,
+      "words": 5249,
+      "out_of_page_characters": 0
+    },
+    {
+      "path": "artifacts/m37_intel_pitch_comparison.pdf",
+      "sha256": "ee09f06e06d821a89468a2ead548c456cac937d721f1f62dd1cdb4da1f866ea7",
+      "pages": 3,
+      "links": 6,
+      "words": 1000,
+      "out_of_page_characters": 0
+    },
+    {
+      "path": "artifacts/intel_revenue_to_cash_model.xlsx",
+      "sha256": "a48ac95158c45aade9e114056ab865b201183088d4d0d4d53446d2664dc26356",
+      "sheets": 10
+    }
+  ],
+  "operating_forecasts_unchanged": true,
+  "entry_policy_unchanged": true,
+  "model_sha256": "7ffb6154d2eb4f1e7a1754c9aa9a6bbe0c6777bfbf463b93f1706a14a5fcf8c7",
+  "main_pages": 10,
+  "main_changed_pages": [
+    4
+  ],
+  "main_unchanged_pages_text_matched": [
+    1,
+    2,
+    3,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10
+  ],
+  "defense_new_pages": [
+    12,
+    13,
+    14
+  ],
+  "valuation_research": "valuation_results.json",
+  "workbook_review": "workbook_validation.json",
+  "visual_review": {
+    "main": [
+      4
+    ],
+    "defense": [
+      12,
+      13,
+      14
+    ],
+    "comparison": [
+      1,
+      2,
+      3
+    ],
+    "new_workbook_sheets": 3,
+    "out_of_page_characters": 0,
+    "result": "PASS"
+  },
+  "checks": {
+    "DCF_cells_independently_reproduced": 32,
+    "admitted_EV_rows": 6,
+    "admitted_2027_PE_rows": 4,
+    "original_workbook_cells_and_formulas_preserved": 3422,
+    "input_change_propagation": true,
+    "all_exported_formula_errors": 0
+  },
+  "findings": {
+    "INTC_2027_adjusted_PE": 31.266666666666666,
+    "AMD_2027_adjusted_PE": 25.45578231292517,
+    "INTC_PE_premium_pct": 22.82736504543026,
+    "equal_multiple_price_diagnostic_only": 45.820408163265306,
+    "core_Dec2026_value": 56.13928584556836,
+    "core_Dec2030_target": 82.47015162680005
+  },
+  "limits": [
+    "Book NCI and lease-exclusive EV are descriptive proxies, not fully reconciled claims valuations.",
+    "ASE headline multiples excluded; UMC cash-only EV approximate and stale 2027 estimate excluded.",
+    "Reported EBIT plus D&A and adjusted 2027 EPS are different accounting bases.",
+    "DCF terminal-capital sensitivity fixes operations through 2040; not a probability distribution or complete downside case.",
+    "No current-price investment opportunity or competition-win probability is established."
+  ],
+  "submitted": false,
+  "git_commit_or_push_performed": false,
+  "source_audits": [
+    "products/intel_amd_comparison.json",
+    "products/interpretation_audit.json",
+    "foundry/foundry_comps_audit.json",
+    "foundry/validation_receipt.json",
+    "packaging/packaging_comps_audit.json"
+  ]
+}

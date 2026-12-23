@@ -1,0 +1,55 @@
+{
+  "checked_utc": "2026-11-08T21:43:50.889252+00:00",
+  "scope": "Read-only final visual QA of comparison p3, defense p1 and main p9 only; not a complete deck reinspection or fresh source/valuation audit. Existing comparison PNG was inspected, then all three pages were freshly rendered after the21:43:15UTC rebuild.",
+  "result": "PASS",
+  "defects": [],
+  "documents": [
+    {
+      "pdf": "/Users/thomasou/Documents/Codex/2026-11-02/lo/output/pdf/m37_intel_defense_notes.pdf",
+      "page": 1,
+      "sha256": "c0c4c3bd7ca02abce4913814eb06fd6c0d0be2bd9fbfe36bb2e4680d9403ea70",
+      "render": "/Users/thomasou/Github/intel-investment-research/research/investment_case_rebuild_2026_11_08/spacex_screen/qa_renders/defense.png",
+      "sha256_matches_after_inspection": true,
+      "page_count": 14,
+      "source_urls": [
+        "https://simplywall.st/stocks/us/semiconductors/nasdaq-intc/intel/future",
+        "https://fsm.global/sg/article/rcms403584/intel-3q26-pcs-break-the-guide-maintain-sell-at-lower-tp"
+      ],
+      "visual_result": "PASS: actual144-DPI PNG inspected; no overlap, clipping, missing glyphs, cropped figures, footer collision, or unreadable body text found.",
+      "render_sha256": "bf0a3dad90e189d1ddd6de2e919e17700f2cecf7c3b7a79374a36d4344c21394"
+    },
+    {
+      "pdf": "/Users/thomasou/Documents/Codex/2026-11-02/lo/output/pdf/m37_intel_initial_screen.pdf",
+      "page": 9,
+      "sha256": "6cf08a8e7bf6a25d96ac541c3df3ec6651440c03ceee4b764b21b783acdbaaca",
+      "render": "/Users/thomasou/Github/intel-investment-research/research/investment_case_rebuild_2026_11_08/spacex_screen/qa_renders/main.png",
+      "sha256_matches_after_inspection": true,
+      "page_count": 10,
+      "source_urls": [
+        "https://www.intc.com/filings-reports/all-sec-filings/content/0000050863-26-000191/intc-20260926.htm"
+      ],
+      "visual_result": "PASS: actual144-DPI PNG inspected; no overlap, clipping, missing glyphs, cropped figures, footer collision, or unreadable body text found.",
+      "render_sha256": "09b1dd0adc130479226fe762000db0100dd619b378979fab62814fc49746fb27"
+    },
+    {
+      "pdf": "/Users/thomasou/Documents/Codex/2026-11-02/lo/output/pdf/m37_intel_pitch_comparison.pdf",
+      "page": 3,
+      "sha256": "de33e8c78a47eaba445a1517fcde1458508c5009c5f9f0afd56ebebf517435b9",
+      "render": "/Users/thomasou/Github/intel-investment-research/research/investment_case_rebuild_2026_11_08/spacex_screen/qa_renders/comparison.png",
+      "sha256_matches_after_inspection": true,
+      "page_count": 3,
+      "source_urls": [],
+      "visual_result": "PASS: actual144-DPI PNG inspected; no overlap, clipping, missing glyphs, cropped figures, footer collision, or unreadable body text found.",
+      "render_sha256": "f362d05cc03da10fc40db9632f2623a98ae69fc06d48c887a4ec74c40d96f114"
+    }
+  ],
+  "page_counts_pass": true,
+  "observations": [
+    "Main p9 source note is dense but readable at the rendered inspection size; the new supplier-funding text fits with clear separation from the cash table and financing block.",
+    "Defense p1 source labels are readable and have URI annotations; the body remains within page margins.",
+    "Comparison p3 is a preparation/process recap with no page-local source annotations; numerical support is provided elsewhere in the package. It is explicitly marked excluded from the competition screen.",
+    "Body text, titles, table labels, waterfall values, page numbers and footers are fully visible on the three reviewed pages.",
+    "This QA does not resolve the modest-return investment judgment or establish winning odds."
+  ],
+  "shared_documents_edited": false
+}

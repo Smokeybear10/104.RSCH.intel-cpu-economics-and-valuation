@@ -1,0 +1,86 @@
+{
+  "reviewed_utc": "2026-11-08T21:44:52.667846+00:00",
+  "scope": "Strengthen the available-price investment case with fresh expectations, cash-conversion, commitment and alternative-company research; revise the pitch where the evidence supports it.",
+  "outcome": "Research and presentation improved; no source-supported upgrade to intrinsic value or demonstrated current-price mispricing.",
+  "recommendation_unchanged": "LONG at $56.28 reference price, modest conviction",
+  "target_USD": 82.47015162680005,
+  "target_date": "2030-12-31",
+  "annual_price_return": 0.0964291893107092,
+  "strong_current_price_valuation_edge_established": false,
+  "forecast_or_discount_rate_increased": false,
+  "findings": [
+    "The 2027 adjusted-EPS presentation proxy is $2.50 versus public $1.80; adjustments and tax conventions are not exactly matched.",
+    "Updated public forecasts already show free cash flow recovering in 2028; vendor FCF cannot be subtracted directly from modeled economic parent cash.",
+    "The target implies about13 times modeled2030 adjusted EPS, but25.3 times recurring owner cash after financing. Capital intensity explains much of the difference.",
+    "Existing cash policy includes substrate commitments. No second deduction or omitted-asset uplift justified.",
+    "Higher interest income adds at most about$0.52 to the target in the reviewed sensitivity; it does not establish major upside.",
+    "A technical foundry milestone is not contracted incremental cash. Raising valuation requires revenue, margin, funding and timing evidence.",
+    "SpaceX does not establish a stronger replacement; the high-return case depends on unverified long-run rental pricing."
+  ],
+  "edits": {
+    "main": [
+      2,
+      9,
+      10
+    ],
+    "defense": [
+      1,
+      6
+    ],
+    "comparison": [
+      3
+    ]
+  },
+  "main_page_count": 10,
+  "current_deliverables": [
+    {
+      "path": "/Users/thomasou/Github/intel-investment-research/artifacts/m37_intel_initial_screen.pdf",
+      "sha256": "6cf08a8e7bf6a25d96ac541c3df3ec6651440c03ceee4b764b21b783acdbaaca",
+      "pages": 10,
+      "words": 2853,
+      "links": 32,
+      "out_of_page_characters": 0
+    },
+    {
+      "path": "/Users/thomasou/Github/intel-investment-research/artifacts/m37_intel_defense_notes.pdf",
+      "sha256": "c0c4c3bd7ca02abce4913814eb06fd6c0d0be2bd9fbfe36bb2e4680d9403ea70",
+      "pages": 14,
+      "words": 5172,
+      "links": 43,
+      "out_of_page_characters": 0
+    },
+    {
+      "path": "/Users/thomasou/Github/intel-investment-research/artifacts/m37_intel_pitch_comparison.pdf",
+      "sha256": "de33e8c78a47eaba445a1517fcde1458508c5009c5f9f0afd56ebebf517435b9",
+      "pages": 3,
+      "words": 834,
+      "links": 6,
+      "out_of_page_characters": 0
+    }
+  ],
+  "visual_qa": "PASS: all six changed pages rendered and inspected; unchanged pages retained from prior review.",
+  "numeric_review": "PASS: independent13-check review and root earnings/cash-ratio reconciliation.",
+  "model_sha256": "7ffb6154d2eb4f1e7a1754c9aa9a6bbe0c6777bfbf463b93f1706a14a5fcf8c7",
+  "model_unchanged": true,
+  "workbook_sha256": "6ee96e61f1f6022ac51b142022149f90960e18e1447fcb20e597dcdde21513e5",
+  "workbook_unchanged": true,
+  "research_sources": [
+    "intel_fresh/source_review.json",
+    "intel_fresh/results.json",
+    "expectations/expectations_cash_valuation_ledger.json",
+    "spacex_screen/screen_2026_11_08.json"
+  ],
+  "reviews": [
+    "document_checks.json",
+    "page_changes.json",
+    "root_calculation_check.json",
+    "expectations/integrated_expectations_review.json",
+    "spacex_screen/visual_qa_2026_11_08.json"
+  ],
+  "access_limit": "Penn Capital IQ opened to PennKey login; no new authenticated estimates obtained. Public retrieved data used with explicit limitations.",
+  "submission_ready": false,
+  "remaining_administrative_item": "Current resume",
+  "submitted": false,
+  "trade_executed": false,
+  "committed_or_pushed": false
+}

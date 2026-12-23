@@ -1,0 +1,114 @@
+{
+  "prepared_utc": "2026-11-08T20:41:57.325490+00:00",
+  "scope": "Independent current-price LONG review. Only this analysis JSON is written. Frozen models and artifacts are unchanged.",
+  "reference": {
+    "price": 56.28,
+    "date": "2026-11-06",
+    "target_date": "2030-12-31",
+    "years": 4.1505817932922655
+  },
+  "judgment": {
+    "strong_current_price_long_established": false,
+    "preferred_answer_to_A_or_B": "B if the claim is that the substantive investment edge has been repaired. A is an honest modest-conviction directional view only if its limited evidence and the changed decision mandate are explicit.",
+    "why": "The existing central operating path produces a December 2026 planning value close to the reference quote. Its 2030 appreciation is compatible with a fairly valued risky asset earning a return, not independent proof of mispricing. Upside is already dependent on substantial CPU expansion, durable premium mix, factory recovery and funded capital spending.",
+    "modest_long_boundary": "A LONG at 56.28 with an unchanged 82.47 target and 9.6% conditional CAGR is mathematically truthful. There is no universal rule that 9.6% is inadequate. However, superseding the 15%/12% stress hurdles solely to fit a competition changes the decision standard rather than the evidence. It does not resolve the missing valuation cushion or establish expected alpha.",
+    "not_a_short_conclusion": "Failure to establish a strong long does not establish an outright short. The central and moderate-stress 2030 prices remain above the quote.",
+    "competition_format_vs_economics": "A can repair the literal long/short format. It should not be described as a new evidence-based strong BUY or full resolution of the competitive weakness."
+  },
+  "recomputed_rate_cases": [
+    {
+      "operating_discount_rate": 0.095,
+      "target_2030": 96.70756013917705,
+      "price_CAGR": 0.13931597932038997,
+      "total_price_return": 0.718329071413949
+    },
+    {
+      "operating_discount_rate": 0.10625,
+      "target_2030": 82.47015162680005,
+      "price_CAGR": 0.0964291893107092,
+      "total_price_return": 0.46535450651741384
+    },
+    {
+      "operating_discount_rate": 0.11555,
+      "target_2030": 73.56082736404235,
+      "price_CAGR": 0.06664122580714049,
+      "total_price_return": 0.30705094818838585
+    }
+  ],
+  "risk_repricing_review": {
+    "target_uplift_from_10_625_to_9_5": 14.237408512377002,
+    "beta_implied_by_9_5_T12_ERP": 1.2031662269129286,
+    "beta_implied_by_9_5_sustainable_ERP": 1.034013605442177,
+    "primary_sector_beta": 1.5,
+    "local_matched_5y_weekly_manufacturing_beta": 1.4635341748519506,
+    "local_matched_5y_weekly_foundry_beta": 1.4283001471144616,
+    "2030_capex_to_sales": 0.2505093965572954,
+    "2031_revenue_growth": 0.08801353921172406,
+    "conclusion": "A 9.5% endpoint operating rate is a possible successful-derisking upside scenario. The reviewed evidence does not establish it as the preferred 2030 rate. Its $14.24 target increase comes entirely from valuing unchanged cash at a lower rate. Lower debt is already reflected in cash/debt and does not itself establish lower operating beta. More stable manufacturing and customer commitments could support lower systematic risk, but that trajectory and magnitude are not measured.",
+    "source": "https://pages.stern.nyu.edu/~adamodar/New_Home_Page/datafile/Betas.html",
+    "local_evidence": "research/history/intel_hour_verification_2026_11_04/matched_peer_daily_weekly_beta_diagnostic.json"
+  },
+  "possible_upside_mechanisms": [
+    {
+      "mechanism": "Premium Xeon mix and deliveries",
+      "evidence": "Intel describes Granite Rapids ramp progress and Clearwater Forest revenue shipments; Diamond Rapids remains a planned 2027 ramp. Google and Oracle collaborations support continued customer interest.",
+      "already_in_case": "CPU revenue reaches 60.07B in 2030 with roughly 44% CPU operating margin. 2027 CPU sales are 43.3% above the owned FY2026 estimate.",
+      "verdict": "Supports the commercial mechanism, but no newly disclosed unit, price or margin commitments justify increasing the current numerical forecast."
+    },
+    {
+      "mechanism": "Purpose-built silicon",
+      "evidence": "Management expects this business to triple again over the next few years.",
+      "already_in_case": "Other DCAI grows from 8.08B in 2027 to14.50B in2030 at20% assumed margin.",
+      "verdict": "Useful upside possibility, but management has not provided the precise timing, profitability or revenue scope needed to replace these assumptions with an independently supported higher path."
+    },
+    {
+      "mechanism": "External foundry optionality",
+      "evidence": "Intel announced general availability of14A PDK0.9 and expectsPDK1.0 inQ1 2027.",
+      "already_in_case": "Foundry reaches2.5B operating profit in2030, alongside separate packaging economics.",
+      "verdict": "A technical execution milestone is not a quantified manufacturing award. No additional revenue/profit value is added without customer volumes, pricing, capital needs and ownership economics."
+    }
+  ],
+  "counterevidence": [
+    "TrendForce forecasts strong total server growth but specifically identifies Intel capacity/process/packaging limitations and continuing market-share pressure.",
+    "Intel expects2027 PC unit demand to decline about10%, alongside significantly higher capital spending and remaining supply constraints.",
+    "The same-date public FY2027 adjusted P/E comparison is31.3x Intel versus25.5x AMD. This does not independently establish a bargain; their business economics and accounting differ.",
+    "The bullish CPU volume, mix and margin path is a joined analyst judgment. No calibrated probability distribution establishes that9.6% is the unconditional expected shareholder return."
+  ],
+  "sources": [
+    {
+      "url": "https://d1io3yog0oux5.cloudfront.net/_47986fe477a6ac84fe34efbcbf38dd13/intel/db/887/9273/prepared_remarks/Q3%2726_Prepared_Remarks.pdf",
+      "description": "Intel Q3 2026 prepared CEO/CFO remarks, October29; operating evidence and outlook, not guaranteed results."
+    },
+    {
+      "url": "https://www.intc.com/filings-reports/all-sec-filings/content/0000050863-26-000191/intc-20260926.htm",
+      "description": "Intel Q3 2026 10-Q; reported results and capital commitments."
+    },
+    {
+      "url": "https://www.trendforce.com/presscenter/news/20261022-13279.html",
+      "description": "TrendForce original industry forecast, October22,2026."
+    },
+    {
+      "url": "https://www.intel.com/content/www/us/en/newsroom/news/artificial-intelligence/intel-google-deepen-collaboration-to-advance-ai-infrastructure.html",
+      "description": "Intel/Google announcement, April9,2026. No quantified revenue commitment used."
+    },
+    {
+      "url": "https://www.intel.com/content/www/us/en/newsroom/news/corporate/intel-oracle-collaborate-on-enterprise-and-agentic-ai.html",
+      "description": "Intel/Oracle planned collaboration, October27,2026. No quantified revenue commitment used."
+    },
+    {
+      "url": "https://www.intel.com/content/www/us/en/newsroom/news/intel-foundry/what-is-the-intel-14a-pdk-0-9-and-why-it-matters.html",
+      "description": "Intel14A PDK0.9 milestone; newsroom index dates November2,2026."
+    },
+    {
+      "url": "https://pages.stern.nyu.edu/~adamodar/New_Home_Page/datafile/Betas.html",
+      "description": "January2026 semiconductor cash-adjusted unlevered beta1.50."
+    }
+  ],
+  "input_sha256": {
+    "data/active_case.json": "7ffb6154d2eb4f1e7a1754c9aa9a6bbe0c6777bfbf463b93f1706a14a5fcf8c7",
+    "data/decision_policy.json": "17befdc0af3bf445c448483d3532e3827b40d0fabb133868799c678573fb8a6c",
+    "research/valuation_comps_2026_11_08/valuation_results.json": "06b647f083f5bb246a4633d83cf96090613570bba4324526ab4b708acc1ee15e"
+  },
+  "primary_sources_checked_on": "2026-11-08",
+  "operating_forecasts_or_artifacts_changed": false
+}

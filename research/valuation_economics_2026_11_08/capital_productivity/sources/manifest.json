@@ -1,0 +1,41 @@
+[
+  {
+    "name": "intel_2025_10k.html",
+    "url": "https://www.intc.com/filings-reports/annual-reports/content/0000050863-26-000011/intc-20251227.htm",
+    "bytes": 3320720,
+    "sha256": "67af52d83cdc32a0c52d6007ba0b1031f25c50bc1cae5ee0d626721c9989e42d",
+    "retrieved_date": "2026-11-08"
+  },
+  {
+    "name": "intel_q3_2026_10q.html",
+    "url": "https://www.sec.gov/Archives/edgar/data/50863/000005086326000191/intc-20260926.htm",
+    "error": "HTTP Error 403: Forbidden",
+    "retrieved_date": "2026-11-08"
+  },
+  {
+    "name": "gfs_2025_20f.pdf",
+    "url": "https://investors.gf.com/static-files/ef3116da-5334-46e0-9b6c-56d3e67b1b92",
+    "error": "HTTP Error 403: Forbidden",
+    "retrieved_date": "2026-11-08"
+  },
+  {
+    "name": "gfs_q3_2026.html",
+    "url": "https://www.sec.gov/Archives/edgar/data/1709048/000170904826000261/gfs-20260930_d2.htm",
+    "error": "HTTP Error 403: Forbidden",
+    "retrieved_date": "2026-11-08"
+  },
+  {
+    "name": "tsmc_2025_20f.pdf",
+    "url": "https://investor.tsmc.com/sites/ir/sec-filings/2025_20F%20Report.pdf",
+    "bytes": 5101835,
+    "sha256": "923117acae9536fa30629f87573e6f976fb6e678ad46070c1e68520eb375de29",
+    "retrieved_date": "2026-11-08"
+  },
+  {
+    "name": "intel_2020_10k.pdf",
+    "url": "https://www.intc.com/filings-reports/annual-reports/content/0000050863-21-000010/0000050863-21-000010.pdf",
+    "bytes": 2512055,
+    "sha256": "f4c5d42b9ad1cdaa059b8444f15c8a91e2aabc619a326a9c8cbff45b75bc01c3",
+    "retrieved_date": "2026-11-08"
+  }
+]

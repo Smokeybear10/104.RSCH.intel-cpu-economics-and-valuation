@@ -1,0 +1,271 @@
+{
+  "review_date": "2026-11-08",
+  "status": "PASS: no remaining numeric or source-scope publication correction identified in reviewed pages",
+  "artifact_manifest": {
+    "main": {
+      "path": "/Users/thomasou/Documents/Codex/2026-11-02/lo/output/pdf/m37_intel_initial_screen.pdf",
+      "sha256": "3c7669be86d26b8f1990e8a484e15c04e7e611f308ad88ad0e75532f99b1e508",
+      "pages": 10,
+      "reviewed_pages": [
+        3,
+        8,
+        10
+      ]
+    },
+    "notes": {
+      "path": "/Users/thomasou/Documents/Codex/2026-11-02/lo/output/pdf/m37_intel_defense_notes.pdf",
+      "sha256": "3f556308ef6da55721bec708b3ddf8e009e3c265924305115eff92ac59855796",
+      "pages": 16,
+      "reviewed_pages": [
+        15,
+        16
+      ]
+    }
+  },
+  "numeric_checks": [
+    {
+      "claim": "main3 CPU sales at 30% share and 5% ASP",
+      "unrounded": 45.03538221767587,
+      "published": 45.04,
+      "error": 0.004617782324132236,
+      "tolerance": 0.0051
+    },
+    {
+      "claim": "main3 CPU sales at 33% share and 5% ASP",
+      "unrounded": 49.53892043944346,
+      "published": 49.54,
+      "error": 0.0010795605565405708,
+      "tolerance": 0.0051
+    },
+    {
+      "claim": "main3 CPU sales at 36% share and 5% ASP",
+      "unrounded": 54.042458661211036,
+      "published": 54.04,
+      "error": 0.0024586612110368833,
+      "tolerance": 0.0051
+    },
+    {
+      "claim": "main3 CPU sales at 40% share and 5% ASP",
+      "unrounded": 60.04717629023449,
+      "published": 60.05,
+      "error": 0.0028237097655079424,
+      "tolerance": 0.0051
+    },
+    {
+      "claim": "main3 ASP hurdle at 30% share",
+      "unrounded": 15.582660587261476,
+      "published": 15.6,
+      "error": 0.017339412738524018,
+      "tolerance": 0.051
+    },
+    {
+      "claim": "main3 ASP hurdle at 33% share",
+      "unrounded": 11.968310593838005,
+      "published": 12.0,
+      "error": 0.03168940616199478,
+      "tolerance": 0.051
+    },
+    {
+      "claim": "main3 ASP hurdle at 36% share",
+      "unrounded": 8.767447926540317,
+      "published": 8.8,
+      "error": 0.032552073459683584,
+      "tolerance": 0.051
+    },
+    {
+      "claim": "main3 ASP hurdle at 40% share",
+      "unrounded": 5.0138163637202915,
+      "published": 5.0,
+      "error": 0.013816363720291491,
+      "tolerance": 0.051
+    },
+    {
+      "claim": "note15 core unit-implied share 2028",
+      "unrounded": 40.38461538461538,
+      "published": 40.4,
+      "error": 0.015384615384618883,
+      "tolerance": 0.051
+    },
+    {
+      "claim": "note15 core unit-implied share 2029",
+      "unrounded": 39.71153846153845,
+      "published": 39.7,
+      "error": 0.011538461538449951,
+      "tolerance": 0.051
+    },
+    {
+      "claim": "note15 core unit-implied share 2030",
+      "unrounded": 40.43356643356643,
+      "published": 40.4,
+      "error": 0.03356643356643474,
+      "tolerance": 0.051
+    },
+    {
+      "claim": "note15 compounded 8/4/2 ASP CAGR",
+      "unrounded": 4.637114641422513,
+      "published": 4.6,
+      "error": 0.037114641422513195,
+      "tolerance": 0.051
+    },
+    {
+      "claim": "main8 share-control Dec2026 value",
+      "unrounded": 48.1671396342685,
+      "published": 48.17,
+      "error": 0.0028603657315002806,
+      "tolerance": 0.0051
+    },
+    {
+      "claim": "main8/note15 share-control Dec2030 target",
+      "unrounded": 70.57655113937251,
+      "published": 70.58,
+      "error": 0.003448860627486283,
+      "tolerance": 0.0051
+    },
+    {
+      "claim": "note15 higher-rate share target",
+      "unrounded": 62.94678863305352,
+      "published": 62.95,
+      "error": 0.0032113669464806094,
+      "tolerance": 0.0051
+    },
+    {
+      "claim": "note15 CPU2030",
+      "unrounded": 49.02706640434903,
+      "published": 49.03,
+      "error": 0.00293359565097262,
+      "tolerance": 0.0051
+    },
+    {
+      "claim": "note15 EBIT2030",
+      "unrounded": 34.067367116848764,
+      "published": 34.07,
+      "error": 0.0026328831512358875,
+      "tolerance": 0.0051
+    },
+    {
+      "claim": "main8/note15 share-control CAGR",
+      "unrounded": 5.605115293132301,
+      "published": 5.6,
+      "error": 0.005115293132301524,
+      "tolerance": 0.051
+    },
+    {
+      "claim": "main10 2030 recurring parent operating cash",
+      "unrounded": 19.448389617393982,
+      "published": 19.45,
+      "error": 0.0016103826060174242,
+      "tolerance": 0.0051
+    },
+    {
+      "claim": "main10 2028 company sales",
+      "unrounded": 90.01475520908191,
+      "published": 90.01,
+      "error": 0.004755209081906742,
+      "tolerance": 0.0051
+    },
+    {
+      "claim": "main10 2028 EBIT",
+      "unrounded": 24.593944544198962,
+      "published": 24.59,
+      "error": 0.003944544198962063,
+      "tolerance": 0.0051
+    },
+    {
+      "claim": "main10 price appreciation",
+      "unrounded": 46.535450651741385,
+      "published": 46.5,
+      "error": 0.035450651741385286,
+      "tolerance": 0.051
+    },
+    {
+      "claim": "note16 same-date four-year equity CAGR",
+      "unrounded": 10.092434973833653,
+      "published": 10.09,
+      "error": 0.002434973833652876,
+      "tolerance": 0.0051
+    },
+    {
+      "claim": "note16 quote-date CAGR",
+      "unrounded": 9.64291893107092,
+      "published": 9.64,
+      "error": 0.0029189310709192284,
+      "tolerance": 0.0051
+    },
+    {
+      "claim": "note16 finite_reserve_100_through2034 value2026",
+      "unrounded": 57.03241409618856,
+      "published": 57.03,
+      "error": 0.002414096188559256,
+      "tolerance": 0.0051
+    },
+    {
+      "claim": "note16 finite_reserve_100_through2034 target2030",
+      "unrounded": 83.80775378744019,
+      "published": 83.81,
+      "error": 0.002246212559811056,
+      "tolerance": 0.0051
+    },
+    {
+      "claim": "note16 better_productivity_100_through2040 value2026",
+      "unrounded": 57.6327187602146,
+      "published": 57.63,
+      "error": 0.0027187602145986034,
+      "tolerance": 0.0051
+    },
+    {
+      "claim": "note16 better_productivity_100_through2040 target2030",
+      "unrounded": 84.70680587216152,
+      "published": 84.71,
+      "error": 0.003194127838469285,
+      "tolerance": 0.0051
+    },
+    {
+      "claim": "note16 permanent_100_separate_hypothesis value2026",
+      "unrounded": 58.470948207342566,
+      "published": 58.47,
+      "error": 0.0009482073425672866,
+      "tolerance": 0.0051
+    },
+    {
+      "claim": "note16 permanent_100_separate_hypothesis target2030",
+      "unrounded": 85.96218830890786,
+      "published": 85.96,
+      "error": 0.0021883089078613693,
+      "tolerance": 0.0051
+    }
+  ],
+  "provenance_checks": [
+    "TrendForce shares and 2027 market-unit forecast are separated from author-assumed 2028-30 market growth.",
+    "The 5% constant-ASP table and 8%/4%/2% share-loss valuation are explicitly identified as different sensitivities in note15.",
+    "The inherited 8%/4%/2% ASP path appears in data/host_policy.json and exactly reproduces current CPU growth with 25%/18%/12% units.",
+    "The share-loss valuation preserves incumbent CPU margins, all other profits and124.5B near capex; original post2030 CPUgrowth is applied to the lower level and investment recalculated.",
+    "Main8 discloses quarterly funding is untested; note15 limits its liquidity assertion to positive annualcash.",
+    "AWS X8i and Google Xeon6 C4 primarypages were freshly opened; they support commercial adoption but do not identify future fleet share. The note explicitly retains that limit.",
+    "AMD2027 server-revenue doubling is supported by its primaryNov3 prepared remarks.",
+    "Capital sensitivity values match capital_productivity/results.json; stock ratios are distinguished from incremental investment ratios, and R&D treatment is stated.",
+    "Main10 calls conviction modest, labels checkpoints model forecasts and does not assert a measured probability or market-beating expected return."
+  ],
+  "resolved_wording_issue": {
+    "page": "defense note16",
+    "original_issue": "CIP was presented as proof of unused capacity; CIP instead establishes investment not yet in service.",
+    "final_check": "Corrected wording verified in the final PDF; no remaining claim that CIP proves usable idle capacity."
+  },
+  "scope_limits": [
+    "Numerical and source-scope review, not a new investment recommendation.",
+    "Root performs visual QA; this check does not claim independent rendered-page visual signoff.",
+    "The full constructed operating range remains separate research and has not been silently promoted to a probability-weighted base."
+  ],
+  "final_precision_rebind": {
+    "status": "PASS",
+    "changes": [
+      "Main page8 now specifies terminal-return stress starts in2041, matching model.joint terminal-row adjustment.",
+      "Defense note16 now defines net investment using the increase in working capital, matching the cash-flow formula rather than the working-capital stock."
+    ],
+    "numeric_rechecks": "All revised-page headline values remain unchanged; previous30 numeric checks continue to apply.",
+    "final_pdf_hashes": {
+      "main": "3c7669be86d26b8f1990e8a484e15c04e7e611f308ad88ad0e75532f99b1e508",
+      "notes": "3f556308ef6da55721bec708b3ddf8e009e3c265924305115eff92ac59855796"
+    },
+    "no_artifacts_edited": true
+  }
+}

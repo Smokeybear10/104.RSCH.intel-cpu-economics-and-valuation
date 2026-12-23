@@ -1,0 +1,102 @@
+{
+  "reviewed_utc": "2026-11-08T20:46:37.961500+00:00",
+  "scope": "Reassess both directions and replace the mandatory $40 entry policy with an explicit current-price investment judgment; synchronize the pitch, supplements, workbook and CLI.",
+  "recommendation": "LONG at $56.28 reference price",
+  "conviction": "Modest; limited valuation cushion",
+  "target_USD": 82.47015162680005,
+  "target_date": "2030-12-31",
+  "annual_price_return": 0.0964291893107092,
+  "direction_and_entry_ambiguity_resolved": true,
+  "strong_current_price_valuation_edge_established": false,
+  "new_evidence_or_valuation_uplift": false,
+  "policy_judgment": "Accept the preferred operating recovery at its modeled positive return. Withdraw the discretionary 15% higher-rate-core / 12% stressed-return conditions. This is a policy revision, not a valuation correction or new alpha.",
+  "independent_views": {
+    "long": "No strong current-price undervaluation established; modest LONG is permissible only with transparent limits.",
+    "short": "Current research does not establish an attractive SHORT.",
+    "model": "No justified accounting correction creates hidden value; lower-rate uplift is an assumption."
+  },
+  "model_sha256": "7ffb6154d2eb4f1e7a1754c9aa9a6bbe0c6777bfbf463b93f1706a14a5fcf8c7",
+  "operating_forecast_unchanged": true,
+  "financial_workbook_formulas_and_numeric_values_unchanged": true,
+  "historical_policy_retained_with_active_false": true,
+  "current_deliverables": [
+    {
+      "path": "/Users/thomasou/Github/intel-investment-research/artifacts/m37_intel_initial_screen.pdf",
+      "sha256": "76a47347d599aa361deaf57159e11b428960283302eb0a09c380e8dab5f9940d",
+      "pages": 10,
+      "words": 2815,
+      "links": 31,
+      "out_of_page_characters": 0,
+      "stale_active_policy_phrases": false
+    },
+    {
+      "path": "/Users/thomasou/Github/intel-investment-research/artifacts/m37_intel_defense_notes.pdf",
+      "sha256": "e091b6d90f6d8caa581719435403120e5015570aa5508fe70695f83bf6b7a38b",
+      "pages": 14,
+      "words": 5216,
+      "links": 43,
+      "out_of_page_characters": 0,
+      "stale_active_policy_phrases": false
+    },
+    {
+      "path": "/Users/thomasou/Github/intel-investment-research/artifacts/m37_intel_pitch_comparison.pdf",
+      "sha256": "ec36a221911c87011a6811d2acfb1ba8d816e2667a6c6b6599a9605ab9c1aa49",
+      "pages": 3,
+      "words": 816,
+      "links": 6,
+      "out_of_page_characters": 0,
+      "stale_active_policy_phrases": false
+    },
+    {
+      "path": "/Users/thomasou/Github/intel-investment-research/artifacts/intel_revenue_to_cash_model.xlsx",
+      "sha256": "6ee96e61f1f6022ac51b142022149f90960e18e1447fcb20e597dcdde21513e5",
+      "sheets": 10,
+      "financial_formulas_and_values_unchanged": true
+    }
+  ],
+  "visual_qa": {
+    "main": [
+      1,
+      4,
+      7,
+      10
+    ],
+    "defense": [
+      1,
+      5,
+      6,
+      7,
+      10,
+      12,
+      13
+    ],
+    "comparison": [
+      1,
+      2,
+      3
+    ],
+    "unchanged_pages": "Prior visual review retained; text unchanged.",
+    "workbook": "All changed views reviewed; see workbook_validation.json."
+  },
+  "validation": {
+    "model_comparisons_passed": 1567,
+    "model_failures": 0,
+    "workbook_formulas_preserved": 2161,
+    "workbook_numeric_values_preserved": 3224,
+    "unexpected_formula_errors": 0,
+    "native_excel_ui_tested": false,
+    "document_checks": "All PDFs within page bounds; no active WAIT or $40 entry gate remains; main screen remains10pages.",
+    "git_diff_check": "PASS"
+  },
+  "review_files": [
+    "long/long_verdict.json",
+    "short/assessment.json",
+    "model/audit_results.json",
+    "model/policy_revision_validation.json",
+    "model/defense_pdf_qa.json",
+    "short/workbook_validation.json"
+  ],
+  "submitted": false,
+  "trade_executed": false,
+  "git_commit_or_push_performed": false
+}

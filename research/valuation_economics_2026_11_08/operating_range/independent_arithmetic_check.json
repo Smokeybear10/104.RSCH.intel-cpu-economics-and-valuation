@@ -1,0 +1,21 @@
+{
+  "as_of": "2026-11-08",
+  "isolated_share_controls": {
+    "continued_share_loss_reference_ASP": {
+      "maximum_identity_error": 1.4210854715202004e-14,
+      "near_capex_B": 124.5,
+      "minimum_annual_cash_B": 34.81794619589378,
+      "ending_cash2030_B": 60.99581741572486,
+      "verified": "Manual APV, preserved margins/nonCPUprofits, 124.5B near capex and annual treasury identity"
+    },
+    "continued_share_loss_incumbent_2028to2030_ASP": {
+      "maximum_identity_error": 1.4210854715202004e-14,
+      "near_capex_B": 124.5,
+      "minimum_annual_cash_B": 34.602411632930774,
+      "ending_cash2030_B": 60.08356384516097,
+      "verified": "Manual APV, preserved margins/nonCPUprofits, 124.5B near capex and annual treasury identity"
+    }
+  },
+  "ASP_hurdles_reconstruct_core2030_CPU": true,
+  "liquidity_limit": "Only annual balances tested. These checks do not verify quarterly minimum cash, broker borrow, covenant compliance or financing availability."
+}

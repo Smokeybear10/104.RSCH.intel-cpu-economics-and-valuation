@@ -1,0 +1,16 @@
+{
+  "output": "/Users/thomasou/Documents/Codex/2026-11-02/lo/outputs/01a19d70-cbad-7e23-b996-11dc618014aa/intel_revenue_to_cash_model.xlsx",
+  "sheets": 10,
+  "peer_ev_checks": 6,
+  "peer_earnings_checks": 4,
+  "dcf_independent_cells": 32,
+  "price_shock_propagation": true,
+  "original_values_preserved": true,
+  "visual_qa": "PASS",
+  "source_results": "valuation_results.json",
+  "original_sheet_cells_and_formulas_compared": 3422,
+  "exported_formula_errors": [],
+  "sha256": "a48ac95158c45aade9e114056ab865b201183088d4d0d4d53446d2664dc26356",
+  "final_review_utc": "2026-11-08T19:30:10.843838+00:00",
+  "native_excel_ui_tested": false
+}

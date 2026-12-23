@@ -1,0 +1,18 @@
+{
+  "status": "PASS",
+  "independent_checks": [
+    {
+      "year": 2027,
+      "FCF_B": -10.928799771022797,
+      "CFO_B": 20.571200228977204,
+      "gross_PPE_B": 31.5
+    },
+    {
+      "year": 2028,
+      "FCF_B": -1.0384024043303732,
+      "CFO_B": 32.71159759566963,
+      "gross_PPE_B": 33.75
+    }
+  ],
+  "production_changed": false
+}

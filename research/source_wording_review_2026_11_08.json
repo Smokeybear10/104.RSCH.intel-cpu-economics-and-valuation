@@ -1,0 +1,35 @@
+{
+  "reviewed_utc": "2026-11-08T20:34:37.477329+00:00",
+  "task": "Simplify the scenario footnote, identify reported sources and model estimates, and clarify the conditional long direction.",
+  "file": "artifacts/m37_intel_initial_screen.pdf",
+  "sha256": "ea11b02f8882a70383fd7ccab67fba9cc8247481daabae9fd72d58ade3951271",
+  "previous_sha256": "bcaa8117ca4281445a29c5751ac971e492a690a06bd4336526936311b2c08fd6",
+  "pages": 10,
+  "links": 32,
+  "changed_pages": [
+    1,
+    8
+  ],
+  "other_eight_pages_text_unchanged": true,
+  "visual_qa": "PASS",
+  "visually_inspected_pages": [
+    1,
+    8
+  ],
+  "out_of_page_characters": 0,
+  "source_attribution": "Intel Q3 2026 10-Q for reported financials; author estimates for valuation and scenarios.",
+  "detailed_assumptions_retained_in_defense_notes": true,
+  "operating_forecasts_unchanged": true,
+  "financial_workbook_unchanged": true,
+  "entry_policy_unchanged": true,
+  "source_model_sha256": "7ffb6154d2eb4f1e7a1754c9aa9a6bbe0c6777bfbf463b93f1706a14a5fcf8c7",
+  "workbook_sha256": "a48ac95158c45aade9e114056ab865b201183088d4d0d4d53446d2664dc26356",
+  "rules_url": "https://www.m37.com/spc2026",
+  "rules_review_date": "2026-11-08",
+  "rules_finding": "The rules request a long or short recommendation over 3\u20135 years. Entry-price conditions are not explicitly addressed. No organizer approval is asserted.",
+  "competition_limit": "The research supports a conditional long at $40 or less, not an attractive purchase at the $56.28 reference quote; this remains a competitive weakness.",
+  "opening": "Long thesis: consider buying at $40 or less. Wait at $56.28.",
+  "independent_meaning_review": "No misleading attribution of modeled outcomes to Intel or implication of organizer acceptance identified.",
+  "submitted": false,
+  "git_commit_or_push_performed": false
+}

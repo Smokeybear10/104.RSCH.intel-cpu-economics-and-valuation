@@ -34,9 +34,9 @@
   "rules_url": "https://www.m37.com/spc2026",
   "rule_boundary": "Rules require a clear long/short fundamental recommendation over 3-5 years. They do not explicitly discuss conditional entries; no special preapproval requirement was found. Competition persuasiveness is a judgment, not an administrative gate.",
   "submitted": false,
-  "finalized_utc": "2026-11-07T00:54:58.477248+00:00",
-  "recommendation": "CONDITIONAL LONG AT OR BELOW $40",
-  "current_quote_action": "No new position at $56.28",
+  "finalized_utc": "2026-11-08T20:43:08.140027+00:00",
+  "recommendation": "LONG",
+  "current_quote_action": "Buy at the $56.28 reference price",
   "selected_entry_rule": {
     "higher_rate_core_return_hurdle": 0.15,
     "higher_rate_core_entry_ceiling_USD": 41.182741531474775,
@@ -49,11 +49,14 @@
       "Does not meet 12% in every modeled downside; setting terminal return on modeled net investment equal to the discount rate requires an entry of about $39.01.",
       "Not an asserted20%margin of safety or contemporaneous fairvalue.",
       "No price decline, entry execution or organizer acceptance is predicted."
-    ]
+    ],
+    "status": "Withdrawn policy; historical sensitivity only, not an active entry requirement",
+    "active": false,
+    "withdrawn_utc": "2026-11-08T20:43:08.140027+00:00"
   },
   "annual_return_current_core": 0.0964291893107092,
   "annual_return_current_higher_rate": 0.06664122580714049,
-  "remaining_price_weakness": "Research decision complete under selected hurdles: no new position at $56.28. No large current-price valuation cushion established; a conditional entry does not change business value. More research is not presumed to supply a higher target.",
+  "remaining_price_weakness": "Core December 2026 planning value is approximately equal to the November 6 quote. The positive 9.6% modeled annual return does not establish alpha, a material valuation cushion or a superior risk-adjusted return.",
   "terminology_correction": {
     "updated_utc": "2026-11-07T01:18:05.235513+00:00",
     "reason": "R&D remains expensed. Return on modeled net investment is not fully capitalized economic ROIC; equating the terminal assumption with the asset rate is not proof of zero economic rents.",
@@ -61,5 +64,33 @@
   },
   "case_closure_record": "/Users/thomasou/Documents/Codex/2026-11-02/lo/work/three_hour/active_research/intel_case_closure_2026_11_06/root/closure_decisions.json",
   "decision_complete": true,
-  "closure_updated_utc": "2026-11-07T01:30:23.562430+00:00"
+  "closure_updated_utc": "2026-11-08T20:43:08.140027+00:00",
+  "previous_finalized_utc": "2026-11-07T00:54:58.477248+00:00",
+  "conviction": "Modest; positive forecast return with material execution and valuation risk",
+  "policy_revision_2026_11_08": {
+    "recorded_utc": "2026-11-08T20:43:08.140027+00:00",
+    "previous_recommendation": "CONDITIONAL LONG AT OR BELOW $40",
+    "new_recommendation": "LONG at the $56.28 reference price; modest conviction",
+    "decision": "Accept the unchanged preferred operating case as a modest-conviction long. Withdraw the mandatory $40 entry condition and the 15% higher-rate-core / 12% selected-stress return requirements.",
+    "basis": "Discretionary investment judgment and recommendation-policy revision. The prior rule required attractive returns even in a selected adverse case; that conservative entry policy is no longer the active decision standard.",
+    "unchanged": [
+      "Preferred operating forecast",
+      "10.625% core operating discount rate",
+      "11.555% comparison rate",
+      "December 2030 target of $82.47015162680005",
+      "5.51B modeled diluted claims",
+      "All historical entry calculations and scenario outcomes"
+    ],
+    "new_evidence_or_valuation_uplift": false,
+    "limits": [
+      "No new fact, higher target or improved scenario result supports this policy revision.",
+      "The 9.6% core annual price return excludes dividends and is conditional on the modeled operating path.",
+      "Core planning value is approximately the reference price and dated 55 days later; no material current undervaluation or alpha is asserted.",
+      "The higher-rate core yields 6.7% annually and the selected funded stress 3.4%; broader downside can lose money.",
+      "Historical $40 calculations remain visible as sensitivities, never as a condition on the current recommendation."
+    ],
+    "historical_rule_location": "selected_entry_rule",
+    "trade_executed": false,
+    "submitted": false
+  }
 }

@@ -1,0 +1,20 @@
+[
+  {
+    "pdf": "/Users/thomasou/Documents/Codex/2026-11-02/lo/output/pdf/m37_intel_defense_notes.pdf",
+    "page": 1,
+    "sha256": "c0c4c3bd7ca02abce4913814eb06fd6c0d0be2bd9fbfe36bb2e4680d9403ea70",
+    "render": "/Users/thomasou/Github/intel-investment-research/research/investment_case_rebuild_2026_11_08/spacex_screen/qa_renders/defense.png"
+  },
+  {
+    "pdf": "/Users/thomasou/Documents/Codex/2026-11-02/lo/output/pdf/m37_intel_initial_screen.pdf",
+    "page": 9,
+    "sha256": "6cf08a8e7bf6a25d96ac541c3df3ec6651440c03ceee4b764b21b783acdbaaca",
+    "render": "/Users/thomasou/Github/intel-investment-research/research/investment_case_rebuild_2026_11_08/spacex_screen/qa_renders/main.png"
+  },
+  {
+    "pdf": "/Users/thomasou/Documents/Codex/2026-11-02/lo/output/pdf/m37_intel_pitch_comparison.pdf",
+    "page": 3,
+    "sha256": "de33e8c78a47eaba445a1517fcde1458508c5009c5f9f0afd56ebebf517435b9",
+    "render": "/Users/thomasou/Github/intel-investment-research/research/investment_case_rebuild_2026_11_08/spacex_screen/qa_renders/comparison.png"
+  }
+]

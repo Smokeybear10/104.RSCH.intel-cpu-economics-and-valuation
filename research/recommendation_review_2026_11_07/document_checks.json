@@ -1,0 +1,46 @@
+{
+  "checked_utc": "2026-11-07T06:05:23.956215+00:00",
+  "files": [
+    {
+      "path": "/Users/thomasou/Documents/Codex/2026-11-02/lo/output/pdf/m37_intel_initial_screen.pdf",
+      "pages": 10,
+      "sha256": "7753a57e632bf4cdd732da9a376101adc793f4b4cefd03ceed3a7755ece2416b",
+      "links": 22,
+      "out_of_page_characters": []
+    },
+    {
+      "path": "/Users/thomasou/Documents/Codex/2026-11-02/lo/output/pdf/m37_intel_defense_notes.pdf",
+      "pages": 11,
+      "sha256": "0098257b3b7536990375ffee7899dbbdbebf6dca776aa0cc9470c64f9a71851e",
+      "links": 28,
+      "out_of_page_characters": []
+    },
+    {
+      "path": "/Users/thomasou/Documents/Codex/2026-11-02/lo/output/pdf/m37_intel_pitch_comparison.pdf",
+      "pages": 3,
+      "sha256": "42a4ace285a08e054f6171d96c928c62347b699654a76ee25a74f6693bfd1403",
+      "links": 6,
+      "out_of_page_characters": []
+    }
+  ],
+  "main_changed_pages": [
+    1,
+    7,
+    10
+  ],
+  "main_unchanged_pages_text_matched": [
+    2,
+    3,
+    4,
+    5,
+    6,
+    8,
+    9
+  ],
+  "model_sha256": "7ffb6154d2eb4f1e7a1754c9aa9a6bbe0c6777bfbf463b93f1706a14a5fcf8c7",
+  "operating_forecast_changed": false,
+  "recommendation_changed": false,
+  "main_recommendation_clarity_improved": true,
+  "current_price_opportunity_established": false,
+  "benchmark_evidence_retained": "Defense notes page11; raw records and code unchanged."
+}

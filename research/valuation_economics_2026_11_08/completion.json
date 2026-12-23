@@ -1,0 +1,60 @@
+{
+  "completed_utc": "2026-11-08T22:16:00.208714+00:00",
+  "status": "Completed research and pitch integration; main remains ten pages. No valuation upgrade justified.",
+  "recommendation": "Modest-conviction LONG at $56.28 reference price",
+  "target_USD": 82.47015162680006,
+  "changes": {
+    "main_page_3": "Added 2030 shipment-share and ASP hurdles; retained 2027 shipment and revenue bridges.",
+    "main_page_8": "Added isolated continued-share-loss scenario: $70.58 target,5.6% annual price return; limits stated.",
+    "main_page_10": "Made sustained CPU share loss an explicit reason to reduce the forecast and reassess the long.",
+    "defense_page_15": "Full share path, mathematical identity, primary adoption evidence and original2027 sensitivity.",
+    "defense_page_16": "Finite versus permanent capital productivity and fair-value equity-return explanation."
+  },
+  "findings": {
+    "share_loss_scenario_target_USD": 70.57655113937251,
+    "share_loss_scenario_CPU2030_B": 49.02706640434903,
+    "share_loss_scenario_years": 4.150581793292266,
+    "permanent_capital_ratio1_target_USD": 85.96218830890786,
+    "independent_operating_range": "Separate unweighted adverse/reference/upside constructions retained in research. None promoted to expected base or investment target.",
+    "cash_definition_bridge": "Conditional accounting reconciliation improves comparison but cannot establish a precise consensus cash-flow beat. Capitalized cash interest confirmed as investing.",
+    "investment_judgment": "Modest LONG is defensible without arbitrary15%hurdle; neither material mispricing nor attractive outrightSHORT is newly established."
+  },
+  "checks": {
+    "document_review": "document_checks.json",
+    "operating_publication_review": "operating_range/publication_check.json",
+    "capital_publication_review": "capital_productivity/publication_check.json",
+    "capital_last_binding_note": "Capital review bound to prior PDF before the sole final phrase clarification from working capital to increase in working capital; root final review and independent operating review cover final file.",
+    "independent_numeric_checks": 30,
+    "independent_APV_max_error": 1.4210854715202004e-14,
+    "model_and_workbook_unchanged": true,
+    "broader_model_or_workbook_suite_rerun": false,
+    "final_changed_pages_visually_checked": true
+  },
+  "deliverables": [
+    {
+      "path": "/Users/thomasou/Github/intel-investment-research/artifacts/m37_intel_initial_screen.pdf",
+      "sha256": "3c7669be86d26b8f1990e8a484e15c04e7e611f308ad88ad0e75532f99b1e508",
+      "pages": 10,
+      "words": 2924,
+      "links": 32,
+      "out_of_page_characters": 0
+    },
+    {
+      "path": "/Users/thomasou/Github/intel-investment-research/artifacts/m37_intel_defense_notes.pdf",
+      "sha256": "3f556308ef6da55721bec708b3ddf8e009e3c265924305115eff92ac59855796",
+      "pages": 16,
+      "words": 6031,
+      "links": 50,
+      "out_of_page_characters": 0
+    }
+  ],
+  "constraints": {
+    "no_commits": true,
+    "no_pushes": true,
+    "not_submitted": true,
+    "resume_outstanding": true,
+    "new_scenarios_quarterly_funding_tested": false,
+    "winning_probability_estimated": false
+  },
+  "research_directory": "/Users/thomasou/Github/intel-investment-research/research/valuation_economics_2026_11_08"
+}

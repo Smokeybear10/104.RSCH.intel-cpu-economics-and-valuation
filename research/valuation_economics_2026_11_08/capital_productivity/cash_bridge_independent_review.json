@@ -1,0 +1,37 @@
+{
+  "reviewed_file": "research/valuation_economics_2026_11_08/cash_comparison/active_cash_definition_bridge.json",
+  "review_date": "2026-11-08",
+  "scope": "Interpretation review of retained sources and one narrow accounting-classification verification; separate risk reviewer covered arithmetic.",
+  "verdict": "PASS: historical and vendor-versus-economic conclusions are appropriately conditional. No material interpretation correction required.",
+  "sound_claims": [
+    "Economic owner cash is not directly comparable to vendor CFO less investing capex.",
+    "Historical financing PPE establishes real billion-dollar cash classification differences, not future financing terms.",
+    "CFO minus FCF from separate aggregate forecast panels is an algebraic residual, not an independently verified capex consensus.",
+    "The 2027 match is correctly labeled algebraic feasibility rather than proof of equivalent forecasts.",
+    "The report properly rejects selecting X and E just to force agreement and does not claim a justified DCF upgrade."
+  ],
+  "other_limits": [
+    "The X/L intervals bound selected variables only; unallocated tax timing, depreciation/inventory timing and unsplit packaging SBC can lie outside them.",
+    "SBC addback is for comparability, not incremental cash available to common owners or a justification for changing valuation expense.",
+    "Minority reserve addback removes a modeled owner claim for consolidated CFO comparability; it does not eliminate the economic claim."
+  ],
+  "confirmed_permanent_capital_values_USD": {
+    "ratio_1_0": {
+      "end2026": 58.470948207342566,
+      "end2030": 85.96218830890786
+    },
+    "ratio_1_2": {
+      "end2026": 60.02538978185869,
+      "end2030": 88.29021276364638
+    }
+  },
+  "shared_files_edited": false,
+  "capitalized_interest_classification_check": {
+    "conclusion": "The existing addition of capitalized cash interest to capex for the CFO bridge is appropriate. Cash interest capitalized to PP&E is an investing outflow under ASC 230-10-45-13(c), unlike ordinary interest.",
+    "primary_source": "https://www.sec.gov/Archives/edgar/data/910606/000095017025101867/R9.htm",
+    "locator": "US-GAAP InterestPaidCapitalized taxonomy definition and reference to ASC 230-10-45-13(c)",
+    "standard_reference": "https://asc.fasb.org/1943274/2147482740/230-10-45-13",
+    "review_correction": "An initial concern about adding a CFO-classified capitalized-interest variable was withdrawn after checking the applicable investing classification. Do not use the initial proposed K range or joint-match example."
+  },
+  "2028_conclusion": "Under the named L/X/E variables and unchanged owner-cash forecast, the minimum conditional CFO of $32.712B exceeds public $32.289B by $0.423B. This correctly means those classification variables alone cannot match both aggregates. It does not prove an operating cash beat after all accounting and forecast-panel differences."
+}

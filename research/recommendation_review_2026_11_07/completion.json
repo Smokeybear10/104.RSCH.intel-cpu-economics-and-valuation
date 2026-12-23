@@ -1,0 +1,84 @@
+{
+  "completed_utc": "2026-11-07T06:07:54.865151+00:00",
+  "task": "Strengthen the recommendation; test current-price LONG and SHORT.",
+  "disposition": "Decision clarity strengthened; current-price opportunity not established under retained policy.",
+  "recommendation": "Conditional LONG at $40 or below after updated underwriting; no new position at November6$56.28reference.",
+  "policy_unchanged": true,
+  "operating_forecasts_unchanged": true,
+  "required_current_price_targets_USD": {
+    "higher_rate_core_at15pct": 100.52762905267535,
+    "selected_funded_joint_at12pct": 90.08189582091165
+  },
+  "changes": [
+    "Main1: current action prominent.",
+    "Main7: two policy ceilings and why$40.",
+    "Main10: price/evidence decision matrix.",
+    "Defense: current-price answer; generic12%diagnostic distinguished; benchmark retained onpage11.",
+    "Comparison: clarity improvement and remaining competition limitation."
+  ],
+  "validation": {
+    "independent_numeric_checks": 25,
+    "independent_visual_pages": 9,
+    "out_of_page_characters": 0,
+    "main_unchanged_pages": [
+      2,
+      3,
+      4,
+      5,
+      6,
+      8,
+      9
+    ]
+  },
+  "artifacts": [
+    {
+      "path": "artifacts/m37_intel_initial_screen.pdf",
+      "pages": 10,
+      "sha256": "02b7e25eb2f0d3d52838909815ebaded1dd1e806671519bfdf5e76b7fc3f0bc8",
+      "previous_sha256": "4c3aa7cca710de85ae706133e8c440b27a7aaaeae8a04e187424db4dd6e0c61b"
+    },
+    {
+      "path": "artifacts/m37_intel_defense_notes.pdf",
+      "pages": 11,
+      "sha256": "0098257b3b7536990375ffee7899dbbdbebf6dca776aa0cc9470c64f9a71851e"
+    },
+    {
+      "path": "artifacts/m37_intel_pitch_comparison.pdf",
+      "pages": 3,
+      "sha256": "42a4ace285a08e054f6171d96c928c62347b699654a76ee25a74f6693bfd1403"
+    }
+  ],
+  "review_files": [
+    "evidence.json",
+    "economics.json",
+    "judge.json",
+    "final_numeric_review.json",
+    "final_judge_review.json",
+    "document_checks.json",
+    "final_polish_review.json",
+    "final_editorial_review.json"
+  ],
+  "model_sha256": "7ffb6154d2eb4f1e7a1754c9aa9a6bbe0c6777bfbf463b93f1706a14a5fcf8c7",
+  "workbook_sha256": "4b502e452579d2c32b50adede9f058481c9d4b5a9ba0fc124cbce829cb1f86d4",
+  "submitted": false,
+  "git_commit_or_push_performed": false,
+  "updated_utc": "2026-11-07T18:42:47.751122+00:00",
+  "latest_editorial_polish": {
+    "review": "final_editorial_review.json",
+    "changed_visual_pages": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+    ],
+    "visual_qa": "PASS",
+    "content_qa": "PASS",
+    "numeric_values_unchanged": true
+  }
+}

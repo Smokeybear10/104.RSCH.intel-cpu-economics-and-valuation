@@ -1,0 +1,173 @@
+{
+  "prepared_utc": "2026-11-08T21:40:57.643572+00:00",
+  "scope": "Bounded alternative screen for M37. No pitch switch, no new adopted forecast, no trade, no winner probability.",
+  "decision": "REJECT SpaceX as a stronger currently defensible replacement thesis. PASS at134.27 under the already-owned operating case. The stronger-price LONG is conditional on renewal economics not established by present public data; a decline-producing SHORT is likewise not established.",
+  "price": {
+    "USD": 134.27,
+    "date": "2026-11-06",
+    "time": "16:00 America/New_York",
+    "url": "https://stockanalysis.com/stocks/spcx/history/",
+    "provenance": "S&P Global Market Intelligence historical data as displayed by Stock Analysis; secondary quote distribution, not issuer operating evidence",
+    "previous_model_entry_USD": 141.31,
+    "change_from_previous_model_entry": -0.04981954567971125
+  },
+  "holding_period": {
+    "entry_date": "2026-11-06",
+    "endpoint_date": "2030-12-31",
+    "day_count": "ACT/365.25",
+    "years": 4.1505817932922655
+  },
+  "formulas": {
+    "target": "(end2030 operating EV + end2030 net cash) / named claims",
+    "annual_price_return": "(target /134.27) ** (1 /holding_years) -1",
+    "required_target": "134.27*(1+hurdle)**holding_years",
+    "PV_after2040": "sum(unlevered_FCFF_year/1.11**(year-2030), years>2040)"
+  },
+  "current_price_recalculation": {
+    "owned_mature20_50B_GW": {
+      "end2030_price_USD": 152.3758852736614,
+      "total_price_return": 0.13484684049796214,
+      "annual_price_return": 0.03094628189425297
+    },
+    "stronger_mature25_50B_GW_reference": {
+      "end2030_price_USD": 252.97184026581832,
+      "total_price_return": 0.8840533273688709,
+      "annual_price_return": 0.1648720484309596
+    },
+    "stronger_mature25_60B_GW_procurement_stress": {
+      "end2030_price_USD": 171.66129622741352,
+      "total_price_return": 0.27847841086924485,
+      "annual_price_return": 0.06097621745703319
+    }
+  },
+  "return_hurdles": {
+    "0.1": {
+      "required_end2030_price_USD": 199.42642974251174,
+      "owned_case_maximum_entry_USD": 102.59176851388601
+    },
+    "0.12": {
+      "required_end2030_price_USD": 214.91286694871727,
+      "owned_case_maximum_entry_USD": 95.19909350321304
+    },
+    "0.15": {
+      "required_end2030_price_USD": 239.8337731503682,
+      "owned_case_maximum_entry_USD": 85.30704348660292
+    }
+  },
+  "owned_value_bridge": {
+    "operating_EV_B": 2236.764143966998,
+    "net_cash_B": -63.288428798945034,
+    "named_claims_B": 14.263908697,
+    "optional_static_exercise_credit_excluded": true,
+    "PV_after2040_B": 1390.954466461147,
+    "fraction_operating_EV_after2040": 0.6218601412280461,
+    "interpretation": "A2030 endpoint is substantially a valuation of later renewals. It does not eliminate long-term underwriting dependence."
+  },
+  "pricing_discriminant": {
+    "owned_new_program_quote_USD_per_W_year": {
+      "2027": 50.0,
+      "2028": 45.0,
+      "2029": 40.0,
+      "2030": 35.0,
+      "2031": 32.0,
+      "2032": 29.0,
+      "2033": 26.0,
+      "2034": 23.0,
+      "2035": 20.0,
+      "2036": 20.396039603960396,
+      "2037": 20.79992157631605,
+      "2038": 21.211801211490624,
+      "2039": 21.631836879044894,
+      "2040": 22.060190084570536
+    },
+    "mature25_reference_value_minus_owned_value_USD": 100.59595499215692,
+    "first_receipt_difference_year": 2032,
+    "meaning": "The two cases have identical modeled financing and cash flows through2031. A100.60-dollar target difference arises from later accepted-rental pricing, not different current contracts. Neither price path is measured market consensus. Do not mechanically interpolate a desired target and present that rent as an independent forecast."
+  },
+  "funding": {
+    "owned_peak_month_end_gross_debt_B": 341.9245022642634,
+    "owned_total_generic_borrowing_B": 320.5024320082628,
+    "owned_end2030_gross_debt_B": 88.28842879894503,
+    "2027_capital_cash_before_Apollo_B": 450.6741777777778,
+    "Apollo_credit_B": 40,
+    "2027_capital_after_Apollo_B": 410.6741777777778,
+    "capital_assumption_B_per_installed_GW": 50,
+    "limitation": "Generic borrowing is an uncommitted funding requirement, not a proved financing facility.50B/GW is an analyst planning coefficient; issuer cohorts do not identify a matched cost. Supplier deposits are counted once; IT replacement is35B on a5-year cycle and facility components use longer lives. Apollo is financing, not free capex reduction."
+  },
+  "equity_financing_overlay": {
+    "status": "Mechanical exact cash-equivalent extension of existing staged-equity case, not a fresh operating forecast or audited financing rerun",
+    "gross_equity_B": 200,
+    "net_equity_B": 198,
+    "issue_price_USD": 134.27,
+    "new_claims_B": 1.4895360095330303,
+    "ending_claims_B": 15.75344470653303,
+    "dilution_increase_vs_named_claims": 0.10442691699550145,
+    "end2030_net_cash_B": 179.8707342561674,
+    "owned_mature20_value": {
+      "end2030_price_USD": 153.4035839933456,
+      "total_price_return": 0.14250081174756524,
+      "annual_price_return": 0.03261724900018548
+    },
+    "identity_basis": "Changing issue price at fixed gross proceeds and fees changes only share count in this model. Mature20 and25 are identical through2031; staged-equity and no-equity endpoint NOL and disallowed-interest balances are zero. Thus the existing staged cash ledger and mature20 continuation EV can be combined without changing operating cash or tax attributes. No claim that200B can actually be raised at134.27.",
+    "conclusion": "Dilution plus financing relief does not produce a high-return owned LONG. It also shows why funding needs do not alone imply equity collapse."
+  },
+  "per_GW_cash_screen": {
+    "status": "Illustrative existing analyst assumptions; not measured provider return or a full ROIC calculation",
+    "installed_capital_B": 50,
+    "direct_annual_opex_B": 2,
+    "40_annual_fee_3_month_cash_B": 9.5,
+    "40_annual_fee_6_month_cash_B": 19.0,
+    "50_annual_fee_3_month_cash_B": 12.0,
+    "50_annual_fee_6_month_cash_B": 24.0,
+    "simple_operating_payback_years_at40": 1.3157894736842106,
+    "simple_operating_payback_years_at50": 1.0416666666666667,
+    "exclusions": "Taxes, financing, corporate/software costs, working capital and later replacement are absent from these payback figures. Do not label them FCF or capital recovery guarantees.",
+    "interpretation": "Three-to-six-month customer cash does not recover the50B asset. But continued accepted demand can pay back capital quickly; cancellation rights are risk, not evidence that cancellation or loss will occur.",
+    "same_service_ownership_screen": {
+      "level_rent_equivalent_before_incremental_service_cost_USD_per_W_year": 13.677748966472357,
+      "aged_30_starting_quote_rental_equivalent": 25.061505954038427,
+      "gap_before_service_cost": 11.38375698756607,
+      "meaning": "Own-versus-rent comparison suggests a premium requiring service/availability justification. Actual matched costs and service alternatives are missing; this is not a proved market-clearing price."
+    }
+  },
+  "contract_and_merger_evidence": [
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/1181412/000162828026041150/spacexagreementfwp.htm",
+      "fact": "Google full-delivery fees920M/month throughJune2029; bilateral90-day termination afterDecember2026. This is not firm noncancelable multiyear backlog."
+    },
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/2130357/000162828026068676/anthropicpbc-sx1ax1.htm",
+      "fact": "Anthropic Nov2 S1A says up to120.5B into2029,3.1B/month fully delivered; respective initial noncancelable periods endJanuary/March2027 followed by90-day bilateral notice. It also discloses other dedicated supply/longer commitments. Substitution is possible; net displacement is unproven."
+    },
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/1181412/000110465926118614/tm2628247d1_8k.htm",
+      "fact": "Apollo binding commitment anticipates40B principal, equipment tranches of5\u20135.25years, quarterly advance amortization and fixed-rate charge; pricing/closing conditions remain. The lease duration exceeds customer protection. Financing does not transfer renewal risk to customers."
+    },
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/1181412/000162828026066880/spcx-20260930.htm",
+      "fact": "Q3 says a committee is evaluating Tesla combination, without assured agreement. October15 common shares total13.581063709B; model uses14.263908697B named claims under its separate compensation convention. Do not value contingent merger synergies as contracted cash or treat basic share count as the fully diluted denominator."
+    },
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/1181412/000162828026071689/spcx-20261104.htm",
+      "fact": "Nov6 8K discloses Donald Harrison resignation effectiveNov4, expressly without disagreement. It does not announce merger terms. No merger value credited in this screen."
+    }
+  ],
+  "strongest_long_and_short": {
+    "long": "Would require evidence that accepted renewal pricing, useful workload cash capture and internal product returns justify the mature25 path or an independently derived stronger path after capital, funding and claims. A reasonable premium is plausible; its value is not identified by the verified facts.",
+    "short": "Would require an owned, source-supported absolute equity decline after procurement adaptation, profitable replacement customers, financing access and potential strategic value. Customer cancellation options, very large capex and future competition by themselves do not establish that joint deterioration. The owned case still has positive price appreciation before short carry."
+  },
+  "comparison_with_Intel": "This screen does not make Intel investable. It rules out an apparently easier SpaceX pivot as a substitute for substantive Intel underwriting. There is no finding that either name has a competition-winning probability.",
+  "no_false_certainty": "26,926 comparisons and no material arithmetic issue were reported in the prior independent mature20 audit. These verify implementation, not future prices, funding availability or competition outcome.",
+  "source_artifact_sha256": {
+    "owned_mature20_policy_2026_11_04.json": "1eee8a0824985a0344b2b5b94c62ec1c55c5e3547e8be2398e7093a3936802fc",
+    "owned_mature20_current_financing.json": "2633d69690596be2fe6337261ddce595a1eba4e6e7efa369035947181f50f52e",
+    "owned_mature20_current_independent_audit.json": "e728c3ba71a12312030425efa203fb5845a74fb1be2b792f87ccec78dd87f293",
+    "owned_joint_research_case_values_2026_11_04.json": "8d3a8ab74e88e796e6eb89a431d082df4d830682699f245e713eaf1e84832c23",
+    "current_staged_equity_companion.json": "7f633befb8ff786aebfaebab5d3306d35593847d1f55f4aea88e8eb1eb0d832e",
+    "same_service_buy_rent_comparison.json": "73352126119fa2279d34cf0c11911edbb74f421c457ea9e5eb24c525a6bc4c2c",
+    "short_contract_pricing.json": "230191c7e53944abbc34632c91d183cf2ce914bbbf5b8e4051b16664599c37e4",
+    "spacex_capital_reopening_independent_adjudication_2026_11_04.json": "21138b25ad9b9a5c1ced20752eb71b3063b758dce6a4ab4cd140f7992a24f95c",
+    "spacex_customer_funded_service_model_adjudication_2026_11_04.json": "07b6947208ecb35a5abaaa2ac34da8f2d9f9cf59453c43f8b8634fea1a6fbe95",
+    "spacex_same_company_capital_cohort_bridge.json": "fa39bd374367fe63054f892921515a871abb7bb4a5d95f9992a351a9ea3c6e5d"
+  }
+}

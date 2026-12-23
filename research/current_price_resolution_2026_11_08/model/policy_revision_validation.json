@@ -1,0 +1,25 @@
+{
+  "verified_utc": "2026-11-08T20:43:29.109487+00:00",
+  "scope": "Recommendation policy, CLI schema/labels and README only. Forecast and frozen expected numeric outputs unchanged.",
+  "current_recommendation": "LONG",
+  "current_quote_action": "Buy at the $56.28 reference price",
+  "conviction": "Modest; positive forecast return with material execution and valuation risk",
+  "historical_entry_rule_preserved": true,
+  "historical_entry_rule_active": false,
+  "legacy_active_entry_keys_removed_from_CLI_decision": true,
+  "numeric_verification": {
+    "passed": true,
+    "checks": 1567,
+    "failures": []
+  },
+  "headline_target_USD": 82.47015162680005,
+  "headline_annual_price_return": 0.0964291893107092,
+  "changed_files": {
+    "data/decision_policy.json": "99c09880668c251372e736639d7965de7a65779a7e3af55357b26d5778115a97",
+    "src/intel_research/model.py": "f98b99b600a43d65443fb67da088816e5f3a96dbc2c1dfa098ec5411f4c09d21",
+    "src/intel_research/__main__.py": "c086a728ef912ff02baa25ffa4100e2fc7c9d22e9d7dbc1d717ec55b74a1e469",
+    "README.md": "e93fd6ced5c5001d807f6b0d72bb3ef5292c9817a2f504af06275a371fa9ab1f"
+  },
+  "active_case_sha256": "7ffb6154d2eb4f1e7a1754c9aa9a6bbe0c6777bfbf463b93f1706a14a5fcf8c7",
+  "commit_or_push": false
+}

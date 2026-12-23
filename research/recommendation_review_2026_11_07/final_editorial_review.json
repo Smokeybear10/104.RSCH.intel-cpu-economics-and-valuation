@@ -1,0 +1,142 @@
+{
+  "path": "/Users/thomasou/Documents/Codex/2026-11-02/lo/output/pdf/m37_intel_initial_screen.pdf",
+  "sha256": "02b7e25eb2f0d3d52838909815ebaded1dd1e806671519bfdf5e76b7fc3f0bc8",
+  "pages": 10,
+  "links": 22,
+  "numeric_deltas": {
+    "1": {
+      "added": {
+        "2027": 1,
+        "2026": 1
+      },
+      "removed": {}
+    },
+    "4": {
+      "added": {
+        "2030": 1
+      },
+      "removed": {}
+    },
+    "6": {
+      "added": {
+        "2030": 1,
+        "25": 1,
+        "27": 1,
+        "26": 1,
+        "2031": 1
+      },
+      "removed": {}
+    },
+    "9": {
+      "added": {
+        "2031": 1,
+        "40": 1
+      },
+      "removed": {}
+    }
+  },
+  "bounds": [
+    {
+      "page": 1,
+      "out_of_page_characters": 0
+    },
+    {
+      "page": 2,
+      "out_of_page_characters": 0
+    },
+    {
+      "page": 3,
+      "out_of_page_characters": 0
+    },
+    {
+      "page": 4,
+      "out_of_page_characters": 0
+    },
+    {
+      "page": 5,
+      "out_of_page_characters": 0
+    },
+    {
+      "page": 6,
+      "out_of_page_characters": 0
+    },
+    {
+      "page": 7,
+      "out_of_page_characters": 0
+    },
+    {
+      "page": 8,
+      "out_of_page_characters": 0
+    },
+    {
+      "page": 9,
+      "out_of_page_characters": 0
+    },
+    {
+      "page": 10,
+      "out_of_page_characters": 0
+    }
+  ],
+  "visual_qa": "PASS",
+  "updated_utc": "2026-11-07T18:42:47.751122+00:00",
+  "independent_visual_pages": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10
+  ],
+  "content_qa": "PASS",
+  "content_pages_reviewed": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10
+  ],
+  "scope": "Final editorial and visual polish of all ten main-screen pages; targeted chart-category and timing-label reconciliation. Financial model not rerun.",
+  "previous_pdf_sha256": "4c3aa7cca710de85ae706133e8c440b27a7aaaeae8a04e187424db4dd6e0c61b",
+  "changed_visual_pages": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10
+  ],
+  "unchanged_text_pages": [
+    3,
+    7
+  ],
+  "source_links_preserved": true,
+  "all_prior_numeric_tokens_preserved": true,
+  "new_numeric_labels": "Existing forecast dates and packaging-margin schedule only.",
+  "financial_inputs_and_workbook_unchanged": true,
+  "recommendation_unchanged": true,
+  "changes": [
+    "Consistent sans-serif tables and chart labels; footnotes enlarged from8.2to9pt.",
+    "Page1 simpler evidence panels and explicit2027 CPU forecast.",
+    "Page2 corrected client-products category and server-CPU growth scope.",
+    "Page4 percent axes, growth measure and clearer market-sizing language.",
+    "Page5 consistent forecast color and definition of derived CPU sales.",
+    "Page6 plain margin-scenario labels and explicit frozen margin schedule.",
+    "Page8 discount-rate terminology and terminal-stress timing clarified.",
+    "Page9 working-capital increase and2031-40 investment ratio horizon clarified.",
+    "Page10 aligned comparison tables, clearer modeled-target and action wording."
+  ],
+  "git_commit_or_push_performed": false
+}

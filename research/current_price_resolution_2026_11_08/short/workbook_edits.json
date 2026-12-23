@@ -1,0 +1,319 @@
+{
+  "output": "/Users/thomasou/Github/intel-investment-research/artifacts/intel_revenue_to_cash_model.xlsx",
+  "edits": [
+    {
+      "sheet": "Valuation",
+      "range": "C3",
+      "before": [
+        [
+          "06 Nov 2026 | $ billions unless stated | core forecast; conditional LONG at $40 or below"
+        ]
+      ],
+      "after": "06 Nov 2026 reference | $ billions unless stated | LONG at $56.28; modest conviction"
+    },
+    {
+      "sheet": "Assumptions",
+      "range": "C3",
+      "before": [
+        [
+          "06 Nov 2026 | $ billions unless stated | core forecast; conditional LONG at $40 or below"
+        ]
+      ],
+      "after": "06 Nov 2026 reference | $ billions unless stated | LONG at $56.28; modest conviction"
+    },
+    {
+      "sheet": "Annual model",
+      "range": "C3",
+      "before": [
+        [
+          "06 Nov 2026 | $ billions unless stated | core forecast; conditional LONG at $40 or below"
+        ]
+      ],
+      "after": "06 Nov 2026 reference | $ billions unless stated | LONG at $56.28; modest conviction"
+    },
+    {
+      "sheet": "Quarterly model",
+      "range": "C3",
+      "before": [
+        [
+          "06 Nov 2026 | $ billions unless stated | core forecast; conditional LONG at $40 or below"
+        ]
+      ],
+      "after": "06 Nov 2026 reference | $ billions unless stated | LONG at $56.28; modest conviction"
+    },
+    {
+      "sheet": "Sources",
+      "range": "C3",
+      "before": [
+        [
+          "06 Nov 2026 | $ billions unless stated | core forecast; conditional LONG at $40 or below"
+        ]
+      ],
+      "after": "06 Nov 2026 reference | $ billions unless stated | LONG at $56.28; modest conviction"
+    },
+    {
+      "sheet": "Checks",
+      "range": "C3",
+      "before": [
+        [
+          "06 Nov 2026 | $ billions unless stated | core forecast; conditional LONG at $40 or below"
+        ]
+      ],
+      "after": "06 Nov 2026 reference | $ billions unless stated | LONG at $56.28; modest conviction"
+    },
+    {
+      "sheet": "Valuation",
+      "range": "F6",
+      "before": [
+        [
+          "No new position at the Nov 6 close. The core operating assumptions remain forecasts."
+        ]
+      ],
+      "after": "Estimated 9.6% annual price return to Dec 2030. Limited valuation cushion."
+    },
+    {
+      "sheet": "Valuation",
+      "range": "F8",
+      "before": [
+        [
+          "Entry rule: higher-rate core return at least 15%; selected joint stress at least 12%."
+        ]
+      ],
+      "after": "The former 15% core / 12% stress hurdles are historical sensitivities, not buy gates."
+    },
+    {
+      "sheet": "Valuation",
+      "range": "C43",
+      "before": [
+        [
+          "Core case: 12% return ceiling ($)"
+        ]
+      ],
+      "after": "Core: 12% return sensitivity ($)"
+    },
+    {
+      "sheet": "Valuation",
+      "range": "C44",
+      "before": [
+        [
+          "Selected joint: 12% ceiling ($)"
+        ]
+      ],
+      "after": "Joint: 12% return sensitivity ($)"
+    },
+    {
+      "sheet": "Valuation",
+      "range": "F43",
+      "before": [
+        [
+          "As of Nov 6: min($41.18 higher-rate core 15%, $40.45 joint 12%) rounded down to $40."
+        ]
+      ],
+      "after": "Historical $40 limit: 15% core / 12% stress hurdles. It is no longer the recommendation."
+    },
+    {
+      "sheet": "Assumptions",
+      "range": "D30",
+      "before": [
+        [
+          "Conditional LONG at $40 or below"
+        ]
+      ],
+      "after": "LONG at $56.28; modest conviction"
+    },
+    {
+      "sheet": "Sources",
+      "range": "C80",
+      "before": [
+        [
+          "Conditional entry rule"
+        ]
+      ],
+      "after": "Former entry policy"
+    },
+    {
+      "sheet": "Sources",
+      "range": "F80",
+      "before": [
+        [
+          "Analyst judgment after reviewing cases. Not a 20% margin, probability or all-stress floor."
+        ]
+      ],
+      "after": "Replaced 08 Nov 2026 by a modest-conviction LONG at $56.28. Forecast and target unchanged."
+    },
+    {
+      "sheet": "Research checks",
+      "range": "C5",
+      "before": [
+        [
+          "Cash required for the selected annual price return"
+        ]
+      ],
+      "after": "12% return sensitivity (former policy)"
+    },
+    {
+      "sheet": "Research checks",
+      "range": "C10",
+      "before": [
+        [
+          "Annual price-return hurdle"
+        ]
+      ],
+      "after": "Illustrative annual price return"
+    },
+    {
+      "sheet": "Research checks",
+      "range": "C11",
+      "before": [
+        [
+          "Required December 2030 price ($)"
+        ]
+      ],
+      "after": "Price required for this test ($)"
+    },
+    {
+      "sheet": "Research checks",
+      "range": "C17",
+      "before": [
+        [
+          "Required price uplift ($)"
+        ]
+      ],
+      "after": "Price uplift for this test ($)"
+    },
+    {
+      "sheet": "Research checks",
+      "range": "C20",
+      "before": [
+        [
+          "Required 2031 cash equivalent ($B)"
+        ]
+      ],
+      "after": "2031 cash for this test ($B)"
+    },
+    {
+      "sheet": "Research checks",
+      "range": "C24",
+      "before": [
+        [
+          "This cash equivalent is a decision threshold, not a forecast or a unique market expectation."
+        ]
+      ],
+      "after": "This tests a 12% annual return assumption. It is not the adopted investment decision."
+    },
+    {
+      "sheet": "Research checks",
+      "range": "C27",
+      "before": [
+        [
+          "Packaging margins do not close the return gap"
+        ]
+      ],
+      "after": "Packaging margin sensitivity"
+    },
+    {
+      "sheet": "Peer valuation",
+      "range": "G31",
+      "before": [
+        [
+          "Entry input ($)"
+        ]
+      ],
+      "after": "Test price ($)"
+    },
+    {
+      "sheet": "Peer valuation",
+      "range": "C32:E32",
+      "before": [
+        [
+          "Intel P/E at proposed entry",
+          "Intel P/E at proposed entry",
+          "Intel P/E at proposed entry"
+        ]
+      ],
+      "after": "Intel P/E at historical $40 entry"
+    },
+    {
+      "sheet": "Peer valuation",
+      "range": "C33:E33",
+      "before": [
+        [
+          "Discount to AMD at proposed entry",
+          "Discount to AMD at proposed entry",
+          "Discount to AMD at proposed entry"
+        ]
+      ],
+      "after": "Discount to AMD at historical $40"
+    },
+    {
+      "sheet": "Peer valuation",
+      "range": "G33:J34",
+      "before": [
+        [
+          "The $82.47 target remains a December 2030 APV result. Do not apply today’s trailing peer multiple to Intel’s 2030 earnings.",
+          "The $82.47 target remains a December 2030 APV result. Do not apply today’s trailing peer multiple to Intel’s 2030 earnings.",
+          "The $82.47 target remains a December 2030 APV result. Do not apply today’s trailing peer multiple to Intel’s 2030 earnings.",
+          "The $82.47 target remains a December 2030 APV result. Do not apply today’s trailing peer multiple to Intel’s 2030 earnings."
+        ],
+        [
+          "The $82.47 target remains a December 2030 APV result. Do not apply today’s trailing peer multiple to Intel’s 2030 earnings.",
+          "The $82.47 target remains a December 2030 APV result. Do not apply today’s trailing peer multiple to Intel’s 2030 earnings.",
+          "The $82.47 target remains a December 2030 APV result. Do not apply today’s trailing peer multiple to Intel’s 2030 earnings.",
+          "The $82.47 target remains a December 2030 APV result. Do not apply today’s trailing peer multiple to Intel’s 2030 earnings."
+        ]
+      ],
+      "after": "$40 is a historical sensitivity. $82.47 remains the Dec 2030 APV target; peer multiples are not applied to 2030 earnings."
+    },
+    {
+      "sheet": "DCF cross-checks",
+      "range": "H18:J22",
+      "before": [
+        [
+          "The highlighted core is $56.14. At an 11.555% asset rate and 15% terminal modeled return, the value is $46.71. The lowest displayed value is $39.22; $40 is not a guaranteed floor.",
+          "The highlighted core is $56.14. At an 11.555% asset rate and 15% terminal modeled return, the value is $46.71. The lowest displayed value is $39.22; $40 is not a guaranteed floor.",
+          "The highlighted core is $56.14. At an 11.555% asset rate and 15% terminal modeled return, the value is $46.71. The lowest displayed value is $39.22; $40 is not a guaranteed floor."
+        ],
+        [
+          "The highlighted core is $56.14. At an 11.555% asset rate and 15% terminal modeled return, the value is $46.71. The lowest displayed value is $39.22; $40 is not a guaranteed floor.",
+          "The highlighted core is $56.14. At an 11.555% asset rate and 15% terminal modeled return, the value is $46.71. The lowest displayed value is $39.22; $40 is not a guaranteed floor.",
+          "The highlighted core is $56.14. At an 11.555% asset rate and 15% terminal modeled return, the value is $46.71. The lowest displayed value is $39.22; $40 is not a guaranteed floor."
+        ],
+        [
+          "The highlighted core is $56.14. At an 11.555% asset rate and 15% terminal modeled return, the value is $46.71. The lowest displayed value is $39.22; $40 is not a guaranteed floor.",
+          "The highlighted core is $56.14. At an 11.555% asset rate and 15% terminal modeled return, the value is $46.71. The lowest displayed value is $39.22; $40 is not a guaranteed floor.",
+          "The highlighted core is $56.14. At an 11.555% asset rate and 15% terminal modeled return, the value is $46.71. The lowest displayed value is $39.22; $40 is not a guaranteed floor."
+        ],
+        [
+          "The highlighted core is $56.14. At an 11.555% asset rate and 15% terminal modeled return, the value is $46.71. The lowest displayed value is $39.22; $40 is not a guaranteed floor.",
+          "The highlighted core is $56.14. At an 11.555% asset rate and 15% terminal modeled return, the value is $46.71. The lowest displayed value is $39.22; $40 is not a guaranteed floor.",
+          "The highlighted core is $56.14. At an 11.555% asset rate and 15% terminal modeled return, the value is $46.71. The lowest displayed value is $39.22; $40 is not a guaranteed floor."
+        ],
+        [
+          "The highlighted core is $56.14. At an 11.555% asset rate and 15% terminal modeled return, the value is $46.71. The lowest displayed value is $39.22; $40 is not a guaranteed floor.",
+          "The highlighted core is $56.14. At an 11.555% asset rate and 15% terminal modeled return, the value is $46.71. The lowest displayed value is $39.22; $40 is not a guaranteed floor.",
+          "The highlighted core is $56.14. At an 11.555% asset rate and 15% terminal modeled return, the value is $46.71. The lowest displayed value is $39.22; $40 is not a guaranteed floor."
+        ]
+      ],
+      "after": "The core value is $56.14. At an 11.555% asset rate and 15% terminal return, value falls to $46.71. The lowest displayed value is $39.22."
+    },
+    {
+      "sheet": "DCF cross-checks",
+      "range": "C46:J46",
+      "before": [
+        [
+          "Text commentary describes the frozen reference inputs. Formulas recalculate when blue inputs change; the adopted entry policy remains on the original Valuation sheet.",
+          "Text commentary describes the frozen reference inputs. Formulas recalculate when blue inputs change; the adopted entry policy remains on the original Valuation sheet.",
+          "Text commentary describes the frozen reference inputs. Formulas recalculate when blue inputs change; the adopted entry policy remains on the original Valuation sheet.",
+          "Text commentary describes the frozen reference inputs. Formulas recalculate when blue inputs change; the adopted entry policy remains on the original Valuation sheet.",
+          "Text commentary describes the frozen reference inputs. Formulas recalculate when blue inputs change; the adopted entry policy remains on the original Valuation sheet.",
+          "Text commentary describes the frozen reference inputs. Formulas recalculate when blue inputs change; the adopted entry policy remains on the original Valuation sheet.",
+          "Text commentary describes the frozen reference inputs. Formulas recalculate when blue inputs change; the adopted entry policy remains on the original Valuation sheet.",
+          "Text commentary describes the frozen reference inputs. Formulas recalculate when blue inputs change; the adopted entry policy remains on the original Valuation sheet."
+        ]
+      ],
+      "after": "Text uses frozen reference inputs. Formulas recalculate when blue inputs change. Recommendation: LONG at $56.28, modest conviction."
+    }
+  ],
+  "numerical_changes": false,
+  "formula_changes": false
+}

@@ -1,0 +1,63 @@
+{
+  "intel_Q3_2026": {
+    "net_PPE_B": 105.314,
+    "Arizona_SCIP_CIP_B": 5.9,
+    "Arizona_SCIP_placed_assets_B": 14.7,
+    "source": "https://www.sec.gov/Archives/edgar/data/50863/000005086326000191/intc-20260926.htm",
+    "locator": "Balance sheet p5; Note 3 Arizona SCIP; cash flow pp6-7; Note 7 PP&E",
+    "verification": "Primary web rendering read 2026-11-08; direct HTTP capture returned 403. Arizona CIP is a subset, not latest consolidated CIP."
+  },
+  "intel_2020_historical": {
+    "source": "https://www.intc.com/filings-reports/annual-reports/content/0000050863-21-000010/0000050863-21-000010.pdf",
+    "locator": "Selected financial data p50/PDF52; balance sheet p76/PDF78; cash flow p77/PDF79; PP&E p87/PDF89; NAND held-for-sale note p93/PDF95",
+    "verification": "Primary PDF downloaded and text independently checked 2026-11-08; balance sheet visually inspected; prior research's flow arithmetic reproduced.",
+    "revenue_B": {"2017": 62.761, "2018": 70.848, "2019": 71.965, "2020": 77.867},
+    "net_PPE_including_NAND_held_for_sale_B": {"2017": 41.109, "2018": 48.976, "2019": 55.386, "2020": 60.947},
+    "cash_capex_including_NAND_B": [15.181, 16.213, 14.453],
+    "physical_depreciation_B": [7.520, 9.204, 10.482],
+    "selected_WC_cash_use_B": [0.610, 2.411, -0.890],
+    "WC_scope": "Cash flow AR + inventory + AP + accrued compensation + prepaid supply agreements; omit taxes and unclassified other assets/liabilities.",
+    "acquisitions_net_cash_B": [0.190, 1.958, 0.837],
+    "EBIT_2020_B": 23.678,
+    "RD_2020_B": 13.556,
+    "equipment_lives_years": [2, 5],
+    "balance_sheet": {
+      "2019": {"equity_B": 77.504, "debt_B": 29.001, "cash_short_and_trading_B": 13.123, "equity_and_other_longterm_investments_B": 7.243},
+      "2020": {"equity_B": 81.038, "debt_B": 36.401, "cash_short_and_trading_B": 23.895, "equity_and_other_longterm_investments_B": 7.344}
+    }
+  },
+  "manufacturer_2025": {
+    "Intel": {
+      "units": "USD billions", "revenue": 52.853, "net_PPE": 105.414,
+      "gross_PPE": 211.878, "net_CIP": 34.543, "gross_CIP": 34.543,
+      "equipment_lives_years": [3, 8], "building_lives_years": [10, 25],
+      "capital_incentive_gross_basis_reduction_B": 16.1,
+      "depreciation_reduction_from_incentives_2025_B": 1.0,
+      "source": "https://www.intc.com/filings-reports/annual-reports/content/0000050863-26-000011/intc-20251227.htm",
+      "locator": "MD&A capital; Note 9 PP&E and government incentives, printed pp79-80",
+      "verification": "Primary HTML captured; values read directly from retained text."
+    },
+    "TSMC": {
+      "units": "NTD billions", "revenue": 3809.054, "net_PPE": 3691.8409,
+      "gross_PPE": 9085.2456, "net_CIP": 1518.9962, "gross_CIP": 1518.9962,
+      "own_use_net_PPE": 3690.642, "assets_subject_to_operating_lease_net": 1.1989,
+      "equipment_lives_years": [5, 5], "building_lives_years": [10, 20],
+      "source": "https://investor.tsmc.com/sites/ir/sec-filings/2025_20F%20Report.pdf",
+      "locator": "Note 15 ppF-35 to F-37 (PDF130-132); accounting policy F-21; revenue and cash flow MD&A pp30-33",
+      "scope_note": "Gross stock is own-use; total net stock includes immaterial NT$1.1989B leased-out assets. No peer valuation or incremental coefficient is inferred.",
+      "verification": "PDF captured and tables extracted. Own-use net PP&E page F-37 visually inspected."
+    },
+    "GlobalFoundries": {
+      "units": "USD billions", "revenue": 6.791, "net_PPE": 7.223,
+      "gross_PPE": 33.221, "net_CIP": 0.470, "gross_CIP": 0.480,
+      "cash_PPE_and_intangibles": 0.722, "physical_depreciation": 1.135,
+      "DA_cash_flow": 1.314, "net_book_equipment": 4.126, "gross_equipment": 24.387,
+      "equipment_lives_years": [2, 10], "building_max_life_years": 50,
+      "shipment_utilization_2025": 0.86, "shipment_utilization_2024": 0.77,
+      "shipments_2025_growth": 0.104, "revenue_2025_growth": 0.006,
+      "source": "https://investors.gf.com/static-files/ef3116da-5334-46e0-9b6c-56d3e67b1b92",
+      "locator": "MD&A pp45-48; cash flow F-8; PP&E policy F-14; Note9 F-24; Note18 F-33",
+      "verification": "Primary PDF web rendering read. Direct HTTP capture returned 403; no local PDF or claim of visual verification."
+    }
+  }
+}

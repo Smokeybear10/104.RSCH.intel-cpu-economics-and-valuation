@@ -11,7 +11,7 @@
   },
   "totals": {
     "selected_files": 686,
-    "selected_source_bytes": 19660167,
+    "selected_source_bytes": 19663509,
     "excluded_in_scoped_directories": 862,
     "excluded_source_bytes": 442631073
   },
@@ -6946,12 +6946,14 @@
     {
       "source": "tmp/pdfs/intel_long/build_initial_screen.py",
       "destination": "research/builders/build_initial_screen.py",
-      "bytes": 84895,
-      "source_sha256": "2a3d15b1e4aea8232e01e7005802b5db7a8714de99f0805a5c87ebbfad479fe9",
+      "bytes": 88375,
+      "source_sha256": "dc213a38621e4a68de4c36e166cb0be8cd8fda7946cf0d76fb056120975263dc",
       "category": "historical_script",
       "status": "current_artifact_builder",
-      "packaged_sha256": "2a3d15b1e4aea8232e01e7005802b5db7a8714de99f0805a5c87ebbfad479fe9",
-      "packaged_bytes": 84895
+      "packaged_sha256": "c11dfe3d972e84cbe0de3efbfb585d5b82e1af11a229d4deaadd2e6610333b63",
+      "packaged_bytes": 105319,
+      "imported_source_sha256": "2a3d15b1e4aea8232e01e7005802b5db7a8714de99f0805a5c87ebbfad479fe9",
+      "reviewed_revision": "valuation_economics_2026_11_08"
     },
     {
       "source": "tmp/spreadsheets/intel_completion/build_model.mjs",
@@ -11278,7 +11280,7 @@
   ],
   "packaging": {
     "copied_files": 686,
-    "copied_bytes": 19660207,
+    "copied_bytes": 19663549,
     "email_redactions": [
       {
         "path": "research/history/intel_case_closure_2026_11_06/rules/rules_closure.json",
@@ -11299,6 +11301,373 @@
       {
         "path": "research/history/pricing_and_competition_review_2026_11_04/pricing_and_competition_research_result.json",
         "count": 1
+      }
+    ]
+  },
+  "updated_utc": "2026-11-08T22:16:00.208714+00:00",
+  "valuation_update_2026_11_08": {
+    "review": "research/valuation_comps_2026_11_08/completion.json",
+    "files": [
+      {
+        "destination": "research/valuation_comps_2026_11_08/completion.json",
+        "sha256": "81cd37f22cf983cd38444f2f401650569d50ae964ae2262ff39ee07a65b108fc",
+        "bytes": 3203
+      },
+      {
+        "destination": "research/valuation_comps_2026_11_08/foundry/foundry_comps_audit.json",
+        "sha256": "5a6ee3d99cacc7755ae808eb7be28cc4cbd10a3a286c0fedf1676bc3523d6d51",
+        "bytes": 35471
+      },
+      {
+        "destination": "research/valuation_comps_2026_11_08/foundry/validation_receipt.json",
+        "sha256": "12a58d4ebd62f9267268c9b7956e84871fe1773395654129fa98b0bc5ee65622",
+        "bytes": 964
+      },
+      {
+        "destination": "research/valuation_comps_2026_11_08/model_before_peer_sheets.xlsx",
+        "sha256": "4b502e452579d2c32b50adede9f058481c9d4b5a9ba0fc124cbce829cb1f86d4",
+        "bytes": 102197
+      },
+      {
+        "destination": "research/valuation_comps_2026_11_08/packaging/packaging_comps_audit.json",
+        "sha256": "152e106ef6286e367abb421948465ddcf8befc7209384b344087d8ab524c24e3",
+        "bytes": 31224
+      },
+      {
+        "destination": "research/valuation_comps_2026_11_08/products/intel_amd_comparison.json",
+        "sha256": "4466d4106ba7cb2747d3294eb91b6bc2fd4a740b1ed44d571834cd6eacd39a4d",
+        "bytes": 24466
+      },
+      {
+        "destination": "research/valuation_comps_2026_11_08/products/interpretation_audit.json",
+        "sha256": "fa624e79f4450e9c15e8da673b8cbba0c784db2ab7445a4f201605e8cda34ac0",
+        "bytes": 6770
+      },
+      {
+        "destination": "research/valuation_comps_2026_11_08/submission_manifest.json",
+        "sha256": "70bd8c9884adacebe652fd2e5a09a85d02f274333453f25f3de0e108ac1a99e2",
+        "bytes": 10088
+      },
+      {
+        "destination": "research/valuation_comps_2026_11_08/valuation_analysis.py",
+        "sha256": "502a93e0c6101d12dae434727ed1312b2081e33902e58686903a3d2d8dbb8b6a",
+        "bytes": 9236
+      },
+      {
+        "destination": "research/valuation_comps_2026_11_08/valuation_results.json",
+        "sha256": "06b647f083f5bb246a4633d83cf96090613570bba4324526ab4b708acc1ee15e",
+        "bytes": 41387
+      },
+      {
+        "destination": "research/valuation_comps_2026_11_08/workbook_validation.json",
+        "sha256": "33c6bb4786ef8f9d91c1e5d82fb2ebf285f0a3421d9ce29c29a4f862115f30cf",
+        "bytes": 642
+      },
+      {
+        "destination": "research/builders/build_peer_workbook.mjs",
+        "sha256": "c436132196586a6fd9715a1b49c2e00eb7622d5309bde4b8f4d182216e7deb2e",
+        "bytes": 17667
+      }
+    ],
+    "source_policy": "Public factual extracts and analysis only. model_before_peer_sheets.xlsx is the preserved seven-sheet builder input; PDF backups and renders remain outside the repository."
+  },
+  "plain_language_update_2026_11_08": {
+    "review": "research/plain_language_review_2026_11_08.json",
+    "sha256": "79f55812490bc787200e6e48ddc39e6af62dba0d5e9df8387c665d737e09e4f2",
+    "model_and_policy_unchanged": true
+  },
+  "source_wording_update_2026_11_08": {
+    "review": "research/source_wording_review_2026_11_08.json",
+    "sha256": "5da56482baeb794c88a3275205e0353fc81a51270c372d92eef8c7a74a7f9308",
+    "model_and_policy_unchanged": true
+  },
+  "current_price_revision_2026_11_08": {
+    "review": "research/current_price_resolution_2026_11_08/completion.json",
+    "sha256": "eef99ab21d5f0fcf16103bf25962f5bf70f0150603695f77e051ef8771584606",
+    "operating_forecast_unchanged": true,
+    "policy_changed": true,
+    "new_valuation_edge": false,
+    "files": [
+      {
+        "destination": "research/current_price_resolution_2026_11_08/completion.json",
+        "sha256": "eef99ab21d5f0fcf16103bf25962f5bf70f0150603695f77e051ef8771584606",
+        "bytes": 3867
+      },
+      {
+        "destination": "research/current_price_resolution_2026_11_08/long/long_verdict.json",
+        "sha256": "bcff1f0af07e9fb63abeb7201ded223ffc26b320e0abae7d5d2104e75b78a718",
+        "bytes": 7960
+      },
+      {
+        "destination": "research/current_price_resolution_2026_11_08/short/assessment.json",
+        "sha256": "35af9a2e8765e5e35725d7d8144acc97febb54b7bf67ff3afb816ccad40abec1",
+        "bytes": 11158
+      },
+      {
+        "destination": "research/current_price_resolution_2026_11_08/short/break_even_grid.json",
+        "sha256": "591b7ca55fc20e1543ccfa7a8f69a614802ae28e0f2ea8ca202729301327f765",
+        "bytes": 10277
+      },
+      {
+        "destination": "research/current_price_resolution_2026_11_08/short/edit_workbook.mjs",
+        "sha256": "919675c1fd338595e7510e08b35d030e72781de74360a80b44a376d844c79aa4",
+        "bytes": 6324
+      },
+      {
+        "destination": "research/current_price_resolution_2026_11_08/short/workbook_validation.json",
+        "sha256": "8da88f9d26ae207558ca45de4a021749c2296a73200526a23cec0b4d6c8c7228",
+        "bytes": 19502
+      },
+      {
+        "destination": "research/current_price_resolution_2026_11_08/model/audit.py",
+        "sha256": "aeded4f5acd690936e4b1b011dcf6e7bf8983d1a2aaf93aa4ba355ea6c11ec3e",
+        "bytes": 9857
+      },
+      {
+        "destination": "research/current_price_resolution_2026_11_08/model/audit_results.json",
+        "sha256": "b3c32ab4a1cc55b4cffbe020af7d8ccefb19608748c6fd33f6575c859aa61c4d",
+        "bytes": 9621
+      },
+      {
+        "destination": "research/current_price_resolution_2026_11_08/model/policy_revision_validation.json",
+        "sha256": "4b2df84d268c7cfee2f53fd104dcc0221f8139827d476322104134d157bf5f41",
+        "bytes": 1254
+      },
+      {
+        "destination": "research/current_price_resolution_2026_11_08/model/defense_pdf_qa.json",
+        "sha256": "ced1045c09f6dcfdaa73ed8b5358409582a4aca34a507a8ef5bf0872bf6ff96c",
+        "bytes": 1070
+      }
+    ]
+  },
+  "investment_case_rebuild_2026_11_08": {
+    "review": "research/investment_case_rebuild_2026_11_08/completion.json",
+    "sha256": "f7d42a5fc3efe693c5d9b930ad0ecd80ade10977b5cf0082e3ea8a1c015a2812",
+    "new_valuation_edge": false,
+    "operating_forecast_unchanged": true,
+    "files": [
+      {
+        "destination": "research/investment_case_rebuild_2026_11_08/completion.json",
+        "sha256": "f7d42a5fc3efe693c5d9b930ad0ecd80ade10977b5cf0082e3ea8a1c015a2812",
+        "bytes": 3956
+      },
+      {
+        "destination": "research/investment_case_rebuild_2026_11_08/document_checks.json",
+        "sha256": "f78b14a048a86064700ef81a5507628890e4a99046b7de80ca7e13e02128a87e",
+        "bytes": 1000
+      },
+      {
+        "destination": "research/investment_case_rebuild_2026_11_08/expectations/expectations_cash_valuation_ledger.json",
+        "sha256": "2615146d2532697c67145e0e4329f7bf2d0eabe60965a419436acb7c71c87b53",
+        "bytes": 18265
+      },
+      {
+        "destination": "research/investment_case_rebuild_2026_11_08/expectations/integrated_expectations_review.json",
+        "sha256": "46663f4f62829db245bd1b3a26386e346281ec77754ca5eefd5306f1f7e9fd54",
+        "bytes": 4803
+      },
+      {
+        "destination": "research/investment_case_rebuild_2026_11_08/intel_fresh/calculate.py",
+        "sha256": "fe229e6b6a3756f96bc7bfbe5bf3f6c4737c5ce254c6e422b7e681c7b98e6689",
+        "bytes": 6860
+      },
+      {
+        "destination": "research/investment_case_rebuild_2026_11_08/intel_fresh/results.json",
+        "sha256": "6015a9e891b56ce1fd5c1f98f5d3f0d961ebe24bcc7ec5b997e6d913c18bbd85",
+        "bytes": 10272
+      },
+      {
+        "destination": "research/investment_case_rebuild_2026_11_08/intel_fresh/source_review.json",
+        "sha256": "b9ee8c8295a349cc095ab5fb72a0b8511a186f910017a5cf5dc2fd24a2498cf1",
+        "bytes": 3906
+      },
+      {
+        "destination": "research/investment_case_rebuild_2026_11_08/page_changes.json",
+        "sha256": "cddc283add05d5be6800c68da3f38bfe4a335efd65e59b1721e74aae3ef17c81",
+        "bytes": 598
+      },
+      {
+        "destination": "research/investment_case_rebuild_2026_11_08/root_calculation_check.json",
+        "sha256": "3de1df861605cd9b5b4bee1bf326950561c4ed2fd3737a0c3b2a25ae0b6e33b8",
+        "bytes": 473
+      },
+      {
+        "destination": "research/investment_case_rebuild_2026_11_08/spacex_screen/qa_renders/render_sources.json",
+        "sha256": "e95599adf8b26b79c280ad548dac39ce27fd238d020b4b03e09ac1da004008ff",
+        "bytes": 1060
+      },
+      {
+        "destination": "research/investment_case_rebuild_2026_11_08/spacex_screen/screen_2026_11_08.json",
+        "sha256": "19aa84e3f890031b6b81121f117091ab5e798321ed73c506e6dbd89cd83fd862",
+        "bytes": 11509
+      },
+      {
+        "destination": "research/investment_case_rebuild_2026_11_08/spacex_screen/visual_qa_2026_11_08.json",
+        "sha256": "4ed3e982f9d270fa00c566535e598b566186b630fd15523894a459fe86c6ff98",
+        "bytes": 3655
+      }
+    ]
+  },
+  "valuation_economics_2026_11_08": {
+    "review": "research/valuation_economics_2026_11_08/completion.json",
+    "sha256": "75b70abbb82f91e5aebad618627a11fc6b98bcfb349e1c2375664a0603bfea19",
+    "new_valuation_edge": false,
+    "operating_forecast_unchanged": true,
+    "files": [
+      {
+        "destination": "research/valuation_economics_2026_11_08/capital_productivity/calculate.py",
+        "sha256": "abea1db089752f8dbda1437cf86f0e3328f34d8be95dc186aa6ff429c961af5e",
+        "bytes": 10216
+      },
+      {
+        "destination": "research/valuation_economics_2026_11_08/capital_productivity/cash_bridge_independent_review.json",
+        "sha256": "e5d73b25714f179d2f5dfa1151da3d1db19ea5b3f34eb9ce5b729733def3bb4b",
+        "bytes": 2950
+      },
+      {
+        "destination": "research/valuation_economics_2026_11_08/capital_productivity/publication_check.json",
+        "sha256": "b019a34780757920cc2d420397217d34f89463734cb66fbbf4f1453ba335ca5c",
+        "bytes": 7874
+      },
+      {
+        "destination": "research/valuation_economics_2026_11_08/capital_productivity/results.json",
+        "sha256": "5ba16a29a86e65dc26e5229d4f4da682f47586640005b17ba81a2b326c5b40ac",
+        "bytes": 20989
+      },
+      {
+        "destination": "research/valuation_economics_2026_11_08/capital_productivity/source_inputs.json",
+        "sha256": "f5cb9b8ce970fa411718acc61b94c285266cbff718c3366304b91bcf98404048",
+        "bytes": 4249
+      },
+      {
+        "destination": "research/valuation_economics_2026_11_08/capital_productivity/sources/intel2020-078.png",
+        "sha256": "cd33507f4634c908076418fede17774d9a4d3d8c8bae41153320ce79a9d62d5d",
+        "bytes": 135104
+      },
+      {
+        "destination": "research/valuation_economics_2026_11_08/capital_productivity/sources/intel2020-079.png",
+        "sha256": "c7f0ca1b1a99fe553c20f95677f023be9afdf3f0b634eafa44a11a447c9e0e6f",
+        "bytes": 193076
+      },
+      {
+        "destination": "research/valuation_economics_2026_11_08/capital_productivity/sources/intel_2020_10k.pdf",
+        "sha256": "f4c5d42b9ad1cdaa059b8444f15c8a91e2aabc619a326a9c8cbff45b75bc01c3",
+        "bytes": 2512055
+      },
+      {
+        "destination": "research/valuation_economics_2026_11_08/capital_productivity/sources/intel_2020_10k.txt",
+        "sha256": "f3641c00fe34b4312438198a50c2722b02c9e8261ed80b35ec52bb87d1c6c1be",
+        "bytes": 454401
+      },
+      {
+        "destination": "research/valuation_economics_2026_11_08/capital_productivity/sources/intel_2025_10k.html",
+        "sha256": "67af52d83cdc32a0c52d6007ba0b1031f25c50bc1cae5ee0d626721c9989e42d",
+        "bytes": 3320720
+      },
+      {
+        "destination": "research/valuation_economics_2026_11_08/capital_productivity/sources/intel_2025_10k.txt",
+        "sha256": "886a4598386027bdb36d14168d0efb5bd73d7152bf2cf35f9ed6e83084a1d92f",
+        "bytes": 573221
+      },
+      {
+        "destination": "research/valuation_economics_2026_11_08/capital_productivity/sources/manifest.json",
+        "sha256": "c8d39a1d635b5d999e493abca07ee9b2a76be51255612e31dc4e2a9443cf1358",
+        "bytes": 1512
+      },
+      {
+        "destination": "research/valuation_economics_2026_11_08/capital_productivity/sources/tsmc-131.png",
+        "sha256": "c758583928f96c582397ef95e2506bed0c0c9da3fb9104f2eebe3c6d52570d2a",
+        "bytes": 132579
+      },
+      {
+        "destination": "research/valuation_economics_2026_11_08/capital_productivity/sources/tsmc-132.png",
+        "sha256": "bdd2e85cb5e4e27a85e74c8fb2057f1f04ae71360b3981c109acfe6abc88ad28",
+        "bytes": 113968
+      },
+      {
+        "destination": "research/valuation_economics_2026_11_08/capital_productivity/sources/tsmc_2025_20f.pdf",
+        "sha256": "923117acae9536fa30629f87573e6f976fb6e678ad46070c1e68520eb375de29",
+        "bytes": 5101835
+      },
+      {
+        "destination": "research/valuation_economics_2026_11_08/capital_productivity/sources/tsmc_2025_20f.txt",
+        "sha256": "c2a065142bae5d6aa1a79b6c6a341fa99052b72ebf242b5f5803e84a48bd39a3",
+        "bytes": 743315
+      },
+      {
+        "destination": "research/valuation_economics_2026_11_08/capital_productivity/underwriting.md",
+        "sha256": "04e07872a6194d04ebf96100cddd35b4ac16f451e589047abd221593d6dbc52c",
+        "bytes": 11825
+      },
+      {
+        "destination": "research/valuation_economics_2026_11_08/cash_comparison/active_cash_definition_bridge.json",
+        "sha256": "69a95a2b8f9b68fc3cd5ac32f3bdccf08cf9bfcb58e8202cd460dc80c1e52030",
+        "bytes": 6816
+      },
+      {
+        "destination": "research/valuation_economics_2026_11_08/completion.json",
+        "sha256": "75b70abbb82f91e5aebad618627a11fc6b98bcfb349e1c2375664a0603bfea19",
+        "bytes": 3315
+      },
+      {
+        "destination": "research/valuation_economics_2026_11_08/document_checks.json",
+        "sha256": "b71c706a452336e5fe1f56bc9f6fc7cfab031e8607ae1df3746b3e138d7c7edd",
+        "bytes": 1507
+      },
+      {
+        "destination": "research/valuation_economics_2026_11_08/operating_range/calculate.py",
+        "sha256": "fc7f754547f82c9ac09331dd92976638d51307e14bdcd92620221149b2cb5582",
+        "bytes": 22886
+      },
+      {
+        "destination": "research/valuation_economics_2026_11_08/operating_range/independent_arithmetic_check.json",
+        "sha256": "d07ec8f11138e38c9bce247e4c335dced99e7ca7351ced4358f7a07e305324c9",
+        "bytes": 977
+      },
+      {
+        "destination": "research/valuation_economics_2026_11_08/operating_range/judgment.json",
+        "sha256": "8f0b4821c8579c9591d4f2f02db85e9acc9602a9b8ff252c6f0e9e2683d48b3e",
+        "bytes": 7767
+      },
+      {
+        "destination": "research/valuation_economics_2026_11_08/operating_range/policy.json",
+        "sha256": "ef31c861a131934424efa0e400d3508d94b0141eb5126cd15c1e592708e78dcb",
+        "bytes": 8331
+      },
+      {
+        "destination": "research/valuation_economics_2026_11_08/operating_range/publication_check.json",
+        "sha256": "202e0fc18a5f88ddfeb011df5186eba2069fc798ccf3083ab9bcfb7675a753d5",
+        "bytes": 9258
+      },
+      {
+        "destination": "research/valuation_economics_2026_11_08/operating_range/results.json",
+        "sha256": "7bc831396c96981680105779d551398e62525646269eee2426139445b7abff73",
+        "bytes": 411640
+      },
+      {
+        "destination": "research/valuation_economics_2026_11_08/operating_range/source_ledger.json",
+        "sha256": "f149adf28886604bd66186dfae33ec49e944b3a41fb7869191fc2e265399acc1",
+        "bytes": 6027
+      },
+      {
+        "destination": "research/valuation_economics_2026_11_08/risk_decision/assessment.md",
+        "sha256": "07460b847889aa9a4ac637295802386d078fdf29c0e2ebc6a8e6ed90e93ff6bc",
+        "bytes": 10702
+      },
+      {
+        "destination": "research/valuation_economics_2026_11_08/risk_decision/audit.py",
+        "sha256": "3b66a835e5c8ed50d572c7b9b1e9d26b2e379484aaa9f328b9bea3d3195e4393",
+        "bytes": 9974
+      },
+      {
+        "destination": "research/valuation_economics_2026_11_08/risk_decision/cash_bridge_check.json",
+        "sha256": "319d3f2d60173de4de84fcf627f69aa0bec991033ea6a8cd5f3ff41f288f9328",
+        "bytes": 344
+      },
+      {
+        "destination": "research/valuation_economics_2026_11_08/risk_decision/results.json",
+        "sha256": "89f585ed8f80a7de3e9e56bed1457d5e901f7c8ba30ce6710c1869397ca185f2",
+        "bytes": 14268
       }
     ]
   }

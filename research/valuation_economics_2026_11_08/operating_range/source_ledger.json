@@ -1,0 +1,63 @@
+{
+  "as_of": "2026-11-08",
+  "scope": "Public primary-source operating underwriting. Historical repository work was inspected for accounting conventions and source discovery; its preferred forecast was not treated as primary evidence. No licensed rows, trades, contact, commit or push.",
+  "sources": [
+    {
+      "id": "INTEL_Q3_2026_10Q",
+      "url": "https://www.intc.com/filings-reports/all-sec-filings/content/0000050863-26-000191/intc-20260926.htm",
+      "publication_date": "2026-10-30",
+      "locators": [
+        "MD&A pp33-34",
+        "Note2 p11",
+        "Note14 pp24-25",
+        "Liquidity pp43-44"
+      ],
+      "facts": "Q3/YTD DCAI sales $7.318B/$18.632B; Other DCAI $1.4B/$3.3B. Q3 server units +10%, ASP +54%, chiefly mix; pricing partly offsets input costs. Q3/YTD DCAI profit $3.039B/$7.055B. Q3 client sales $6.9B, units -14%, ASP +9%. Foundry external Q3 sales $411M partly nonrecurring. Capex commitments $19.6B; other purchase commitments $9.8B. Subsequent substrate funding $5.3-6.1B, about $3.3B payable by end 2027. Customer deposits $1.7B received Q2 under long-term arrangements; supplier prepayments $1.2B YTD. Q3 cash/investments $54.005B, debt $50.134B. Arizona SCIP requires minimum production and limits on-site excess inventory.",
+      "scope_limit": "Other categories and percentage changes are rounded. Deposits do not identify CPU contract coverage, minimum sales, cancellation rights, prices or margins. Product segments include internal foundry charges; consolidated profit must eliminate transfers. Supplier commitments are funding obligations, not extra costs to add to an existing budget twice."
+    },
+    {
+      "id": "INTEL_Q3_2026_PREPARED",
+      "url": "https://d1io3yog0oux5.cloudfront.net/_ae41de1e3c92a2d70014908a6d92f612/intel/db/887/9273/prepared_remarks/Q3%2726_Prepared_Remarks.pdf",
+      "publication_date": "2026-10-29",
+      "locators": [
+        "PDF pp1-3",
+        "PDF pp5-7"
+      ],
+      "facts": "Clearwater ships; Diamond samples for 2027. Intel 3/18A yields improve; Intel 3 costs down 15% since Q1 and 18A costs down 40%. Purpose-built silicon expected to triple over the next few years. Industry server CPU units forecast >30% growth in 2026/27; constraints expected through 2027 into 2028. PC 2027 unit TAM planned -10%. Q4 DCAI expected mid-teens sequential growth, purpose-built faster; CCPG down >20%. 2026 gross capex $20B; 2027 up strongly. Equipment orders up nearly 40% sequentially. Foundry still needs work to become sustainably profitable. Server CPU TAM could grow from $40B to >$200B over five years. 2027/28 NCI approximately $1.1B annually.",
+      "scope_limit": "Industry forecasts do not promise Intel shipments. TAM endpoint is roughly 2031, not expressly 2030; captive/merchant valuation is unspecified. No 2027-30 CPU ASP path, external foundry contract economics, exact capex budget or margin guarantee is provided. PC unit TAM is not Intel revenue. NCI earnings guidance is not cash distributions."
+    },
+    {
+      "id": "TRENDFORCE_SERVER_CPU_20261022",
+      "url": "https://www.trendforce.com/presscenter/news/20261022-13279.html",
+      "chart_url": "https://img.trendforce.com/EDM/2026/10/20261022_133209_3.jpg",
+      "publication_date": "2026-10-22",
+      "facts": "Provider forecasts market server CPU shipments +31% in 2026 and >40% in 2027. Chart estimates Intel shipment share 50% in 2026/42% in 2027, AMD 27%/28%; Arm share about 30% in 2027. Intel process, packaging and capacity constraints contribute to share loss.",
+      "scope_limit": "Original provider forecast, not measured 2027 share. Shares include captive CPUs and count shipments, not revenue or cores. 42/50 times 1.40 implies 17.6% Intel unit growth at the 40% floor. No 2028-30 share path is supplied.",
+      "visual_verification": "The original chart was opened from the current provider page; a retained local copy was inspected. It labels inner 2026(E), outer 2027(F), Intel 50%/42%."
+    },
+    {
+      "id": "AMD_Q3_2026_PREPARED",
+      "url": "https://newsroom.amd.com/documents/2026/11/84f4476b-f064-4f0f-957c-fe484853e178.pdf",
+      "publication_date": "2026-11-03",
+      "locators": [
+        "PDF pp1-3",
+        "PDF p5",
+        "PDF p7"
+      ],
+      "facts": "Cloud and enterprise server sales more than doubled in Q3. Venice began revenue shipments; partners committed 240+ platforms. Management expects server revenue to double in 2027 after securing more supply, raising its previous >70% view. Repeats approximately $220B server CPU TAM in 2030. Overall 2027 revenue growth expected >80%.",
+      "scope_limit": "Management forecast and competitive claim, not independent proof Intel revenue falls. AMD Data Center includes accelerators; do not treat its $8.546B Q3 sales as CPU-only. The doubling statement is directly verified in AMD prepared remarks."
+    },
+    {
+      "id": "INTEL_Q3_2026_RESULTS",
+      "url": "https://www.intc.com/news-events/press-releases/detail/1786/intel-reports-third-quarter-2026-financial-results",
+      "publication_date": "2026-10-29",
+      "facts": "Q3 revenue $16.5B; non-GAAP gross margin 44.1%, operating margin 19.6%, EPS $0.52. Q4 revenue guidance $15-16B and non-GAAP EPS $0.25.",
+      "scope_limit": "Adjusted profit is not parent distributable cash. A quarterly beat does not specify normalized long-term cash; negative investment-period cash alone does not prove value destruction."
+    }
+  ],
+  "probability_evidence": {
+    "available": "Cross-source agreement on strong CPU demand, meaningful manufacturing constraints, increasing competitive supply, PC weakness and investment needs.",
+    "not_available": "Comparable forecast-error sample, actual 2027-30 unit capacity, contract coverage, realized future pricing, durable economic margins, or an empirical joint distribution.",
+    "decision": "No numerical scenario weights or empirically expected base. Investment weights require an explicit judgment; the reviewed documents do not supply probabilities."
+  }
+}

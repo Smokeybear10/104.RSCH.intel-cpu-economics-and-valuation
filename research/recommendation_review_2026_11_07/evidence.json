@@ -1,0 +1,139 @@
+{
+  "checked_utc": "2026-11-07T06:01:03.674274+00:00",
+  "scope": "Narrow primary-source review of whether new or overlooked operating evidence warrants changing the $56.28-reference-price recommendation. No financial inputs or deliverables changed.",
+  "verdict": "No source-backed target uplift or newly established current-price long/short opportunity. The positive mechanism is real, but already reflected in the selected forecast; public disclosures do not identify the additional quantities, net margins or capital productivity needed to justify more value.",
+  "forecast_change_warranted": false,
+  "current_price_buy_established": false,
+  "current_price_short_established": false,
+  "prior_records_read": [
+    "research/history/intel_weakness_repair_2026_11_06/cpu/source_ledger.json",
+    "research/history/intel_weakness_repair_2026_11_06/factory/source_ledger.json",
+    "research/history/intel_defense_strengthening_2026_11_07/cpu/pricing_mix_defense.json",
+    "research/history/intel_two_hour_completion_2026_11_06/quarterly/client_policy_before_calculation.json"
+  ],
+  "fresh_primary_evidence": [
+    {
+      "source": "Intel Q3 2026 Form 10-Q",
+      "date": "2026-10-29",
+      "period_end": "2026-09-26",
+      "url": "https://www.intc.com/filings-reports/all-sec-filings/content/0000050863-26-000191/intc-20260926.htm",
+      "locator": "MD&A printed pp33-35; server revenue, segment operating income and Foundry sections",
+      "observations": [
+        "Server ASP rose54% and volume10% year over year; premium mix dominated ASP gains. Higher premium-product unit costs partly offset product profit.",
+        "Foundry loss was$1.853B. A$793M lower-period-charge benefit exceeded its$468M year-over-year improvement; higher operating expense offset part.",
+        "External Foundry Q3 revenue was$411M, primarily affected by a nonrecurring contract."
+      ],
+      "novelty": "Already analyzed and represented in the pitch or historical audits.",
+      "decision_implication": "Supports product transition and execution risk simultaneously. Does not disclose sequential net ASP, sustained margins or a new recurring external-wafer profit pool."
+    },
+    {
+      "source": "Intel Q3 prepared remarks",
+      "date": "2026-10-29",
+      "url": "https://d1io3yog0oux5.cloudfront.net/_47986fe477a6ac84fe34efbcbf38dd13/intel/db/887/9273/prepared_remarks/Q3%2726_Prepared_Remarks.pdf",
+      "locator": "Printed pp1,5-7",
+      "observations": [
+        "Granite Rapids is the largest server family; Clearwater ships for revenue and Diamond ramps in2027.",
+        "Q4 DCAI should grow mid-teens sequentially; purpose-built silicon faster. Fab28 reduces revenue by roughly$300M, mainly10nm servers.",
+        "The2027 PC unit market is expected to decline roughly10%;2027 gross capex should rise strongly. Equipment purchase orders rose nearly40% sequentially."
+      ],
+      "novelty": "Already covered in CPU, factory and client-policy work.",
+      "decision_implication": "Management supports growing demand but not the model exact CPU allocation or finished-package supply. Equipment orders and node milestones are spending/capability evidence, not additional shareholder cash."
+    },
+    {
+      "source": "Intel Q1 prepared remarks",
+      "date": "2026-04-23",
+      "url": "https://download.intel.com/newsroom/2026/earnings/1Q2026-Earnings-Call.pdf",
+      "locator": "Printed p4, DCAI discussion",
+      "observations": [
+        "DCAI signed multiple long-term agreements, including Google."
+      ],
+      "novelty": "Explicitly added in the latest defense-strengthening pass.",
+      "decision_implication": "Customer commitment supports persistence. No disclosed quantities, Xeon-only revenue schedule or enforceable net-price floor identifies incremental value."
+    },
+    {
+      "source": "AMD Q3 prepared remarks",
+      "date": "2026-11-03",
+      "url": "https://newsroom.amd.com/documents/2026/11/84f4476b-f064-4f0f-957c-fe484853e178.pdf?download=1",
+      "locator": "Printed pp2-3 and5",
+      "observations": [
+        "AMD expects2027 server revenue to double and says it secured more supply after customers expanded deployment plans.",
+        "Venice revenue shipments began inQ3; more than240 OEM/ODM platforms are committed, with cloud instance rollouts planned for early2027.",
+        "The company describes a roughly$220B2030 server-CPU market."
+      ],
+      "novelty": "The latest deck already updates the AMD market source; supply and Venice details reinforce the competing-capture risk.",
+      "decision_implication": "Confirms demand can be large while competitors capture growth. Vendor-wide TAM is not Intel orders, realized prices or a reason to remove modeled share losses."
+    },
+    {
+      "source": "Intel 14A PDK0.9 announcement",
+      "date": "2026-11-02",
+      "date_basis": "Intel newsroom listing; article does not display a date in extracted text.",
+      "url": "https://www.intel.com/content/www/us/en/newsroom/news/intel-foundry/what-is-the-intel-14a-pdk-0-9-and-why-it-matters.html",
+      "locator": "PDK0.9 discussion and final question about next milestones",
+      "observations": [
+        "Intel describes silicon-validated PDK0.9 availability and expects PDK1.0 inQ12027."
+      ],
+      "novelty": "Technical progress already screened in the prior research; fresh primary verification.",
+      "decision_implication": "An engineering milestone makes customer design possible. The release gives no named purchase minimum, wafer price, paid production quantity or project cash return, so no incremental equity value is assigned."
+    },
+    {
+      "source": "Fortinet SP6 collaboration announcement",
+      "date": null,
+      "date_basis": "2026 release path; no exact publication date found in extracted primary page.",
+      "url": "https://www.fortinet.com/corporate/about-us/newsroom/press-releases/2026/intel-and-fortinet-collaborate-to-advance-cybersecurity-innovation-and-strengthen-global-supply-chain-resilience",
+      "locator": "News Summary and collaboration description, extracted lines778-799",
+      "observations": [
+        "The customer confirms SP6 development cooperation using Intel design, packaging and manufacturing capabilities."
+      ],
+      "novelty": "Fortinet was already present in prior upside-option research.",
+      "decision_implication": "Better than an unnamed engagement, but no public minimum volume, price or delivery economics justifies a target uplift. The extracted primary announcement does not identify Intel4; do not import the node claim from secondary headlines."
+    },
+    {
+      "source": "Intel investor calendar",
+      "checked_date": "2026-11-07",
+      "url": "https://www.intc.com/news-events/ir-calendar",
+      "locator": "Upcoming Events",
+      "observations": [
+        "The page lists no scheduled upcoming events."
+      ],
+      "decision_implication": "Use report periods for monitoring. Do not invent an exact next earnings date."
+    }
+  ],
+  "measurable_reunderwriting_events": [
+    {
+      "event": "Q4 2026 results and filing",
+      "model_check": "Calculate CPU revenue as DCAI less disclosed Other DCAI; compare with the existing$6.812B estimate. Check units/mix, supply explanations and gross-to-group-cash conversion.",
+      "direction_if_weak": "Rebase2027 and subsequent years from the delivered exit, without automatic catch-up.",
+      "direction_if_strong": "Preserves or improves evidence for the forecast; reaching an existing assumption is not itself incremental upside.",
+      "date_status": "Exact release date not published on reviewed calendar."
+    },
+    {
+      "event": "H1 2027 delivery",
+      "model_check": "Existing CPU sales checkpoint$14.108B; a5%miss requires roughly36.8% H2/H1 growth to retain the full-year forecast.",
+      "direction_if_weak": "Require specific capacity/order evidence for catch-up; otherwise reduce units and recompute cash/entry.",
+      "direction_if_strong": "Assess whether mix and consolidated margins support the sales, rather than rewarding revenue alone.",
+      "date_status": "Model checkpoint tied to Q1/Q2 reporting, not a promised stock-price catalyst."
+    },
+    {
+      "event": "Factory results and2027 capex plan",
+      "model_check": "Compare consolidated profit/cash and the existing$4B2027 Foundry annual loss allowance; inspect period-charge contribution, actual capex and working capital.",
+      "direction_if_weak": "Reduce retained profit or increase investment; apply updated funding needs before a new entry limit.",
+      "direction_if_strong": "Credit only incremental cash economics beyond the existing recovery path.",
+      "date_status": "Update when reported; no exact event date assigned."
+    },
+    {
+      "event": "Named paid external programs",
+      "model_check": "Require quantities or capacity commitments, customer funding, price/cost terms and expected net cash after dedicated investment.",
+      "direction_if_weak": "Do not value technical announcements as booked sales.",
+      "direction_if_strong": "Construct incremental project cash flow with a no-double-counting reconciliation before assigning additional equity value.",
+      "date_status": "No new disclosed quantified program established by this review."
+    }
+  ],
+  "recommended_decision_framing": {
+    "current_action": "Do not initiate at the$56.28 reference quote under the selected return policy.",
+    "conditional_opportunity": "A lower quote can make the same cash-generation case attractive only if the operating evidence has not deteriorated; the existing$40 limit is conditional, not an automatic order.",
+    "evidence_upgrade_path": "A recommendation above the current entry limit requires source-backed revisions to sales, retained profit or net investment, followed by the same return-policy calculation. Good news already assumed in the model does not count twice.",
+    "competitive_limit": "Explicit decisions and report-linked triggers improve usefulness, but they do not convert this into an established current-price bargain. Do not claim that communication alone removes the investment-opportunity weakness.",
+    "short_boundary": "Real execution risks and an unattractive long entry do not alone establish a profitable short."
+  },
+  "search_limit": "Targeted official-document and issuer/customer-release review, not proof that no undiscovered evidence exists. No interviews or new benchmark experiments performed."
+}

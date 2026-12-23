@@ -1,0 +1,386 @@
+{
+  "prepared_utc": "2026-11-08T21:42:13.263257+00:00",
+  "scope": "Independent expectations and valuation diagnostic only; all shared forecasts and policies unchanged.",
+  "active_case_sha256": "7ffb6154d2eb4f1e7a1754c9aa9a6bbe0c6777bfbf463b93f1706a14a5fcf8c7",
+  "verdict": {
+    "classification": "Strong conditional operating forecast; roughly fair value at current quote, not demonstrated mispricing.",
+    "reason": "Revenue and issuer-style EPS already exceed identified public forecasts. Large reinvestment and economic SBC keep cash below adjusted income. Current56.28 versus Dec26planning56.14 leaves no demonstrated valuation cushion; Dec2030target82.47 mostly compensates holding operating risk. No arbitrary return hurdle is needed to reach that conclusion.",
+    "source_supported_forecast_upgrade_found": false,
+    "multiples_can_establish": "The82.47target is not dependent on a high contemporaneous2030earnings multiple, conditional on modeled profits being realized.",
+    "multiples_cannot_establish": "A cheap current stock or an independent82.47valuation. Applying AMD2027PE to Intel2030EPS mismatches horizon, growth, capital intensity and accounting."
+  },
+  "sources": {
+    "SA_INTC": {
+      "url": "https://stockanalysis.com/stocks/intc/forecast/",
+      "accessed": "2026-11-08",
+      "updated": "2026-11-05",
+      "provider": "S&P Global Market Intelligence financial forecasts",
+      "observed": {
+        "price_close_2026_11_06_USD": 56.28,
+        "FY2027_adjusted_EPS_USD": 1.8
+      },
+      "locator": "Financial Forecast summary and EPS/forward PE definition below annual table",
+      "limit": "FY2028 adjusted EPS paywalled; not accessed. EPS uses non-GAAP adjustments."
+    },
+    "SWS": {
+      "url": "https://simplywall.st/stocks/us/semiconductors/nasdaq-intc/intel/future",
+      "accessed": "2026-11-08",
+      "header_updated": "2026-11-05",
+      "provider": "S&P Global Market Intelligence via Simply Wall St",
+      "locator": "Earnings and Revenue Growth Forecasts; USD millions converted to billions",
+      "rows_B": {
+        "2027": {
+          "revenue": 69.132,
+          "earnings": 7.35,
+          "CFO": 23.557,
+          "FCF": -4.159,
+          "avg_analyst_count": 47
+        },
+        "2028": {
+          "revenue": 83.771,
+          "earnings": 12.982,
+          "CFO": 32.289,
+          "FCF": 4.068,
+          "avg_analyst_count": 36
+        }
+      },
+      "limit": "Earnings GAAP/unadjusted; vendor FCF differs from economic parent cash. Counts are table averages, not verified FCF contributor counts. Keep prior Nov6 snapshot in historical tables."
+    },
+    "MS": {
+      "url": "https://www.marketscreener.com/quote/stock/INTEL-CORPORATION-4829/finances/",
+      "accessed": "2026-11-08",
+      "locator": "Projected Income Statement annual/quarterly and Forecast Financial Ratios",
+      "observed_B": {
+        "2027_EBIT": 11.531,
+        "2028_EBIT": 18.77,
+        "2027_CAPEX": 27.833,
+        "2028_CAPEX": 29.337,
+        "Q3_2026_EBIT": 3.234,
+        "2025_EBIT": 2.916
+      },
+      "observed_margins": {
+        "2027_EBIT": 0.1668,
+        "2028_EBIT": 0.2241
+      },
+      "limit": "Mixed accounting: Q3 EBIT matches issuer non-GAAP; net income is GAAP. Annual estimates and quarterly sum differ. Not a coherent analyst model or matched economic EBIT comparison. No independent provider corroboration established."
+    },
+    "IFAST": {
+      "url": "https://fsm.global/sg/article/rcms403584/intel-3q26-pcs-break-the-guide-maintain-sell-at-lower-tp",
+      "published": "2026-11-02",
+      "data_asof": "2026-10-30",
+      "accessed": "2026-11-08",
+      "author": "iFAST Research Team",
+      "locator": "DCAI, CCPG, capex sections and Table6",
+      "observed": {
+        "FY2027_EPS": 1.77,
+        "FY2028_EPS": 2.59,
+        "FY2027_DCAI_growth": 0.37,
+        "FY2027_CCPG_growth": -0.12,
+        "FY2027_gross_margin": 0.43,
+        "FY2028_gross_margin": 0.46,
+        "FY2027_gross_capex_B": 30,
+        "FY2028_gross_capex_B": 32,
+        "FY2028_target_USD": 65,
+        "target_PE": 25,
+        "original_reference_price": 70.87
+      },
+      "limit": "Single authored forecast, not consensus. Full tax/share/NCI/adjustment policies undisclosed. Original SELL label at70.87 is not a current-price short signal."
+    },
+    "INTEL_REMARKS": {
+      "url": "https://d1io3yog0oux5.cloudfront.net/_47986fe477a6ac84fe34efbcbf38dd13/intel/db/887/9273/prepared_remarks/Q3%2726_Prepared_Remarks.pdf",
+      "dated": "2026-10-29",
+      "accessed": "2026-11-08",
+      "locators": "pages1,5,6,7",
+      "facts": [
+        "Clearwater Forest shipping for revenue; Diamond Rapids planned2027 ramp.",
+        "Q4 DCAI growth mid-teens sequentially; purpose-built silicon faster.",
+        "Q4 non-GAAP tax11%, diluted shares5.44B; 2027/28 NCI1.1B.",
+        "Industry server CPU units >30% growth2026/27; PC units roughly\u221210%2027.",
+        "Intel3 costs \u221215% and18A \u221240% versusQ1; output/substrate constraints remain.",
+        "2027 gross capex rises strongly; supplier equipment orders increased nearly40% sequentially."
+      ],
+      "limit": "Qualitative progress and near-term guidance do not establish our2027\u201330 shipment, ASP, margin or capex forecasts."
+    },
+    "INTEL_10Q": {
+      "url": "https://www.intc.com/filings-reports/all-sec-filings/content/0000050863-26-000191/intc-20260926.htm",
+      "dated": "2026-10-30",
+      "accessed": "2026-11-08",
+      "locator": "Note14 commitments; Note2 segment/corporate adjustments; cash flow supplement",
+      "facts": [
+        "Post-Q3 substrate agreements estimated funding$5.3\u20136.1B, about$3.3B by end2027.",
+        "Capital-expenditure commitments$19.6B atSep26; substantial majority due within12months."
+      ],
+      "limit": "Supplier funding must be included once in capex/working capital/financing; lower headline investing capex does not prove lower economic outflow."
+    },
+    "INTEL_14A": {
+      "url": "https://www.intel.com/content/www/us/en/newsroom/news/intel-foundry/what-is-the-intel-14a-pdk-0-9-and-why-it-matters.html",
+      "accessed": "2026-11-08",
+      "fact": "PDK1.0 expectedQ1 2027; 0.9 is design enablement, not contracted revenue."
+    },
+    "INTEL_CALENDAR": {
+      "url": "https://www.intc.com/news-events/ir-calendar",
+      "accessed": "2026-11-08",
+      "fact": "No upcoming event scheduled. Review dates below are analyst deadlines, not announced earnings dates."
+    },
+    "SA_AMD": {
+      "url": "https://stockanalysis.com/stocks/amd/forecast/",
+      "accessed": "2026-11-08",
+      "observed": {
+        "price_close_2026_11_06_USD": 449.04,
+        "FY2027_adjusted_EPS_USD": 17.64
+      },
+      "limit": "Different manufacturer/fabless economics; later historical multiple is not2030fairmultiple."
+    }
+  },
+  "EPS_bridge": {
+    "policy_sources": [
+      "research/history/intel_earnings_cash_test_2026_11_04/eps_accounting_policy.json",
+      "research/history/intel_competition_screen_2026_11_04/corporate_other_policy.json"
+    ],
+    "formula": "((economic EBIT + identified corporate SBC/amortization/restructuring - new capitalized-interest bookDA -1.6 interest +1.0 income)*(1-tax) - modeled NCI -0.15 minorityadjustments)/5.51",
+    "limitations": [
+      "2027/28 carry forward already frozen presentation policy;2030 extension is a diagnostic, not issuer guidance.",
+      "2030NCI1.3B comes from economic reserve, not future GAAP guidance. BookDA8year policy is approximate.",
+      "No new credit book-depreciation benefit or incremental lease-interest allocation; exact future GAAP/adjusted denominator unavailable.",
+      "11% tax is current2026nonGAAP convention, not2027/2030guidance.15% aligns with2030cash-tax case;18% is sensitivity.",
+      "ModelSBC remains an economic cost in DCF; addback affects earnings presentation only."
+    ],
+    "calculations": [
+      {
+        "year": 2027,
+        "tax": 0.11,
+        "economic_EBIT_B": 14.435224598250644,
+        "identified_addbacks_B": 3.0500000000000003,
+        "capitalized_interest_book_DA_proxy_B": 0.0,
+        "adjusted_operating_profit_proxy_B": 17.485224598250642,
+        "adjusted_parent_net_income_proxy_B": 13.777849892443074,
+        "planning_claims_B": 5.51,
+        "adjusted_EPS_proxy": 2.5005172218589973,
+        "PE_at_56_28": 22.50734348398485,
+        "PE_at_target82_47": 32.98123720399255
+      },
+      {
+        "year": 2027,
+        "tax": 0.15,
+        "economic_EBIT_B": 14.435224598250644,
+        "identified_addbacks_B": 3.0500000000000003,
+        "capitalized_interest_book_DA_proxy_B": 0.0,
+        "adjusted_operating_profit_proxy_B": 17.485224598250642,
+        "adjusted_parent_net_income_proxy_B": 13.102440908513048,
+        "planning_claims_B": 5.51,
+        "adjusted_EPS_proxy": 2.37793845889529,
+        "PE_at_56_28": 23.667559515457683,
+        "PE_at_target82_47": 34.681364994245016
+      },
+      {
+        "year": 2027,
+        "tax": 0.18,
+        "economic_EBIT_B": 14.435224598250644,
+        "identified_addbacks_B": 3.0500000000000003,
+        "capitalized_interest_book_DA_proxy_B": 0.0,
+        "adjusted_operating_profit_proxy_B": 17.485224598250642,
+        "adjusted_parent_net_income_proxy_B": 12.59588417056553,
+        "planning_claims_B": 5.51,
+        "adjusted_EPS_proxy": 2.28600438667251,
+        "PE_at_56_28": 24.619375329336407,
+        "PE_at_target82_47": 36.076112586486744
+      },
+      {
+        "year": 2028,
+        "tax": 0.11,
+        "economic_EBIT_B": 24.593944544198962,
+        "identified_addbacks_B": 3.1999999999999997,
+        "capitalized_interest_book_DA_proxy_B": 0.125,
+        "adjusted_operating_profit_proxy_B": 27.66894454419896,
+        "adjusted_parent_net_income_proxy_B": 22.841360644337076,
+        "planning_claims_B": 5.51,
+        "adjusted_EPS_proxy": 4.145437503509451,
+        "PE_at_56_28": 13.576371601876614,
+        "PE_at_target82_47": 19.894197308964934
+      },
+      {
+        "year": 2028,
+        "tax": 0.15,
+        "economic_EBIT_B": 24.593944544198962,
+        "identified_addbacks_B": 3.1999999999999997,
+        "capitalized_interest_book_DA_proxy_B": 0.125,
+        "adjusted_operating_profit_proxy_B": 27.66894454419896,
+        "adjusted_parent_net_income_proxy_B": 21.758602862569116,
+        "planning_claims_B": 5.51,
+        "adjusted_EPS_proxy": 3.9489297391232516,
+        "PE_at_56_28": 14.25196286538524,
+        "PE_at_target82_47": 20.884178011511093
+      },
+      {
+        "year": 2028,
+        "tax": 0.18,
+        "economic_EBIT_B": 24.593944544198962,
+        "identified_addbacks_B": 3.1999999999999997,
+        "capitalized_interest_book_DA_proxy_B": 0.125,
+        "adjusted_operating_profit_proxy_B": 27.66894454419896,
+        "adjusted_parent_net_income_proxy_B": 20.94653452624315,
+        "planning_claims_B": 5.51,
+        "adjusted_EPS_proxy": 3.801548915833602,
+        "PE_at_56_28": 14.804491865300369,
+        "PE_at_target82_47": 21.69382887151829
+      },
+      {
+        "year": 2030,
+        "tax": 0.11,
+        "economic_EBIT_B": 38.942007896513076,
+        "identified_addbacks_B": 3.5500000000000003,
+        "capitalized_interest_book_DA_proxy_B": 0.375,
+        "adjusted_operating_profit_proxy_B": 42.11700789651307,
+        "adjusted_parent_net_income_proxy_B": 35.500137027896635,
+        "planning_claims_B": 5.51,
+        "adjusted_EPS_proxy": 6.44285608491772,
+        "PE_at_56_28": 8.735256423272839,
+        "PE_at_target82_47": 12.800247365428039
+      },
+      {
+        "year": 2030,
+        "tax": 0.15,
+        "economic_EBIT_B": 38.942007896513076,
+        "identified_addbacks_B": 3.5500000000000003,
+        "capitalized_interest_book_DA_proxy_B": 0.375,
+        "adjusted_operating_profit_proxy_B": 42.11700789651307,
+        "adjusted_parent_net_income_proxy_B": 33.83945671203612,
+        "planning_claims_B": 5.51,
+        "adjusted_EPS_proxy": 6.1414621981916735,
+        "PE_at_56_28": 9.163941449736742,
+        "PE_at_target82_47": 13.428422900833455
+      },
+      {
+        "year": 2030,
+        "tax": 0.18,
+        "economic_EBIT_B": 38.942007896513076,
+        "identified_addbacks_B": 3.5500000000000003,
+        "capitalized_interest_book_DA_proxy_B": 0.375,
+        "adjusted_operating_profit_proxy_B": 42.11700789651307,
+        "adjusted_parent_net_income_proxy_B": 32.593946475140726,
+        "planning_claims_B": 5.51,
+        "adjusted_EPS_proxy": 5.915416783147138,
+        "PE_at_56_28": 9.514122514636703,
+        "PE_at_target82_47": 13.94156230238168
+      }
+    ]
+  },
+  "cash_bridge": [
+    {
+      "year": 2027,
+      "economic_EBIT_B": 14.435224598250644,
+      "NOPAT_B": 12.269940908513046,
+      "physical_capex_B": 30.5,
+      "DA_B": 14.093214285714286,
+      "capex_minus_DA_B": 16.406785714285714,
+      "working_capital_use_B": 5.9999549652501285,
+      "lease_plus_minority_B": 2.1,
+      "normalized_parent_unlevered_cash_B": -12.236799771022797,
+      "finite_net_credit_cash_B": 2.1180000000000003,
+      "parent_unlevered_cash_with_credits_B": -10.118799771022797
+    },
+    {
+      "year": 2028,
+      "economic_EBIT_B": 24.593944544198962,
+      "NOPAT_B": 20.90485286256912,
+      "physical_capex_B": 32.75,
+      "DA_B": 16.795178571428572,
+      "capex_minus_DA_B": 15.954821428571428,
+      "working_capital_use_B": 5.268183838328062,
+      "lease_plus_minority_B": 2.1,
+      "normalized_parent_unlevered_cash_B": -2.418152404330373,
+      "finite_net_credit_cash_B": 6.170999999999999,
+      "parent_unlevered_cash_with_credits_B": 3.7528475956696266
+    },
+    {
+      "year": 2030,
+      "economic_EBIT_B": 38.942007896513076,
+      "NOPAT_B": 33.100706712036114,
+      "physical_capex_B": 30.0,
+      "DA_B": 21.80892857142857,
+      "capex_minus_DA_B": 8.19107142857143,
+      "working_capital_use_B": 3.1612456660707022,
+      "lease_plus_minority_B": 2.3,
+      "normalized_parent_unlevered_cash_B": 19.448389617393982,
+      "finite_net_credit_cash_B": 3.611999999999999,
+      "parent_unlevered_cash_with_credits_B": 23.06038961739398
+    },
+    {
+      "year": 2031,
+      "economic_EBIT_B": 42.78401120444773,
+      "NOPAT_B": 36.10970545655388,
+      "physical_capex_B": 34.634952773706004,
+      "DA_B": 22.705782292542082,
+      "capex_minus_DA_B": 11.929170481163922,
+      "working_capital_use_B": 1.0860148244490369,
+      "lease_plus_minority_B": 2.369,
+      "normalized_parent_unlevered_cash_B": 20.725520150940923,
+      "finite_net_credit_cash_B": 2.4324999999999997,
+      "parent_unlevered_cash_with_credits_B": 23.158020150940924
+    }
+  ],
+  "multiples": {
+    "INTC_price_to2027consensus_adjEPS": 31.266666666666666,
+    "AMD_price_to2027consensus_adjEPS": 25.45578231292517,
+    "target2030_equity_B": 454.4105354636682,
+    "target2030_operating_value_B": 418.45778844369454,
+    "target2030_price_to_owner_cash_with_credit": 21.03106005886516,
+    "target2030_price_to_normalized_owner_cash": 25.252549932949243,
+    "2030_normalized_owner_cash_B": 17.994639617393982,
+    "2030_normalized_owner_cash_per_claim": 3.2658148125941895,
+    "target2030_operating_value_to2031cash_with_credit": 18.06967027907575,
+    "target2030_operating_value_to2031normalized_cash": 20.190460137845896,
+    "limit": "2031 denominator is parent unlevered operating cash after minority reserve, before financing; call ratio operating-value/cash, not P/E or price/FCF. No2031treasuryforecast exists."
+  },
+  "sales_robustness": [
+    {
+      "year": 2027,
+      "own_B": 72.4229004525013,
+      "public_Nov8_B": 69.132,
+      "difference_pct": 4.760314257509246
+    },
+    {
+      "year": 2028,
+      "own_B": 90.01475520908191,
+      "public_Nov8_B": 83.771,
+      "difference_pct": 7.4533611978869985
+    }
+  ],
+  "cash_definition_boundary": "SWSvendorFCF cannot be subtracted directly from modelowner cash: economicSBC, minorityreserve, capitalcredits, supplier-financed PPE and leaseclassification differ. Current CFO23.557/32.289 and FCF\u22124.159/+4.068 are independent aggregate metrics, not a coherent sellside cashstatement. No exact matched cash beat established.",
+  "candidate_causal_argument": "Xeon supply recovery and higher realized CPU content can outweigh share losses and improve earnings more than public forecasts. The investable question is whether these profits survive required factories, substrate funding, working capital, SBC and minority claims. Existing model grants the operating upside and still values Intel near the quote.",
+  "catalysts": [
+    {
+      "review_deadline": "2027-03-31",
+      "window": "Q4FY26results, next manufacturing assessment; no official earningsdate announced",
+      "thresholds": {
+        "Q4_CPU_B": 6.81206,
+        "Q4_DCAI_B": 8.56206,
+        "Q4_total_revenue_B": 15.88719
+      },
+      "failure_action": "Rebase exit revenue and remove favorable starting-base benefit unless verified accepted shipments replace shortfall; technicalPDK1.0 completion alone does not satisfy financial test."
+    },
+    {
+      "review_deadline": "2027-08-15",
+      "window": "H12027results and H2supply assessment; analystcheckpoint",
+      "thresholds": {
+        "H1_CPU_B": 14.10777626,
+        "FY2027_CPU_B": 31.73925349266314,
+        "required_H2_growth_over_H1_if_H1_5pct_short": 0.36817907392818117
+      },
+      "failure_action": "Count accepted shipments, not tools installed or supplier funding. If H1miss lacks evidenced H2recovery, cut2027and2028unit base rather than automatic catchup."
+    },
+    {
+      "review_deadline": "2028-03-31",
+      "window": "FY2027results; analystcheckpoint",
+      "thresholds": {
+        "revenue_B": 72.4229004525013,
+        "DCAI_margin": 0.38971315896695147,
+        "Foundry_loss_B": 4.0,
+        "physical_capex_B": 30.5
+      },
+      "failure_action": "A clean EPS beat with materially worse normalized ownercash fails cashconversion test. Supplierfunding must appear once in capital/workingcapital/financing bridge."
+    }
+  ],
+  "defense_sentence": "The model can beat earnings expectations without making the stock cheap: in2030 the82dollar target is roughly13times adjusted earnings but25times recurring ownercash, because factories and workingcapital still absorb cash.",
+  "model_edits": false
+}

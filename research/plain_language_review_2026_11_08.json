@@ -1,0 +1,47 @@
+{
+  "reviewed_utc": "2026-11-08T20:00:15.164242+00:00",
+  "task": "Rewrite pitch wording so the recommendation and thesis are understandable.",
+  "file": "artifacts/m37_intel_initial_screen.pdf",
+  "sha256": "bcaa8117ca4281445a29c5751ac971e492a690a06bd4336526936311b2c08fd6",
+  "previous_sha256": "909ff7e320afeaa22e6bf97baf1f016892dc2831fe9c5c8d095a19e65103b5b1",
+  "pages": 10,
+  "links": 31,
+  "changed_pages": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10
+  ],
+  "visual_qa": "PASS",
+  "root_visual_pages": [
+    1,
+    7,
+    10
+  ],
+  "independent_visual_pages": [
+    2,
+    3,
+    4,
+    5,
+    6,
+    8,
+    9
+  ],
+  "meaning_review": "Independent reviewer suggestions resolved: unallocated share loss, broader downside case, higher discount rate, annualized returns, and reassessment instead of forced forecast reduction.",
+  "non_text_builder_AST_unchanged": true,
+  "operating_forecasts_unchanged": true,
+  "financial_workbook_unchanged": true,
+  "entry_policy_unchanged": true,
+  "source_model_sha256": "7ffb6154d2eb4f1e7a1754c9aa9a6bbe0c6777bfbf463b93f1706a14a5fcf8c7",
+  "out_of_page_characters": [],
+  "opening": "Wait at $56.28; consider buying at $40 or less",
+  "target_label": "Estimated December 2030 share price: $82.47",
+  "submitted": false,
+  "git_commit_or_push_performed": false
+}

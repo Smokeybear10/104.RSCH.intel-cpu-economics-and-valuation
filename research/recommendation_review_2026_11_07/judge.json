@@ -1,0 +1,143 @@
+{
+  "reviewed_utc": "2026-11-07T06:01:10.087789+00:00",
+  "scope": "Read-only independent judge/editor review of all ten current initial-screen pages and the current official competition page. No forecast, PDF, code or Git changes.",
+  "inputs": [
+    {
+      "path": "artifacts/m37_intel_initial_screen.pdf",
+      "pages": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ]
+    },
+    {
+      "path": "data/expected_results.json",
+      "use": "Recomputed current-quote and entry returns for the already selected funded cases."
+    },
+    {
+      "url": "https://www.m37.com/spc2026",
+      "access_date": "2026-11-07",
+      "use": "Exact eligibility, initial-screen recommendation and later judging requirements."
+    }
+  ],
+  "rules_assessment": {
+    "required": "Intel or SpaceX; fundamental long or short recommendation over 3\u20135 years; initial screen at most ten PDF pages. Later discussion evaluates defense of assumptions and changes of view.",
+    "not_explicitly_resolved": "The published page neither expressly permits nor expressly prohibits conditional entry-price recommendations.",
+    "correct_claim": "No explicit conditional-entry prohibition was found. This is not organizer endorsement or assurance of acceptance.",
+    "persuasion_issue": "The selected rule is clear as a price discipline but has no current position at the reference quote. A judge can reasonably prefer an entry with a demonstrated actionable investment opportunity.",
+    "avoid": "Do not describe a conditional long as definitively eligible, prohibited, a current buy, or a short merely because a long fails the chosen return hurdles."
+  },
+  "core_judgment": {
+    "most_defensible_current_action": "Do not initiate at the recorded $56.28 quote. Retain the conditional long only at a re-underwritten qualifying entry.",
+    "what_revision_can_fix": "Make the actual action prominent, explain how the price follows the decision rule, identify observable evidence that changes underwriting, and close with a usable investment decision.",
+    "what_revision_cannot_fix": "It cannot establish present-price mispricing, future entry availability, organizer acceptance, or a winning probability. Those do not follow from better wording.",
+    "priority": "A decisive, well-supported decision page matters more than the final-page workload comparison for this specific recommendation weakness."
+  },
+  "page_1": {
+    "title": "Intel: Growing Through Share Loss",
+    "subtitle": "Conditional LONG at $40 or below | No new position at $56.28",
+    "decision_strip": "Current forecast supports a long only at a lower entry. The $82.47 December 2030 target implies 9.6% annual return from the reference quote.",
+    "layout": "Keep the three investment-driver blocks. Replace the bottom revenue-consensus table, which is repeated on page 2, with a compact decision table. Move the current action out of the footnote and into the subtitle. Keep name, Class of 2028, reference date and horizon.",
+    "decision_table": [
+      {
+        "test": "Higher-rate core",
+        "return_at_56_28": "6.7%",
+        "return_at_40": "15.8%",
+        "selected_hurdle": "15%"
+      },
+      {
+        "test": "Selected joint stress",
+        "return_at_56_28": "3.4%",
+        "return_at_40": "12.3%",
+        "selected_hurdle": "12%"
+      }
+    ],
+    "footnote": "Annual price returns to December 2030; no dividends. Hurdles are analyst judgments. A $40 quote does not trigger an automatic purchase after adverse operating news.",
+    "reason": "The reader sees the actual investment decision immediately instead of inferring an unconditional long from the headline."
+  },
+  "page_7": {
+    "title": "Valuation: Why the Entry Limit Is $40",
+    "subtitle": "The existing forecast does not meet my return requirements at $56.28",
+    "layout": "Retain the APV table and weaker-outcomes table. Replace the full 3-by-3 hurdle grid with the two selected hurdle calculations and a short evidence-versus-price distinction. The unused 10/12/15 combinations can remain in defense notes.",
+    "entry_calculations": [
+      {
+        "case": "Higher-rate core",
+        "target_USD": 73.56082736404235,
+        "hurdle": 0.15,
+        "ceiling_USD": 41.182741531474775
+      },
+      {
+        "case": "Selected funded joint stress",
+        "target_USD": 64.7378499644682,
+        "hurdle": 0.12,
+        "ceiling_USD": 40.445931591445024
+      }
+    ],
+    "selected_limit_text": "Both tests must pass. The lower ceiling is $40.45; I round down to $40. The policy was selected after reviewing the scenarios and is not a statistical safety guarantee.",
+    "lower_box": "At $56.28, preserving the same hurdles would require a $100.53 higher-rate 2030 target and a $90.08 selected-joint target. Those are required values, not revised forecasts.",
+    "numeric_basis": {
+      "horizon_years": 4.1505817932922655,
+      "formula": "required terminal target = reference price \u00d7 (1 + hurdle) ** horizon",
+      "required_target_at_15pct": 100.52762905267535,
+      "required_target_at_12pct": 90.08189582091165
+    },
+    "essential_boundary": "Keep weaker combined cases visible: CPU/factory delay produces 10.0% at $40; adding weaker capital productivity gives 8.5%. The chosen entry does not make every downside clear 12%."
+  },
+  "page_10": {
+    "replace": "Move the workload comparison intact to the research/defense material; use the ten-page screen\u2019s final page to close the investment decision. Preserve the raw benchmark evidence and its limitations.",
+    "title": "Investment Decision: Price and Evidence Must Both Qualify",
+    "subtitle": "A price decline alone is not a buy signal",
+    "layout": "Upper half: three-row decision table with columns Observation, Required action and Investment decision. Lower half: three milestone rows tying public operating observations to forecast changes. End with one sentence on the risk of never receiving an entry.",
+    "decision_rows": [
+      {
+        "observation": "$56.28 reference quote; present operating case unchanged",
+        "required_action": "Keep the current forecast and selected return hurdles.",
+        "investment_decision": "Do not initiate; the required returns are not met."
+      },
+      {
+        "observation": "Price at or below the updated entry ceiling; operating evidence remains consistent with underwriting",
+        "required_action": "Refresh the cash forecast, funding cost, target and remaining horizon; rerun both hurdles.",
+        "investment_decision": "Initiate only if both hurdles pass. $40 is the current snapshot, not a permanent limit."
+      },
+      {
+        "observation": "Lower price accompanied by weaker CPU mix, delivery or cash conversion",
+        "required_action": "Rebase revenue and cash; retain the shortfall where evidence supports it; recalculate value before deciding.",
+        "investment_decision": "No automatic purchase. The revised ceiling may fall below $40."
+      }
+    ],
+    "milestones": [
+      {
+        "observable": "Q4 2026 reported DCAI and other-DCAI components",
+        "underwriting_checkpoint": "Replace the estimated $6.81B CPU exit with the reported residual; assess whether growth came from CPUs or other DCAI.",
+        "response": "Rebuild the 2027 price/mix starting point. A single revenue beat does not prove a price floor."
+      },
+      {
+        "observable": "First-half 2027 CPU residual revenue",
+        "underwriting_checkpoint": "$14.11B modeled H1; a 5% miss is $13.40B and requires 36.8% H2/H1 growth to recover the original annual total.",
+        "response": "Require new evidence for catch-up; otherwise retain the lower base and recompute the entry ceiling."
+      },
+      {
+        "observable": "Foundry losses and consolidated cash conversion",
+        "underwriting_checkpoint": "2027 Foundry loss averages $1.00B per quarter in the forecast; near-term recurring cash burn is already included.",
+        "response": "Distinguish operating misses from timing and finite credits; update group cash and financing, not only product revenue."
+      }
+    ],
+    "closing_sentence": "If Intel never offers a qualifying entry, I miss the investment. That is the cost of the stated return discipline; I do not predict a fall to $40.",
+    "evidence_route_at_current_price": "Material new operating evidence could justify a higher target and entry ceiling, but raising the target merely to clear the hurdles would not be a research finding.",
+    "why_benchmark_moves": "Five paired public builds document competitive pressure but neither estimate Intel\u2019s supplier profit nor select the entry price. Closing on them dilutes the requested investment decision.",
+    "source_locators": "Current main pages 3, 5, 6, 7, 8 and 9; data/expected_results.json. Upcoming reports are evidence checkpoints, not promised stock-price catalysts."
+  },
+  "defense_answer": {
+    "judge_question": "Why pitch a long that you would not buy today?",
+    "answer": "My recommendation is a conditional long with a defined entry test. At $56.28, the current model does not compensate me for the execution risk under my selected hurdles, so I would not open a position. The $40 limit comes from requiring 15% in the higher-rate core and 12% in the selected joint stress. If the price falls because the business worsens, I rebuild the forecast and the limit before buying. To initiate at the current quote while retaining those hurdles, new underwriting would need to support targets of $100.53 and $90.08 in those two cases; the present model does not. If no qualifying entry appears, I miss it. This is an honest decision rule, not evidence of a present-price bargain.",
+    "do_not_say": "A weak long is automatically a short; 47% cumulative target upside proves cheapness; the market misunderstands CPU shipment share without establishing that market belief; or a price fall to $40 is expected."
+  },
+  "remaining_competitive_limit": "Even with these revisions, the pitch remains less actionable at the reference quote than a well-supported current-price long or short. Do not tell the user the underlying recommendation weakness has been fully eliminated unless new evidence changes that conclusion."
+}

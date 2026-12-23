@@ -1,5 +1,5 @@
 {
-  "scope": "Frozen reviewed inputs; original absolute paths retained inside metadata for provenance only. The portable CLI uses repository-relative data files.",
+  "scope": "Financial operating inputs remain frozen. November8 recommendation is a modest-conviction current-price LONG; historical entry policy is withdrawn and retained for audit.",
   "files": [
     {
       "path": "data/active_case.json",
@@ -34,7 +34,9 @@
     {
       "path": "data/decision_policy.json",
       "original_relative_path": "work/three_hour/active_research/intel_valuation_resolution_2026_11_06/root/price_and_decision_policy.json",
-      "sha256": "17befdc0af3bf445c448483d3532e3827b40d0fabb133868799c678573fb8a6c"
+      "sha256": "99c09880668c251372e736639d7965de7a65779a7e3af55357b26d5778115a97",
+      "previous_reviewed_sha256": "17befdc0af3bf445c448483d3532e3827b40d0fabb133868799c678573fb8a6c",
+      "reviewed_revision": "research/current_price_resolution_2026_11_08/completion.json"
     },
     {
       "path": "data/expected_results.json",
@@ -49,22 +51,34 @@
     {
       "path": "artifacts/m37_intel_initial_screen.pdf",
       "original_relative_path": "output/pdf/m37_intel_initial_screen.pdf",
-      "sha256": "82bd1581328c119f2ecf615e51dcbd83e1d267a3c5605b3f9e83f969c23460a2"
+      "sha256": "3c7669be86d26b8f1990e8a484e15c04e7e611f308ad88ad0e75532f99b1e508",
+      "imported_sha256": "82bd1581328c119f2ecf615e51dcbd83e1d267a3c5605b3f9e83f969c23460a2",
+      "reviewed_revision": "research/current_price_resolution_2026_11_08/completion.json",
+      "previous_reviewed_sha256": "ea11b02f8882a70383fd7ccab67fba9cc8247481daabae9fd72d58ade3951271"
     },
     {
       "path": "artifacts/m37_intel_defense_notes.pdf",
       "original_relative_path": "output/pdf/m37_intel_defense_notes.pdf",
-      "sha256": "84af260b087f9ece29cbb4f5263e2ab9f87dac66e22188718c38487d5e673f6d"
+      "sha256": "3f556308ef6da55721bec708b3ddf8e009e3c265924305115eff92ac59855796",
+      "imported_sha256": "84af260b087f9ece29cbb4f5263e2ab9f87dac66e22188718c38487d5e673f6d",
+      "reviewed_revision": "research/current_price_resolution_2026_11_08/completion.json",
+      "previous_reviewed_sha256": "ec7fdb3df7065ec669375f6f297ad30175e06b23062d0fc1a5c77f0cafc20a61"
     },
     {
       "path": "artifacts/m37_intel_pitch_comparison.pdf",
       "original_relative_path": "output/pdf/m37_intel_pitch_comparison.pdf",
-      "sha256": "eb7ee4116153ef4b7b0585fed3aacc5a86c0a67e63c8c3e5bc12b188d70f91cf"
+      "sha256": "de33e8c78a47eaba445a1517fcde1458508c5009c5f9f0afd56ebebf517435b9",
+      "imported_sha256": "eb7ee4116153ef4b7b0585fed3aacc5a86c0a67e63c8c3e5bc12b188d70f91cf",
+      "reviewed_revision": "research/current_price_resolution_2026_11_08/completion.json",
+      "previous_reviewed_sha256": "ee09f06e06d821a89468a2ead548c456cac937d721f1f62dd1cdb4da1f866ea7"
     },
     {
       "path": "artifacts/intel_revenue_to_cash_model.xlsx",
       "original_relative_path": "outputs/01a19d70-cbad-7e23-b996-11dc618014aa/intel_revenue_to_cash_model.xlsx",
-      "sha256": "4b502e452579d2c32b50adede9f058481c9d4b5a9ba0fc124cbce829cb1f86d4"
+      "sha256": "6ee96e61f1f6022ac51b142022149f90960e18e1447fcb20e597dcdde21513e5",
+      "imported_sha256": "4b502e452579d2c32b50adede9f058481c9d4b5a9ba0fc124cbce829cb1f86d4",
+      "previous_reviewed_sha256": "a48ac95158c45aade9e114056ab865b201183088d4d0d4d53446d2664dc26356",
+      "reviewed_revision": "research/current_price_resolution_2026_11_08/completion.json"
     },
     {
       "path": "data/funding_policy.json",
@@ -74,7 +88,10 @@
     {
       "path": "research/builders/build_initial_screen.py",
       "original_relative_path": "tmp/pdfs/intel_long/build_initial_screen.py",
-      "sha256": "2a3d15b1e4aea8232e01e7005802b5db7a8714de99f0805a5c87ebbfad479fe9"
+      "sha256": "c11dfe3d972e84cbe0de3efbfb585d5b82e1af11a229d4deaadd2e6610333b63",
+      "imported_sha256": "2a3d15b1e4aea8232e01e7005802b5db7a8714de99f0805a5c87ebbfad479fe9",
+      "reviewed_revision": "research/current_price_resolution_2026_11_08/completion.json",
+      "previous_reviewed_sha256": "244640d266bcd3070b704ad5c3cd49a39a987b38f34284a8c562844b86a085ab"
     },
     {
       "path": "research/builders/build_model.mjs",
@@ -91,5 +108,6 @@
       "original_relative_path": "tmp/pdfs/intel_long/defense_strengthening_review/document_checks.json",
       "sha256": "cbfefea6e330eee49c305a9291b3c90fc3442b29dc82eaa0d653a3b4f5029973"
     }
-  ]
+  ],
+  "updated_utc": "2026-11-08T22:16:00.208714+00:00"
 }

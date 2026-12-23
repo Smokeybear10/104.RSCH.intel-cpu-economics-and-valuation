@@ -1,0 +1,97 @@
+{
+  "path": "/Users/thomasou/Documents/Codex/2026-11-02/lo/output/pdf/m37_intel_initial_screen.pdf",
+  "sha256": "4c3aa7cca710de85ae706133e8c440b27a7aaaeae8a04e187424db4dd6e0c61b",
+  "pages": 10,
+  "links": 22,
+  "changed_pages": [
+    1,
+    5,
+    6,
+    7,
+    8
+  ],
+  "unchanged_pages": [
+    2,
+    3,
+    4,
+    9,
+    10
+  ],
+  "numeric_changes": {
+    "6": {
+      "added": {
+        "2030": 1
+      },
+      "removed": {}
+    },
+    "8": {
+      "added": {
+        "56.28": 1
+      },
+      "removed": {}
+    }
+  },
+  "numeric_interpretation": "Only repeated year and entry-price labels added; financial quantities unchanged.",
+  "page_bounds": [
+    {
+      "page": 1,
+      "out_of_page_characters": 0
+    },
+    {
+      "page": 2,
+      "out_of_page_characters": 0
+    },
+    {
+      "page": 3,
+      "out_of_page_characters": 0
+    },
+    {
+      "page": 4,
+      "out_of_page_characters": 0
+    },
+    {
+      "page": 5,
+      "out_of_page_characters": 0
+    },
+    {
+      "page": 6,
+      "out_of_page_characters": 0
+    },
+    {
+      "page": 7,
+      "out_of_page_characters": 0
+    },
+    {
+      "page": 8,
+      "out_of_page_characters": 0
+    },
+    {
+      "page": 9,
+      "out_of_page_characters": 0
+    },
+    {
+      "page": 10,
+      "out_of_page_characters": 0
+    }
+  ],
+  "visual_qa": "PASS",
+  "updated_utc": "2026-11-07T18:31:07.089888+00:00",
+  "independent_visual_pages": [
+    1,
+    5,
+    6,
+    7,
+    8
+  ],
+  "scope": "Editorial polish only; no forecast, valuation, entry-rule or financial-input changes.",
+  "changes": [
+    "Page1 defines average selling price (ASP).",
+    "Page5 labels H2 changes as growth, not ratios.",
+    "Page6 replaces internal forecast terminology and labels EBIT as2030.",
+    "Page7 names discount-rate tests and spells out equity risk premium.",
+    "Page8 explicitly bases annual returns on$56.28."
+  ],
+  "previous_pdf_sha256": "7753a57e632bf4cdd732da9a376101adc793f4b4cefd03ceed3a7755ece2416b",
+  "prior_reviews_remain_bound_to_previous_versions": true,
+  "git_commit_or_push_performed": false
+}

@@ -1,0 +1,122 @@
+{
+  "prepared_utc": "2026-11-08T21:44:13.334100+00:00",
+  "review_scope": "Read-only numerical, definition and claim review of builder plus finalPDF main2/9, defense1/6, comparison3.",
+  "verdict": "PASS: no numerical or definition error identified in the integrated changes. No matched consensus cash-beat claim remains.",
+  "material_findings": [],
+  "checks": [
+    {
+      "name": "2027 EPS rounds2.50",
+      "pass": true,
+      "evidence": 2.5005172218589973
+    },
+    {
+      "name": "2028 EPS rounds4.15",
+      "pass": true,
+      "evidence": 4.145437503509451
+    },
+    {
+      "name": "2030 EPS range",
+      "pass": true,
+      "evidence": [
+        6.44285608491772,
+        6.1414621981916735,
+        5.915416783147138
+      ]
+    },
+    {
+      "name": "2030 PE range",
+      "pass": true,
+      "evidence": [
+        12.800247365428039,
+        13.428422900833455,
+        13.94156230238168
+      ]
+    },
+    {
+      "name": "cash ratios",
+      "pass": true,
+      "evidence": {
+        "INTC_price_to2027consensus_adjEPS": 31.266666666666666,
+        "AMD_price_to2027consensus_adjEPS": 25.45578231292517,
+        "target2030_equity_B": 454.4105354636682,
+        "target2030_operating_value_B": 418.45778844369454,
+        "target2030_price_to_owner_cash_with_credit": 21.03106005886516,
+        "target2030_price_to_normalized_owner_cash": 25.252549932949243,
+        "2030_normalized_owner_cash_B": 17.994639617393982,
+        "2030_normalized_owner_cash_per_claim": 3.2658148125941895,
+        "target2030_operating_value_to2031cash_with_credit": 18.06967027907575,
+        "target2030_operating_value_to2031normalized_cash": 20.190460137845896,
+        "limit": "2031 denominator is parent unlevered operating cash after minority reserve, before financing; call ratio operating-value/cash, not P/E or price/FCF. No2031treasuryforecast exists."
+      }
+    },
+    {
+      "name": "forward operating cash multiple",
+      "pass": true,
+      "evidence": 20.190460137845896
+    },
+    {
+      "name": "main p2 cash noncomparability explicit",
+      "pass": true,
+      "evidence": "Explicit limit follows vendorFCF numbers, alongside distinct revenueNov6/cashNov8/EPSNov5 dates."
+    },
+    {
+      "name": "main p2 EPS caveat",
+      "pass": true,
+      "evidence": "Proxy presentation basis and economicSBC retained."
+    },
+    {
+      "name": "defense p6 dates and classifications",
+      "pass": true,
+      "evidence": "Separate2030ownerFCFE-style cash and2031parentunleveredoperating cash correctly labeled."
+    },
+    {
+      "name": "defense p1 no mispricing claim",
+      "pass": true,
+      "evidence": "ModestLONG is discretionary judgment; no material undervaluation assertion."
+    },
+    {
+      "name": "comparison p3 limits",
+      "pass": true,
+      "evidence": "Approximately13xEPS/25xowner cash summary matches calculations."
+    },
+    {
+      "name": "main p9 before-financing cash",
+      "pass": true,
+      "evidence": "19.45B definition differs explicitly from17.99Bpostfinancingowner cash."
+    },
+    {
+      "name": "model unchanged",
+      "pass": true,
+      "evidence": "7ffb6154d2eb4f1e7a1754c9aa9a6bbe0c6777bfbf463b93f1706a14a5fcf8c7"
+    }
+  ],
+  "sources": {
+    "calculation_ledger": "expectations_cash_valuation_ledger.json",
+    "builder_sha256": "abc764f1adc9b8e07f4d0db4d38d4f133609d17fe4fd151487b96b01780662dd",
+    "PDF_sha256": {
+      "/Users/thomasou/Documents/Codex/2026-11-02/lo/output/pdf/m37_intel_initial_screen.pdf": "6cf08a8e7bf6a25d96ac541c3df3ec6651440c03ceee4b764b21b783acdbaaca",
+      "/Users/thomasou/Documents/Codex/2026-11-02/lo/output/pdf/m37_intel_defense_notes.pdf": "c0c4c3bd7ca02abce4913814eb06fd6c0d0be2bd9fbfe36bb2e4680d9403ea70",
+      "/Users/thomasou/Documents/Codex/2026-11-02/lo/output/pdf/m37_intel_pitch_comparison.pdf": "de33e8c78a47eaba445a1517fcde1458508c5009c5f9f0afd56ebebf517435b9"
+    }
+  },
+  "visual_review": {
+    "reviewed": [
+      "main2",
+      "main9",
+      "defense6"
+    ],
+    "result": "No clipped or overlapping text found in newly changed content; table entries and explanatory caveats readable.",
+    "render_files": [
+      "main_review-02.png",
+      "main_review-09.png",
+      "defense_review-06.png"
+    ]
+  },
+  "residual_limits": [
+    "Issuer-style EPS remains a limited presentation proxy. Tax sensitivity does not represent probability or2030managementguidance.",
+    "SWSvendorFCF is not a matched forecast of economicparentcash.",
+    "Approximate currentfairvalue/modest9.6%conditionalreturn is a thesis limitation, not repaired by this accounting clarification.",
+    "Substrate program inclusion verified against sibling intel_fresh/results.json original policy; contract-level timing and sufficiency remain unestablished."
+  ],
+  "shared_files_modified": false
+}

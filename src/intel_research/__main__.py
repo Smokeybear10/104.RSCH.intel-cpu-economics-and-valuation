@@ -64,7 +64,8 @@ def verify(analysis: dict, inputs: dict, directory: Path) -> dict:
     for key in ("annual_return_current_core", "annual_return_current_higher_rate"):
         compare(analysis["decision"][key], decision[key], f"decision.{key}")
     for key in ("higher_rate_core_entry_ceiling_USD", "selected_funded_joint_entry_ceiling_USD"):
-        compare(analysis["decision"][key], decision["selected_entry_rule"][key], f"decision.{key}")
+        compare(analysis["decision"]["historical_entry_sensitivity"][key],
+                decision["selected_entry_rule"][key], f"historical_entry_sensitivity.{key}")
     for key in ("quarterly_2027_B", "persistent_level_loss"):
         compare(analysis["cpu_delay"][key], inputs["cpu_ramp"]["delay_no_catchup"][key], f"cpu_delay.{key}")
     compare({str(y): v for y, v in analysis["cpu_delay"]["annual_CPU_B"].items()},
@@ -123,10 +124,13 @@ def main() -> int:
         print(f"Cannot {args.command}: {error}", file=sys.stderr)
         return 2
     print(f"Wrote {args.output / 'analysis.json'} and {args.output / 'annual_cash.csv'}")
-    print(f"Frozen reference: ${analysis['decision']['reference_price_USD']:.2f} on {analysis['decision']['reference_date']}; conditional entry ${analysis['decision']['adopted_entry_USD']:.0f}.")
+    decision = analysis["decision"]
+    print(f"Recommendation: {decision['recommendation']} at the frozen ${decision['reference_price_USD']:.2f} reference on {decision['reference_date']}; modest conviction.")
+    print(f"Core 2030 target: ${analysis['valuation']['10.625pct']['2030']['price_USD']:.2f}; annual price return {decision['annual_return_current_core']:.2%}, excluding dividends.")
+    print("Forecasts are unchanged. The former $40 entry condition is withdrawn; historical entry calculations remain as sensitivities.")
     print("Scenario targets below use the 11.555% asset rate. The 10.625% headline valuation is separately recorded in analysis.json.")
     for name, case in analysis["cases"].items():
-        print(f"{name}: funded 2030 target ${case['funded_target_USD']:.2f}; return at $40 {case['funded_annual_return_at40']:.2%}")
+        print(f"{name}: funded 2030 target ${case['funded_target_USD']:.2f}; annual return from ${decision['reference_price_USD']:.2f} {case['funded_annual_return_at56_28']:.2%}")
     return 0
 
 

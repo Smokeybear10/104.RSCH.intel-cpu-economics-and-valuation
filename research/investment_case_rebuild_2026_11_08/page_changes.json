@@ -1,0 +1,29 @@
+[
+  {
+    "file": "m37_intel_initial_screen.pdf",
+    "pages": 10,
+    "changed_pages": [
+      2,
+      9,
+      10
+    ],
+    "sha256": "6cf08a8e7bf6a25d96ac541c3df3ec6651440c03ceee4b764b21b783acdbaaca"
+  },
+  {
+    "file": "m37_intel_defense_notes.pdf",
+    "pages": 14,
+    "changed_pages": [
+      1,
+      6
+    ],
+    "sha256": "c0c4c3bd7ca02abce4913814eb06fd6c0d0be2bd9fbfe36bb2e4680d9403ea70"
+  },
+  {
+    "file": "m37_intel_pitch_comparison.pdf",
+    "pages": 3,
+    "changed_pages": [
+      3
+    ],
+    "sha256": "de33e8c78a47eaba445a1517fcde1458508c5009c5f9f0afd56ebebf517435b9"
+  }
+]

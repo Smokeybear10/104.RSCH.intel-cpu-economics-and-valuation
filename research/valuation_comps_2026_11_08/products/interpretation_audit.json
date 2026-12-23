@@ -1,0 +1,94 @@
+{
+  "audit_date": "2026-11-08",
+  "scope": "Independent interpretation and arithmetic review of product peer comparison, multi-group peer methodology and rate/terminal-return sensitivity. No shared files edited.",
+  "reviewed_files": [
+    "products/intel_amd_comparison.json",
+    "foundry/foundry_comps_audit.json",
+    "packaging/packaging_comps_audit.json",
+    "valuation_results.json",
+    "../../data/active_case.json",
+    "../../src/intel_research/model.py"
+  ],
+  "verdict": "Arithmetic passes. Root reported resolving the four main presentation exceptions; retain APV/terminal-return labels and scope caveats. No support for pooled peer target, guaranteed$40 floor or unconditional buy at current quote.",
+  "verified_values": {
+    "INTC_FY2027_adjusted_PE": 31.266666666666666,
+    "AMD_FY2027_adjusted_PE": 25.45578231292517,
+    "INTC_premium_pct": 22.82736504543026,
+    "equal_AMD_multiple_price_diagnostic_USD": 45.820408163265306,
+    "terminal_core_modeled_return": 0.2307993458699774,
+    "rate11_555_return15_Dec2026_USD": 46.705198730973706,
+    "rate11_555_return15_Dec2030_USD": 70.69196088260918,
+    "rate12_5_return10_625_Dec2026_USD": 39.22067400593946,
+    "rate11_555_return15_annualized_price_return_from56_28_to_Dec2030": 0.05646695692763992,
+    "rate11_555_return15_annualized_price_return_from40_to_Dec2030": 0.14705548727438877,
+    "horizon_years_from_2026_11_06_to_2030_12_31": 4.1505817932922655
+  },
+  "findings": [
+    {
+      "priority": "high",
+      "topic": "DCF implied EV multiples versus peer EV claims",
+      "finding": "APV total_operating_value discounts parent cash after lease and minority cash deductions. Peer EV adds book NCI and is compared to consolidated EBIT+D&A. These numerators do not represent identical claims.",
+      "action": "Do not present a direct parent-APV/consolidated-EBITDA ratio as exactly comparable. Use a clearly labeled rough diagnostic, or reconstruct consolidated operating value consistently. Do not add book NCI to a parent equity bridge already net of minority cash."
+    },
+    {
+      "priority": "high",
+      "topic": "ASE main-table eligibility",
+      "finding": "ASX15.6x depends on March treasury shares carried into September and a management EBIT convention excluding other operating income. It is not a fully current, reported-IFRS operating EBIT+D&A ratio.",
+      "action": "Use indicative and management-basis labels with assumption, or N/A in the audited reported column. Keep its operating/capital-intensity comparison as contextual evidence."
+    },
+    {
+      "priority": "medium",
+      "topic": "GFS financial asset scope",
+      "finding": "Default GFS EV19.509670B deducts957M noncurrent marketables, while stated common rule is cash plus short-term investments.",
+      "action": "Use strict comparable alternative EV20.466670B and EV/EBITDA9.722884x, or explicitly broaden the common definition and document issuer exceptions."
+    },
+    {
+      "priority": "medium",
+      "topic": "UMC stale forecast and cash scope",
+      "finding": "UMC FY2027EPS was last updated July29 and its EV deducts cash only with investment eligibility unresolved.",
+      "action": "Use N/A for main FY2027PE and cash-only/approximate EV label. Do not treat missing financial-asset detail as an exact normalized core EV."
+    },
+    {
+      "priority": "medium",
+      "topic": "Cross-accounting lease differences",
+      "finding": "IFRS depreciation can include right-of-use asset depreciation, while US-GAAP operating rent remains an expense. Excluding lease liabilities in both numerators does not fully normalize EBITDA.",
+      "action": "Visible lease-treatment note; group businesses separately and avoid pooled average or median target multiple."
+    },
+    {
+      "priority": "medium",
+      "topic": "Meaning of rate and terminal-return grid",
+      "finding": "Rate is an APV operating asset discount rate, not WACC; financing tax shield is valued separately. Return is3% times terminal NOPAT divided by modeled net investment, not historical ROIC, economic ROIC or investor return.",
+      "action": "Label both axes accordingly; describe R&D expensing and inferred-model nature. A10.625% terminal-return column is not zero-excess-return in every asset-rate row."
+    },
+    {
+      "priority": "medium",
+      "topic": "Scope of sensitivity",
+      "finding": "Only2041+ reinvestment changes. Through2040 operating forecasts, terminal NOPAT,3% growth, lease/minority cash and funding remain fixed. No earlier capital penalty, profit deterioration, transition fade or balance-sheet capital reconstruction occurs.",
+      "action": "Call it a terminal-capital sensitivity, not a complete operating bear case. Retain separate execution/funding stress cases."
+    },
+    {
+      "priority": "medium",
+      "topic": "Entry floor inference",
+      "finding": "The12.5% rate/10.625% terminal-return cell gives$39.22 December2026 value. Other business risks are still fixed.",
+      "action": "Do not claim all sensitivities support$40 or that$40 is a guaranteed floor."
+    },
+    {
+      "priority": "medium",
+      "topic": "Equal-multiple price interpretation",
+      "finding": "$45.82 mechanically applies AMD FY2027 adjusted P/E to Intel1.80EPS. Business mix, growth, risk, capital intensity and company-specific adjustments differ.",
+      "action": "Label diagnostic, not target or intrinsic value. No target averaging with DCF, and no AMD Products multiple plus separate Foundry value without full segment claim reconciliation."
+    }
+  ],
+  "stronger_reading": [
+    "The evidence challenges blanket cheapness: Intel is cheaper on historical sales/EBITDA but more expensive on the available same-provider2027 adjusted earnings comparison.",
+    "The15% terminal-return/high-rate case still has a$70.69 future value, but that is only about5.6% annualized price appreciation from$56.28 throughDecember2030, versus14.7% from$40; a future target without its time horizon overstates attractiveness.",
+    "The lowest and highest grid values are conditional sensitivities, not statistically estimated confidence bounds. The grid provides no probability of winning the competition or investment success.",
+    "The most defensible story is disciplined entry plus explicit operating milestones, with valuation cross-checks allowed to disagree. Seven grouped reference companies do not create seven interchangeable comparables."
+  ],
+  "root_resolution_reported": {
+    "ASX": "Exclude all headline valuation multiples.",
+    "UMC": "FY2027 forward P/E N/A.",
+    "GFS": "Broaden stated EV cash deduction to cash plus identified marketables, explicitly.",
+    "DCF_implied_multiple": "No parent DCF divided by consolidated EBITDA multiple will be presented."
+  }
+}

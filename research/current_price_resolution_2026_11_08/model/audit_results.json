@@ -1,0 +1,166 @@
+{
+  "audited_utc": "2026-11-08T20:41:14.766112+00:00",
+  "reference_price_USD": 56.28,
+  "horizon_years": 4.1505817932922655,
+  "core_Dec2026_value_USD": 56.139285845568374,
+  "core_Dec2030_target_USD": 82.47015162680005,
+  "higher_rate_Dec2030_target_USD": 73.56082736404235,
+  "selected_funded_joint_Dec2030_target_USD": 64.7378499644682,
+  "annual_price_returns": {
+    "core": 0.0964291893107092,
+    "higher_rate": 0.06664122580714049,
+    "selected_joint": 0.034307220787102244
+  },
+  "entry_derivation": {
+    "higher_rate_core_at15pct": 41.182741531474775,
+    "selected_funded_joint_at12pct": 40.445931591445024,
+    "adopted_rounded_price": 40,
+    "source": "data/decision_policy.json, selected_entry_rule",
+    "status": "Discretionary investor requirements selected after scenario outputs, not intrinsic value or M37 requirements."
+  },
+  "reverse_requirements": [
+    {
+      "annual_price_return": 0.1,
+      "required_Dec2030_target_USD": 83.59067152683816,
+      "increase_over_core_target_USD": 1.1205199000381185,
+      "increase_over_core_target_fraction": 0.013586975141124613,
+      "flat_asset_rate_that_mechanically_matches": 0.10522341567895832,
+      "CPU_margin_increase_each_year_2027_2041_fraction": 0.006064312109626812,
+      "resulting_2030_CPU_margin": 0.44745526034631583,
+      "post2030_parent_cash_increase_fraction": 0.01475433083029054
+    },
+    {
+      "annual_price_return": 0.12,
+      "required_Dec2030_target_USD": 90.08189582091165,
+      "increase_over_core_target_USD": 7.611744194111608,
+      "increase_over_core_target_fraction": 0.09229695888709921,
+      "flat_asset_rate_that_mechanically_matches": 0.09978677095714875,
+      "CPU_margin_increase_each_year_2027_2041_fraction": 0.041195156364614904,
+      "resulting_2030_CPU_margin": 0.4825861046013039,
+      "post2030_parent_cash_increase_fraction": 0.10022686079171461
+    },
+    {
+      "annual_price_return": 0.15,
+      "required_Dec2030_target_USD": 100.52762905267535,
+      "increase_over_core_target_USD": 18.057477425875305,
+      "increase_over_core_target_fraction": 0.21895773282423825,
+      "flat_asset_rate_that_mechanically_matches": 0.0925300128055814,
+      "CPU_margin_increase_each_year_2027_2041_fraction": 0.0977280091315863,
+      "resulting_2030_CPU_margin": 0.5391189573682753,
+      "post2030_parent_cash_increase_fraction": 0.2377699814994857
+    }
+  ],
+  "terminal_only_zero_investment_ceiling": {
+    "target_USD": 88.96743015739156,
+    "annual_return": 0.11664581104674143,
+    "note": "Mathematical limit with zero terminal net operating investment and unchanged 3% growth, 2041 earnings and earlier cash. Not economically adopted."
+  },
+  "time_varying_rate_controls": [
+    {
+      "asset_rate_through2030": 0.10625,
+      "total_rate_reduction_2031_2040": 0,
+      "asset_rate_2040_on": 0.10625,
+      "planning_Dec2026_USD": 56.139285845568374,
+      "target_Dec2030_USD": 82.47015162680005,
+      "annual_price_return": 0.0964291893107092
+    },
+    {
+      "asset_rate_through2030": 0.10625,
+      "total_rate_reduction_2031_2040": 0.005,
+      "asset_rate_2040_on": 0.10124999999999999,
+      "planning_Dec2026_USD": 59.0167364042675,
+      "target_Dec2030_USD": 86.7795932795285,
+      "annual_price_return": 0.10996723513834605
+    },
+    {
+      "asset_rate_through2030": 0.10625,
+      "total_rate_reduction_2031_2040": 0.01,
+      "asset_rate_2040_on": 0.09625,
+      "planning_Dec2026_USD": 62.32089679238049,
+      "target_Dec2030_USD": 91.72810103434706,
+      "annual_price_return": 0.12489739250429044
+    },
+    {
+      "asset_rate_through2030": 0.10625,
+      "total_rate_reduction_2031_2040": 0.015,
+      "asset_rate_2040_on": 0.09125,
+      "planning_Dec2026_USD": 66.15603237346926,
+      "target_Dec2030_USD": 97.47182892118754,
+      "annual_price_return": 0.14147880908525012
+    },
+    {
+      "asset_rate_through2030": 0.11555,
+      "total_rate_reduction_2031_2040": 0,
+      "asset_rate_2040_on": 0.11555,
+      "planning_Dec2026_USD": 48.557681488026326,
+      "target_Dec2030_USD": 73.56082736404232,
+      "annual_price_return": 0.06664122580714027
+    },
+    {
+      "asset_rate_through2030": 0.11555,
+      "total_rate_reduction_2031_2040": 0.005,
+      "asset_rate_2040_on": 0.11055,
+      "planning_Dec2026_USD": 50.678547554700465,
+      "target_Dec2030_USD": 76.84532841924845,
+      "annual_price_return": 0.07792617370920496
+    },
+    {
+      "asset_rate_through2030": 0.11555,
+      "total_rate_reduction_2031_2040": 0.01,
+      "asset_rate_2040_on": 0.10555,
+      "planning_Dec2026_USD": 53.074110724119926,
+      "target_Dec2030_USD": 80.5552419689097,
+      "annual_price_return": 0.09024067939684377
+    },
+    {
+      "asset_rate_through2030": 0.11555,
+      "total_rate_reduction_2031_2040": 0.015,
+      "asset_rate_2040_on": 0.10055,
+      "planning_Dec2026_USD": 55.802614602812106,
+      "target_Dec2030_USD": 84.7807675735283,
+      "annual_price_return": 0.10375296344353901
+    }
+  ],
+  "time_varying_rate_interpretation": [
+    "Rates remain unchanged through 2030, then fall evenly over ten years. Discount each annual cash flow using the product of one-year discount factors, and use the mature rate in the terminal denominator.",
+    "Both planning value and exit value use the same future rate curve. Applying lower rates only at exit would otherwise introduce a future rerating assumption, not merely passage of time.",
+    "A lower asset rate requires lower systematic business risk or different market risk pricing. Successful execution alone does not establish lower market beta; manufacturing cyclicality and fixed costs remain.",
+    "The pre-existing higher-rate 150bp fade is supported as an explicit sensitivity, not a source-established future rate. Starting from the already lower ERP and adding the same fade compounds two favorable valuation judgments."
+  ],
+  "lease_accounting_trace": {
+    "operating_rent": "Already included in EBIT; no separate operating-rent addback or deduction identified.",
+    "lease_cash_B": "Modeled finance-lease/supplier-capacity cash, with lease-asset depreciation inside D&A and lease liabilities not deducted separately.",
+    "primary_archived_policy": "research/history/intel_competition_screen_2026_11_04/cash_conversion_policy_2026_11_04.json",
+    "prior_source_review": "research/history/intel_valuation_resolution_2026_11_06/claims/source_ledger.json",
+    "remaining_scope_limit": "After2030 D&A cancels inside derived capex; aggregate normalization cannot independently identify which lease assets are excluded from physical replacement capex. No asset-level depreciation path supports a quantified correction.",
+    "verdict": "No proven duplicate rent charge. Do not remove the capacity cash allowance merely to raise valuation."
+  },
+  "source_case_history": {
+    "active_case_name": "Owned long thesis; previously the favorable operating scenario",
+    "policy_selection": "research/history/intel_market_share_thesis_2026_11_06/root/decision_policy.json",
+    "risk_method_review": "research/history/intel_two_hour_completion_2026_11_06/risk_policy/risk_policy_decision_review.json",
+    "claims_audit": "research/history/intel_valuation_resolution_2026_11_06/claims/source_ledger.json"
+  },
+  "audit_conclusions": [
+    "No arithmetic discrepancy found in existing core or funded-scenario calculations; see verification.json.",
+    "The selected entry policy is stricter than demonstrating positive expected return and has no empirical calibration. Removing it is a policy change, not a new source of intrinsic upside.",
+    "The core target implies a positive 9.64% annual price return but December 2026 APV is essentially equal to the November quote. This is approximately a fair-price long forecast, not demonstrated alpha or margin of safety.",
+    "The core forecast was previously called favorable; promotion was a disclosed judgment after seeing outputs. Do not describe it as a statistically expected forecast.",
+    "The core 10.625% rate uses a lower pre-existing market ERP methodology than the 11.555% alternative. Both are sourced, but combining favorable operations and favorable market-rate method should be visible.",
+    "December 2026 planning value is 55 days after the reference quote and is not contemporaneous intrinsic value. Exact adjustment needs intraquarter cash/timing, not blindly discounting all equity at the asset rate.",
+    "The reverse cash and CPU-margin controls quantify requirements; they are not independently supported forecasts, complete operating scenarios or recommendations.",
+    "Finding insufficient prospective long return does not establish a profitable short, particularly with a future core target above the entry quote."
+  ],
+  "policy_change_does_not_modify_forecast": true,
+  "production_inputs_or_artifacts_changed": false,
+  "input_sha256": {
+    "active_case.json": "7ffb6154d2eb4f1e7a1754c9aa9a6bbe0c6777bfbf463b93f1706a14a5fcf8c7",
+    "decision_policy.json": "17befdc0af3bf445c448483d3532e3827b40d0fabb133868799c678573fb8a6c",
+    "cpu_ramp.json": "da0f7983a9cdedee6983225e0741529a061976423ca264cf815145d5df55b55c",
+    "host_policy.json": "e300b5feb6fd2ad08d02bc73cf2b836c5e3e45711c2ac6a4151bb7dc2c6459db",
+    "packaging_policy.json": "896ca70ede809c52d30ea3a4919b7ab84218e5ce8fc8e99fbc2a42fbe2e4fcbb",
+    "quarterly_base.json": "3ea5c6fe2b84027655be3b1c2d1b13be81bba1cf0d874f42667f236c60759f89",
+    "quarterly_policy.json": "36280437fdc7a30d2ac51528fa97fdd4f2342def0cc80e6257c3d1560126f3bc",
+    "funding_policy.json": "4003cf8e553cc8771cd5150bab4658db554c3badc4c5eb02bb549b6e996c53e8"
+  }
+}

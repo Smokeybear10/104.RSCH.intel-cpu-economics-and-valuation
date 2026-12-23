@@ -1,0 +1,211 @@
+{
+  "reference_date": "2026-11-06",
+  "reference_price_USD": 56.28,
+  "years_to_2030": 4.1505817932922655,
+  "base_2030_target_USD": 82.47015162680005,
+  "base_annualized_return": 0.0964291893107092,
+  "cash_interest": {
+    "disclosed_Q3_2026_income_B": 0.461,
+    "annualized_Q3_income_B": 1.844,
+    "original_projection_annual_income_B": 1,
+    "fixed_annualized_Q3_income_2030_target_delta_USD": 0.5207985480943739,
+    "yield_diagnostics": [
+      {
+        "annual_yield": 0.03,
+        "annual_projection": [
+          {
+            "year": 2027,
+            "interest_income_B": 1.292968187829484,
+            "closing_economic_cash_B": 35.20605118863226
+          },
+          {
+            "year": 2028,
+            "interest_income_B": 1.057797416656381,
+            "closing_economic_cash_B": 35.3137765884598
+          },
+          {
+            "year": 2029,
+            "interest_income_B": 1.2374639650174644,
+            "closing_economic_cash_B": 47.18382107937115
+          },
+          {
+            "year": 2030,
+            "interest_income_B": 1.7073833645399283,
+            "closing_economic_cash_B": 66.64173655662407
+          }
+        ],
+        "2030_cash_delta_B": 1.1012709939367653,
+        "2030_target_delta_USD": 0.19986769399941295,
+        "2030_target_USD": 82.67001932079945,
+        "annualized_return": 0.09706880386342798,
+        "2026_DCF_increment_credited_USD": 0
+      },
+      {
+        "annual_yield": 0.035,
+        "annual_projection": [
+          {
+            "year": 2027,
+            "interest_income_B": 1.5117167709753594,
+            "closing_economic_cash_B": 35.391987484306256
+          },
+          {
+            "year": 2028,
+            "interest_income_B": 1.2433650753710823,
+            "closing_economic_cash_B": 35.6574453940413
+          },
+          {
+            "year": 2029,
+            "interest_income_B": 1.4590321948004152,
+            "closing_economic_cash_B": 47.71582288026815
+          },
+          {
+            "year": 2030,
+            "interest_income_B": 2.015145280156102,
+            "closing_economic_cash_B": 67.43533598579481
+          }
+        ],
+        "2030_cash_delta_B": 1.8948704231075055,
+        "2030_target_delta_USD": 0.3438966285131589,
+        "2030_target_USD": 82.81404825531321,
+        "annualized_return": 0.09752899645917767,
+        "2026_DCF_increment_credited_USD": 0
+      },
+      {
+        "annual_yield": 0.04,
+        "annual_projection": [
+          {
+            "year": 2027,
+            "interest_income_B": 1.7314111135092005,
+            "closing_economic_cash_B": 35.57872767546002
+          },
+          {
+            "year": 2028,
+            "interest_income_B": 1.4316592664616412,
+            "closing_economic_cash_B": 36.00423564762204
+          },
+          {
+            "year": 2029,
+            "interest_income_B": 1.685181514056777,
+            "closing_economic_cash_B": 48.2548400552168
+          },
+          {
+            "year": 2030,
+            "interest_income_B": 2.3299352945641423,
+            "closing_economic_cash_B": 68.24192467299031
+          }
+        ],
+        "2030_cash_delta_B": 2.7014591103030057,
+        "2030_target_delta_USD": 0.49028296012758726,
+        "2030_target_USD": 82.96043458692763,
+        "annualized_return": 0.09799609916296537,
+        "2026_DCF_increment_credited_USD": 0
+      }
+    ],
+    "interpretation": "A treasury projection sensitivity, not additional present value: starting cash is already valued at par. Forecast yield is not fixed by one quarter of interest income. No revision adopted."
+  },
+  "capital": {
+    "management2026gross_capex_B": 20,
+    "model2027gross_capex_B": 30.5,
+    "model2027gross_capex_growth": 0.5249999999999999,
+    "model2027through2030gross_capex_B": 124.5,
+    "interpretation": "The existing model already increases 2027 capital spending 52.5%. Management's qualitative 'up strongly' does not establish a different numerical budget. New external wafer production cannot receive free incremental capacity."
+  },
+  "substrate_commitment_reconciliation": {
+    "issuer_funding_requirement_B": [
+      5.3,
+      6.1
+    ],
+    "issuer_payments_by_end2027_B": 3.3,
+    "original_WC_envelope_2027through2030_B": [
+      5,
+      4,
+      2,
+      2
+    ],
+    "original_policy_boundary": "The 5/4/2/2 cash-use envelope includes inventories, receivables, payables, noncapital supplier prepayments and the new substrate program. The approximately 3.3B due by end 2027 and the remaining program funding are not additional to this envelope or gross capital. To the extent an actual substrate payment buys owned PPE, classify it within the combined cash PPE plus working-capital budget once. Exact split and future amortization are not disclosed. The larger 2027/28 envelope allows advance funding before deliveries; no automatic later release windfall is credited.",
+    "active_WC_envelope_2027through2030_B": [
+      5.9999549652501285,
+      5.268183838328062,
+      3.270539032726341,
+      3.1612456660707022
+    ],
+    "active_total_WC_envelope_B": 17.699923502375235,
+    "classification": "Already included explicitly in the analyst supplier/working-capital envelope, with any owned-PPE part inside the combined capital budget. Not a newly omitted expense. Actual contract-level sufficiency and timing remain unidentifiable from public terms.",
+    "additional_cash_deduction_adopted_B": 0,
+    "important_boundary": "Do not compare the entire funding commitment only with annual working-capital change and declare it uncovered: timing of prepayment amortization, inventories, payables and cash PPE matters. Conversely, the existence of a large aggregate budget is not proof of supplier-by-supplier coverage. The existing source policy explicitly reserves it once; the filing does not quantify an overrun.",
+    "original_policy_path": "/Users/thomasou/Documents/Codex/2026-11-02/lo/work/three_hour/active_research/intel_competition_screen_2026_11_04/cash_conversion_policy_2026_11_04.json"
+  },
+  "external_foundry_requirement": {
+    "rate": 0.10625,
+    "long_run_growth": 0.03,
+    "no_forecast_claim": "Illustrative break-even valuation algebra, not management guidance, an assigned probability, or a new central case. All revenue and cash must be incremental after eliminating internal sales, duplicated existing packaging profit, incremental corporate cost, and any displaced internal production. Pre2031 ramp profits are assumed zero in the funded diagnostic; actual contracted economics would replace this simplification.",
+    "requirements": [
+      {
+        "annualized_return": 0.12,
+        "2030_price_needed_USD": 90.08189582091165,
+        "incremental2030_equity_needed_B": 41.94071050955496,
+        "incremental2031_recurring_cash_if_no_upfront_cost_B": 3.1979791763535657,
+        "illustrative_business_requirements": [
+          {
+            "incremental_consolidated_EBIT_margin": 0.2,
+            "tax_rate": 0.18,
+            "sales_to_net_investment": 0.8,
+            "2030_sales_needed_if_no_incremental_upfront_funding_B": 24.54414349248678,
+            "2030_sales_needed_if_net_capital_equals_sales_divided_by_0_8_B": 91.41654188104232,
+            "2030_target_gain_per10B_sales_with_full_incremental_net_capital_USD": 0.8326440748564466
+          },
+          {
+            "incremental_consolidated_EBIT_margin": 0.25,
+            "tax_rate": 0.18,
+            "sales_to_net_investment": 0.8,
+            "2030_sales_needed_if_no_incremental_upfront_funding_B": 18.53632329432584,
+            "2030_sales_needed_if_net_capital_equals_sales_divided_by_0_8_B": 41.41789446467302,
+            "2030_target_gain_per10B_sales_with_full_incremental_net_capital_USD": 1.83779119930975
+          },
+          {
+            "incremental_consolidated_EBIT_margin": 0.3,
+            "tax_rate": 0.18,
+            "sales_to_net_investment": 0.8,
+            "2030_sales_needed_if_no_incremental_upfront_funding_B": 14.89129089592124,
+            "2030_sales_needed_if_net_capital_equals_sales_divided_by_0_8_B": 26.77421501018118,
+            "2030_target_gain_per10B_sales_with_full_incremental_net_capital_USD": 2.842938323763054
+          }
+        ]
+      },
+      {
+        "annualized_return": 0.15,
+        "2030_price_needed_USD": 100.52762905267535,
+        "incremental2030_equity_needed_B": 99.49670061657292,
+        "incremental2031_recurring_cash_if_no_upfront_cost_B": 7.586623422013685,
+        "illustrative_business_requirements": [
+          {
+            "incremental_consolidated_EBIT_margin": 0.2,
+            "tax_rate": 0.18,
+            "sales_to_net_investment": 0.8,
+            "2030_sales_needed_if_no_incremental_upfront_funding_B": 58.22651231446858,
+            "2030_sales_needed_if_net_capital_equals_sales_divided_by_0_8_B": 216.86910375226694,
+            "2030_target_gain_per10B_sales_with_full_incremental_net_capital_USD": 0.8326440748564466
+          },
+          {
+            "incremental_consolidated_EBIT_margin": 0.25,
+            "tax_rate": 0.18,
+            "sales_to_net_investment": 0.8,
+            "2030_sales_needed_if_no_incremental_upfront_funding_B": 43.97405258376285,
+            "2030_sales_needed_if_net_capital_equals_sales_divided_by_0_8_B": 98.25641472577219,
+            "2030_target_gain_per10B_sales_with_full_incremental_net_capital_USD": 1.83779119930975
+          },
+          {
+            "incremental_consolidated_EBIT_margin": 0.3,
+            "tax_rate": 0.18,
+            "sales_to_net_investment": 0.8,
+            "2030_sales_needed_if_no_incremental_upfront_funding_B": 35.32687677592459,
+            "2030_sales_needed_if_net_capital_equals_sales_divided_by_0_8_B": 63.51695101838697,
+            "2030_target_gain_per10B_sales_with_full_incremental_net_capital_USD": 2.842938323763054
+          }
+        ]
+      }
+    ]
+  },
+  "conclusion": "No fresh, source-supported cash-flow revision establishes material current mispricing. Interest-income improvement is too small. A genuinely new external-foundry thesis needs contract revenue, margins, required investment and timing that the reviewed disclosures do not supply. Do not use this analysis to relabel Intel as a high-conviction long or short.",
+  "shared_model_modified": false
+}

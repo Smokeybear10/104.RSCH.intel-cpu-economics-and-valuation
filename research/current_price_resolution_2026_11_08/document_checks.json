@@ -1,0 +1,29 @@
+[
+  {
+    "path": "/Users/thomasou/Documents/Codex/2026-11-02/lo/output/pdf/m37_intel_initial_screen.pdf",
+    "sha256": "76a47347d599aa361deaf57159e11b428960283302eb0a09c380e8dab5f9940d",
+    "pages": 10,
+    "words": 2815,
+    "links": 31,
+    "out_of_page_characters": 0,
+    "stale_active_policy_phrases": false
+  },
+  {
+    "path": "/Users/thomasou/Documents/Codex/2026-11-02/lo/output/pdf/m37_intel_defense_notes.pdf",
+    "sha256": "e091b6d90f6d8caa581719435403120e5015570aa5508fe70695f83bf6b7a38b",
+    "pages": 14,
+    "words": 5216,
+    "links": 43,
+    "out_of_page_characters": 0,
+    "stale_active_policy_phrases": false
+  },
+  {
+    "path": "/Users/thomasou/Documents/Codex/2026-11-02/lo/output/pdf/m37_intel_pitch_comparison.pdf",
+    "sha256": "ec36a221911c87011a6811d2acfb1ba8d816e2667a6c6b6599a9605ab9c1aa49",
+    "pages": 3,
+    "words": 816,
+    "links": 6,
+    "out_of_page_characters": 0,
+    "stale_active_policy_phrases": false
+  }
+]

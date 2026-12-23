@@ -1,0 +1,440 @@
+{
+  "schema_version": 1,
+  "status": "research_complete_for_publicly_visible_data",
+  "as_of_market_close": "2026-11-06",
+  "accessed_date": "2026-11-08",
+  "units": "USD million except per-share prices/EPS in USD, shares explicitly in millions, ratios in x and percentages explicitly labeled",
+  "purpose": "Auditable Intel-versus-AMD product-peer valuation cross-check. Descriptive multiples and expectations checks, not a target price or investment recommendation.",
+  "sources": {
+    "intc_q3_2026_10q": {
+      "url": "https://www.intc.com/filings-reports/all-sec-filings/content/0000050863-26-000191/0000050863-26-000191.pdf",
+      "kind": "primary_issuer_SEC_filing",
+      "filed": "2026-10-30",
+      "locators": {
+        "shares": "cover, common shares outstanding October 23, 2026",
+        "operations": "printed p.3, Consolidated Condensed Statements of Operations",
+        "balance_sheet": "printed p.5, Consolidated Condensed Balance Sheets",
+        "cash_flow": "printed p.6, Consolidated Condensed Statements of Cash Flows",
+        "escrow": "Note 4, Escrowed Shares Issued to the U.S. Government"
+      },
+      "accessed_date": "2026-11-08"
+    },
+    "intc_fy2025_10k": {
+      "url": "https://www.intc.com/filings-reports/all-sec-filings/content/0000050863-26-000011/intc-20251227.htm",
+      "kind": "primary_issuer_SEC_filing",
+      "filed": "2026-01-22",
+      "locators": {
+        "operations": "printed p.60, Consolidated Statements of Operations",
+        "cash_flow": "printed p.63, Consolidated Statements of Cash Flows",
+        "vendor_financing": "Note 5, Property, Plant and Equipment, extended-payment terms greater than 90 days"
+      },
+      "accessed_date": "2026-11-08"
+    },
+    "amd_q3_2026_10q": {
+      "url": "https://ir.amd.com/financial-information/sec-filings/content/0000002488-26-000191/0000002488-26-000191.pdf",
+      "kind": "primary_issuer_SEC_filing",
+      "filed": "2026-11-04",
+      "locators": {
+        "shares": "cover, common shares outstanding October 28, 2026",
+        "operations": "printed p.3, Condensed Consolidated Statements of Operations",
+        "balance_sheet": "printed p.5, Condensed Consolidated Balance Sheets",
+        "cash_flow": "printed p.6, Condensed Consolidated Statements of Cash Flows",
+        "debt": "printed p.18, Note 9",
+        "leases": "printed p.19, Note 10: operating lease present value 2,132; finance leases not material"
+      },
+      "accessed_date": "2026-11-08"
+    },
+    "amd_fy2025_10k": {
+      "url": "https://ir.amd.com/financial-information/sec-filings/content/0000002488-26-000018/amd-20251227.htm",
+      "kind": "primary_issuer_SEC_filing",
+      "filed": "2026-02-04",
+      "locators": {
+        "operations": "Consolidated Statements of Operations; 2025 net revenue 34,639 and operating income 3,694",
+        "cash_flow": "Consolidated Statements of Cash Flows: continuing-operations CFO 6,493, D&A 750, acquisition-related amortization 2,254, continuing capex 974"
+      },
+      "accessed_date": "2026-11-08"
+    },
+    "intc_price": {
+      "url": "https://stockanalysis.com/stocks/intc/history/",
+      "kind": "public_price_vendor",
+      "locator": "Historical Data, November 6, 2026 row; Close column, not After-hours",
+      "accessed_date": "2026-11-08"
+    },
+    "amd_price": {
+      "url": "https://stockanalysis.com/stocks/amd/history/",
+      "kind": "public_price_vendor",
+      "locator": "Historical Data, November 6, 2026 row; Close column, not After-hours",
+      "accessed_date": "2026-11-08"
+    },
+    "intc_consensus": {
+      "url": "https://stockanalysis.com/stocks/intc/forecast/",
+      "kind": "public_consensus_vendor",
+      "provider": "S&P Global Market Intelligence via StockAnalysis",
+      "last_updated": "2026-11-05",
+      "locator": "Financial Forecast: EPS Next Year and Revenue Next Year headline; fiscal-year table ends December 31, 2027; note explicitly identifies EPS as non-GAAP adjusted",
+      "accessed_date": "2026-11-08"
+    },
+    "amd_consensus": {
+      "url": "https://stockanalysis.com/stocks/amd/forecast/",
+      "kind": "public_consensus_vendor",
+      "provider": "S&P Global Market Intelligence via StockAnalysis",
+      "last_updated": "2026-11-06",
+      "locator": "Financial Forecast: EPS Next Year and Revenue Next Year headline; fiscal-year table ends December 31, 2027; note explicitly identifies EPS as non-GAAP adjusted",
+      "accessed_date": "2026-11-08"
+    },
+    "intc_vendor_stats": {
+      "url": "https://stockanalysis.com/stocks/intc/statistics/",
+      "kind": "public_standardized_vendor",
+      "locator": "Total Valuation, Enterprise Valuation, Income Statement, Balance Sheet",
+      "accessed_date": "2026-11-08"
+    },
+    "amd_vendor_stats": {
+      "url": "https://stockanalysis.com/stocks/amd/statistics/",
+      "kind": "public_standardized_vendor",
+      "locator": "Total Valuation, Enterprise Valuation, Income Statement, Balance Sheet",
+      "accessed_date": "2026-11-08"
+    }
+  },
+  "methodology": {
+    "TTM": "FY2025 + first nine months 2026 - first nine months 2025; both fiscal periods end September 26, 2026",
+    "market_cap": "November 6 regular close * latest primary cover common shares outstanding",
+    "simple_EV": "market_cap + short-term debt + long-term debt - cash equivalents - short-term investments",
+    "consolidated_EV_proxy": "simple_EV + book value of non-controlling interests; book NCI not market value",
+    "reported_operating_EBITDA_proxy": "GAAP operating income + cash-flow depreciation and amortization; not company-adjusted EBITDA and not vendor standardized EBITDA",
+    "cash_flow_crosscheck": "continuing CFO minus cash capex paid in both investing and financing sections; no partner or government financing offsets; not FCFF",
+    "forward_multiple": "regular-close price / same-provider FY2027 adjusted EPS; vendor labels forecast period end December 31, 2027, not independently calendarized",
+    "claim_consistency": "Primary EV excludes operating leases for both companies with rent retained in operating income. It is a transparent debt/cash screen, not a fully diluted enterprise valuation; finance leases, supply financing, derivative contingencies and valuation of NCI need full claim reconciliation for an executable valuation."
+  },
+  "companies": {
+    "INTC": {
+      "company": "Intel Corporation",
+      "peer_role": "integrated product designer and manufacturer; AMD is a product competition reference, not a pure foundry comparable",
+      "price": {
+        "usd": 56.28,
+        "date": "2026-11-06",
+        "session": "regular close 16:00 America/New_York",
+        "source": "intc_price",
+        "source_url": "https://stockanalysis.com/stocks/intc/history/"
+      },
+      "shares": {
+        "common_outstanding_million": 5315,
+        "as_of": "2026-10-23",
+        "source": "intc_q3_2026_10q",
+        "precision": "reported to nearest million; not weighted-average diluted shares",
+        "source_url": "https://www.intc.com/filings-reports/all-sec-filings/content/0000050863-26-000191/0000050863-26-000191.pdf"
+      },
+      "balance_sheet": {
+        "date": "2026-09-26",
+        "source": "intc_q3_2026_10q",
+        "cash_and_equivalents": 21846,
+        "short_term_investments": 32159,
+        "short_term_debt": 3817,
+        "long_term_debt": 46317,
+        "noncontrolling_interests_book": 16642,
+        "equity_investments_not_deducted_from_EV": 8798,
+        "escrow_share_derivative_liability_not_added_to_base_EV": 13705,
+        "source_url": "https://www.intc.com/filings-reports/all-sec-filings/content/0000050863-26-000191/0000050863-26-000191.pdf"
+      },
+      "raw_periods": {
+        "FY2025": {
+          "period_end": "2025-12-27",
+          "source": "intc_fy2025_10k",
+          "revenue": 52853,
+          "GAAP_operating_income": -2214,
+          "depreciation_CF": 10757,
+          "amortization_CF": 949,
+          "CFO": 9697,
+          "capex_investing_cash_outflow": 14646,
+          "capex_financing_cash_outflow": 3026,
+          "SBC_CF": 2434,
+          "source_url": "https://www.intc.com/filings-reports/all-sec-filings/content/0000050863-26-000011/intc-20251227.htm"
+        },
+        "9M2026": {
+          "period_end": "2026-09-26",
+          "source": "intc_q3_2026_10q",
+          "revenue": 46218,
+          "GAAP_operating_income": 1182,
+          "depreciation_CF": 8933,
+          "amortization_CF": 659,
+          "CFO": 13184,
+          "capex_investing_cash_outflow": 10216,
+          "capex_financing_cash_outflow": 1618,
+          "SBC_CF": 1894,
+          "source_url": "https://www.intc.com/filings-reports/all-sec-filings/content/0000050863-26-000191/0000050863-26-000191.pdf"
+        },
+        "9M2025": {
+          "period_end": "2025-09-27",
+          "source": "intc_q3_2026_10q",
+          "revenue": 39179,
+          "GAAP_operating_income": -2794,
+          "depreciation_CF": 7971,
+          "amortization_CF": 708,
+          "CFO": 5409,
+          "capex_investing_cash_outflow": 11158,
+          "capex_financing_cash_outflow": 2493,
+          "SBC_CF": 1896,
+          "source_url": "https://www.intc.com/filings-reports/all-sec-filings/content/0000050863-26-000191/0000050863-26-000191.pdf"
+        }
+      },
+      "consensus": {
+        "source": "intc_consensus",
+        "provider": "S&P Global Market Intelligence via StockAnalysis",
+        "provider_last_updated": "2026-11-05",
+        "FY2026_adjusted_EPS_usd": 1.49,
+        "FY2027_adjusted_EPS_usd": 1.8,
+        "FY2026_revenue_usd_million": 61820,
+        "FY2027_revenue_usd_million": 69270,
+        "FY2027_vendor_period_end": "2027-12-31",
+        "FY2028_adjusted_EPS_usd": null,
+        "FY2028_status": "not publicly visible; Upgrade-gated; no estimate inferred",
+        "accounting_basis": "explicitly non-GAAP adjusted EPS; analyst adjustment details and future diluted share counts are not displayed",
+        "source_url": "https://stockanalysis.com/stocks/intc/forecast/"
+      },
+      "public_vendor_snapshot_not_primary_calculation": {
+        "source": "intc_vendor_stats",
+        "market_cap": 299130,
+        "EV": 294950,
+        "revenue_TTM": 59890,
+        "operating_income_TTM": 6180,
+        "EBITDA_TTM": 19140,
+        "EV_sales": 4.92,
+        "EV_EBITDA": 15.41,
+        "EV_EBIT": 47.73,
+        "generic_forward_PE": 40.44,
+        "total_debt": 50130,
+        "cash_including_ST_investments": 54010,
+        "net_cash_displayed": 4180
+      },
+      "limitations": [
+        "Primary consolidated EBIT and cash-flow D&A retain GAAP restructuring/impairment and SBC expenses; this is not company-adjusted EBITDA.",
+        "Book NCI is a transparent proxy, not market value. Consolidated EBITDA includes minority-owned operations; the simple debt/cash EV alone understates claims against that denominator.",
+        "Base EV uses balance-sheet debt and does not separately capitalize leases, supplier financing, guarantees or escrow/warrant contingencies. The separately disclosed 13,705 escrow derivative cannot simply be added together with a fully diluted share count without tracing double-counting.",
+        "Current price, latest disclosed shares and quarter-end balances have different observation dates; no precise November 6 balance sheet exists publicly.",
+        "Cash capex includes investing and financing cash-flow lines once each. It excludes partner/government proceeds and finance-lease principal; not Intel adjusted FCF, parent-owner cash flow or unlevered FCFF.",
+        "FY2025 plus 9M2026 minus 9M2025 yields a trailing period beginning after the Altera deconsolidation. No divestiture proceeds are treated as recurring operating cash flow."
+      ],
+      "derived_TTM": {
+        "revenue": 59892,
+        "GAAP_operating_income": 1762,
+        "depreciation_CF": 11719,
+        "amortization_CF": 900,
+        "CFO": 17472,
+        "capex_investing_cash_outflow": 13704,
+        "capex_financing_cash_outflow": 2151,
+        "SBC_CF": 2432,
+        "period_start": "2025-09-28",
+        "period_end": "2026-09-26",
+        "D_and_A": 12619,
+        "reported_operating_EBITDA_proxy": 14381,
+        "gross_cash_capex": 15855,
+        "CFO_minus_gross_cash_capex": 1617,
+        "CFO_minus_gross_cash_capex_minus_SBC": -815,
+        "cash_capex_revenue_pct": 26.472650771388498,
+        "cash_capex_DA_ratio": 1.2564387035422775
+      },
+      "derived_valuation": {
+        "market_cap_usd_million": 299128.2,
+        "interest_bearing_balance_sheet_debt_usd_million": 50134,
+        "cash_plus_ST_investments_usd_million": 54005,
+        "simple_debt_cash_EV_usd_million": 295257.2,
+        "EV_with_book_NCI_usd_million": 311899.2,
+        "simple_EV_TTM_revenue": 4.929827021972884,
+        "simple_EV_TTM_reported_operating_EBITDA_proxy": 20.5310618176761,
+        "simple_EV_TTM_GAAP_operating_income": 167.56935300794552,
+        "EV_with_book_NCI_TTM_revenue": 5.207693848928071,
+        "EV_with_book_NCI_TTM_reported_operating_EBITDA_proxy": 21.688283151380293,
+        "EV_with_book_NCI_TTM_GAAP_operating_income": 177.01430192962542,
+        "price_FY2027_adjusted_EPS": 31.266666666666666,
+        "FY2027_vs_FY2026_EPS_growth_pct_from_rounded_inputs": 20.805369127516784,
+        "FY2027_vs_FY2026_revenue_growth_pct_from_rounded_inputs": 12.051116143642826,
+        "CFO_minus_gross_cash_capex_market_cap_pct": 0.5405708990325887,
+        "CFO_minus_gross_cash_capex_minus_SBC_market_cap_pct": -0.27245843086676547,
+        "current_EV_with_book_NCI_FY2027_consensus_revenue": 4.502659159809442
+      }
+    },
+    "AMD": {
+      "company": "Advanced Micro Devices, Inc.",
+      "peer_role": "fabless CPU/GPU product competitor; differs in AI growth, product mix and external manufacturing economics",
+      "price": {
+        "usd": 449.04,
+        "date": "2026-11-06",
+        "session": "regular close 16:00 America/New_York",
+        "source": "amd_price",
+        "source_url": "https://stockanalysis.com/stocks/amd/history/"
+      },
+      "shares": {
+        "common_outstanding_million": 1640.087251,
+        "as_of": "2026-10-28",
+        "source": "amd_q3_2026_10q",
+        "precision": "exact cover shares divided by 1,000,000; not weighted-average diluted shares",
+        "source_url": "https://ir.amd.com/financial-information/sec-filings/content/0000002488-26-000191/0000002488-26-000191.pdf"
+      },
+      "balance_sheet": {
+        "date": "2026-09-26",
+        "source": "amd_q3_2026_10q",
+        "cash_and_equivalents": 7404,
+        "short_term_investments": 8372,
+        "short_term_debt": 0,
+        "long_term_debt": 7079,
+        "noncontrolling_interests_book": 0,
+        "operating_lease_liabilities_not_added_to_base_EV": 2132,
+        "finance_lease_status": "not material per Note 10",
+        "source_url": "https://ir.amd.com/financial-information/sec-filings/content/0000002488-26-000191/0000002488-26-000191.pdf",
+        "noncontrolling_interests_basis": "No non-controlling-interest equity line in consolidated balance sheet; zero used for this screen."
+      },
+      "raw_periods": {
+        "FY2025": {
+          "period_end": "2025-12-27",
+          "source": "amd_fy2025_10k",
+          "revenue": 34639,
+          "GAAP_operating_income": 3694,
+          "depreciation_CF": 750,
+          "amortization_CF": 2254,
+          "CFO": 6493,
+          "capex_investing_cash_outflow": 974,
+          "capex_financing_cash_outflow": 0,
+          "SBC_CF": 1638,
+          "source_url": "https://ir.amd.com/financial-information/sec-filings/content/0000002488-26-000018/amd-20251227.htm"
+        },
+        "9M2026": {
+          "period_end": "2026-09-26",
+          "source": "amd_q3_2026_10q",
+          "revenue": 35166,
+          "GAAP_operating_income": 6298,
+          "depreciation_CF": 666,
+          "amortization_CF": 1629,
+          "CFO": 6523,
+          "capex_investing_cash_outflow": 1845,
+          "capex_financing_cash_outflow": 0,
+          "SBC_CF": 1513,
+          "source_url": "https://ir.amd.com/financial-information/sec-filings/content/0000002488-26-000191/0000002488-26-000191.pdf"
+        },
+        "9M2025": {
+          "period_end": "2025-09-27",
+          "source": "amd_q3_2026_10q",
+          "revenue": 24369,
+          "GAAP_operating_income": 1942,
+          "depreciation_CF": 556,
+          "amortization_CF": 1697,
+          "CFO": 4189,
+          "capex_investing_cash_outflow": 752,
+          "capex_financing_cash_outflow": 0,
+          "SBC_CF": 1152,
+          "source_url": "https://ir.amd.com/financial-information/sec-filings/content/0000002488-26-000191/0000002488-26-000191.pdf"
+        }
+      },
+      "consensus": {
+        "source": "amd_consensus",
+        "provider": "S&P Global Market Intelligence via StockAnalysis",
+        "provider_last_updated": "2026-11-06",
+        "FY2026_adjusted_EPS_usd": 8.09,
+        "FY2027_adjusted_EPS_usd": 17.64,
+        "FY2026_revenue_usd_million": 52240,
+        "FY2027_revenue_usd_million": 95710,
+        "FY2027_vendor_period_end": "2027-12-31",
+        "FY2028_adjusted_EPS_usd": null,
+        "FY2028_status": "not publicly visible; Upgrade-gated; no estimate inferred",
+        "accounting_basis": "explicitly non-GAAP adjusted EPS; analyst adjustment details and future diluted share counts are not displayed",
+        "source_url": "https://stockanalysis.com/stocks/amd/forecast/"
+      },
+      "public_vendor_snapshot_not_primary_calculation": {
+        "source": "amd_vendor_stats",
+        "market_cap": 736460,
+        "EV": 729900,
+        "revenue_TTM": 45440,
+        "operating_income_TTM": 8100,
+        "EBITDA_TTM": 11140,
+        "EV_sales": 16.06,
+        "EV_EBITDA": 65.5,
+        "EV_EBIT": 90.14,
+        "generic_forward_PE": 29.85,
+        "total_debt": 9210,
+        "cash_including_ST_investments": 15780,
+        "net_cash_displayed": 6570
+      },
+      "limitations": [
+        "Operating income, CFO and capex use continuing operations. Discontinued ZT Manufacturing CFO of 1,216 in FY2025 and 920 in 9M2025 are excluded from the TTM operating cash calculation.",
+        "depreciation_CF stores the filing line Depreciation and amortization; amortization_CF separately stores Amortization of acquisition-related intangibles. Sum both once.",
+        "A 2,132 operating-lease liability explains substantially all of the difference between debt-only EV and the rounded vendor EV. Rent is retained in reported operating costs.",
+        "AMD fabless capex excludes foundry suppliers capital spending, whose economics enter wafer purchase costs; low owned capex alone does not establish superior unit economics.",
+        "Common-share market value is not a fully diluted valuation of customer warrants and future share awards. Forward consensus EPS may embody a different diluted share assumption."
+      ],
+      "derived_TTM": {
+        "revenue": 45436,
+        "GAAP_operating_income": 8050,
+        "depreciation_CF": 860,
+        "amortization_CF": 2186,
+        "CFO": 8827,
+        "capex_investing_cash_outflow": 2067,
+        "capex_financing_cash_outflow": 0,
+        "SBC_CF": 1999,
+        "period_start": "2025-09-28",
+        "period_end": "2026-09-26",
+        "D_and_A": 3046,
+        "reported_operating_EBITDA_proxy": 11096,
+        "gross_cash_capex": 2067,
+        "CFO_minus_gross_cash_capex": 6760,
+        "CFO_minus_gross_cash_capex_minus_SBC": 4761,
+        "cash_capex_revenue_pct": 4.549256096487367,
+        "cash_capex_DA_ratio": 0.6785948785292186
+      },
+      "derived_valuation": {
+        "market_cap_usd_million": 736464.77918904,
+        "interest_bearing_balance_sheet_debt_usd_million": 7079,
+        "cash_plus_ST_investments_usd_million": 15776,
+        "simple_debt_cash_EV_usd_million": 727767.77918904,
+        "EV_with_book_NCI_usd_million": 727767.77918904,
+        "simple_EV_TTM_revenue": 16.017426252069722,
+        "simple_EV_TTM_reported_operating_EBITDA_proxy": 65.58830021530642,
+        "simple_EV_TTM_GAAP_operating_income": 90.40593530298634,
+        "EV_with_book_NCI_TTM_revenue": 16.017426252069722,
+        "EV_with_book_NCI_TTM_reported_operating_EBITDA_proxy": 65.58830021530642,
+        "EV_with_book_NCI_TTM_GAAP_operating_income": 90.40593530298634,
+        "price_FY2027_adjusted_EPS": 25.45578231292517,
+        "FY2027_vs_FY2026_EPS_growth_pct_from_rounded_inputs": 118.0469715698393,
+        "FY2027_vs_FY2026_revenue_growth_pct_from_rounded_inputs": 83.21209800918837,
+        "CFO_minus_gross_cash_capex_market_cap_pct": 0.9178986138948547,
+        "CFO_minus_gross_cash_capex_minus_SBC_market_cap_pct": 0.6464667604664798,
+        "current_EV_with_book_NCI_FY2027_consensus_revenue": 7.603884434113885
+      }
+    }
+  },
+  "comparison": {
+    "INTC_FY2027_adjusted_PE_premium_to_AMD_pct": 22.82736504543026,
+    "INTC_price_at_AMD_FY2027_PE_context_only": 45.820408163265306,
+    "INTC_FY2027_EPS_needed_at_56_28_for_AMD_PE": 2.2108925708177445,
+    "INTC_PE_at_40_entry_and_current_2027_consensus": 22.22222222222222,
+    "INTC_PE_at_40_discount_to_AMD_pct": -12.702654551933012,
+    "AMD_FY2027_EPS_at_which_PE_equals_INTC_current_PE": 14.361620469083157,
+    "interpretation": [
+      "Intel looks cheaper on sales and depreciation-added-back historical earnings; its reported GAAP operating EBIT multiple is actually higher because substantial capital/restructuring expenses depress current operating profit.",
+      "The cleanest available forward comparison does not support blanket cheapness: Intel is 31.3x FY2027 adjusted EPS versus AMD 25.5x, about a 22.8% premium at the same November 6 close.",
+      "AMD consensus assumes much faster growth. That growth forecast is a risk, not an achieved fact, and identical adjusted accounting labels do not make the businesses economically identical.",
+      "At the proposed $40 entry, Intel would be 22.2x the same consensus EPS, a roughly 12.7% discount to AMD. This supports discussing entry discipline; it does not prove $40 intrinsic value.",
+      "A peer multiple is a cross-check on the DCF. AMD multiple transfer to Intel Products plus a separate Foundry value is not defensible without external transfer-price, corporate-cost, minority-interest and capex reconciliation."
+    ]
+  },
+  "vendor_reconciliation": {
+    "INTC": "Vendor TTM operating income6,180 and EBITDA19,140 use a different standardized construction than primary GAAP EBIT1,762 and cash-flow D&A12,619. The public snapshot does not disclose the full bridge here; do not call either company-adjusted EBITDA or substitute it for the primary reported calculation. Vendor EV294,950 is about307 below the reproducible debt/cash EV295,257, before NCI. Vendor displayed net cash4,180 does not equal its rounded cash54,010 less debt50,130; the identity differs by300. Record and avoid silently blending these definitions.",
+    "AMD": "Vendor EV729,900 approximately reconciles to primary debt/cash EV727,768 plus operating lease liabilities2,132. Vendor EBIT8,100/EBITDA11,140 differ modestly from primary EBIT8,050/EBITDA11,096. CFO/FCF can also differ because provider snapshots may include discontinued operations.",
+    "forward_PE": "Generic vendor forward PE40.44/29.85 is preserved only as a reference and not labeled FY2027. Explicit FY2027 EPS produces31.27/25.46. Different forward horizons/accounting/updates may explain differences.",
+    "FY2028": "Same-provider adjusted FY2028 EPS is not visible without paid access. Not fetched, inferred or filled using another provider. Older MarketScreener2028EPS is excluded from the main peer pair because basis is not harmonized."
+  },
+  "not_in_scope": [
+    "No target-price increase or model override",
+    "No fabricated management interview, paid-terminal result, GAAP consensus estimate or FY2028 consensus",
+    "No raw licensed data, credentials or private interview output",
+    "No accounting claim that book NCI equals market value or debt-only EV equals fully diluted enterprise value"
+  ],
+  "verification": {
+    "status": "passed",
+    "checks": [
+      "EV identity including book NCI",
+      "EBIT plus D&A identity",
+      "gross cash capex includes both investing and financing once",
+      "FY2027 price/EPS recomputation",
+      "all raw periods map to primary source URLs"
+    ],
+    "note": "Recomputed from explicit stored inputs; public vendor accounting bridge is separately unresolved, not silently substituted."
+  }
+}

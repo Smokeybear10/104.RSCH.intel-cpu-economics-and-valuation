@@ -1,0 +1,1375 @@
+[
+  {
+    "sheet": "Valuation",
+    "range": "C3:K9",
+    "ndjson": "{\"kind\":\"table\",\"sheet\":\"Valuation\",\"address\":\"C3:K9\",\"rows\":7,\"cols\":9,\"values\":[[\"06 Nov 2026 | $ billions unless stated | core forecast; conditional LONG at $40 or below\",null,null,null,null,null,null,null,null],[null,null,null,null,null,null,null,null,null],[\"Investment judgment\",null,null,\"Conditional LONG at $40 or below\",null,null,null,null,null],[null,null,null,\"No new position at the Nov 6 close. The core operating assumptions remain forecasts.\",null,null,null,null,null],[null,null,null,null,null,null,null,null,null],[\"Reference price ($)\",56.28,null,\"Entry rule: higher-rate core return at least 15%; selected joint stress at least 12%.\",null,null,null,null,null],[\"December 2026 planning value ($)\",56.13928584556838,null,null,null,null,null,null,null]]}",
+    "values": [
+      [
+        "06 Nov 2026 | $ billions unless stated | core forecast; conditional LONG at $40 or below",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      [
+        "Investment judgment",
+        null,
+        null,
+        "Conditional LONG at $40 or below",
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      [
+        null,
+        null,
+        null,
+        "No new position at the Nov 6 close. The core operating assumptions remain forecasts.",
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      [
+        "Reference price ($)",
+        56.28,
+        null,
+        "Entry rule: higher-rate core return at least 15%; selected joint stress at least 12%.",
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      [
+        "December 2026 planning value ($)",
+        56.13928584556838,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    ],
+    "formulas": [
+      [
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      [
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      [
+        "",
+        "",
+        "",
+        "='Assumptions'!D30",
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      [
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      [
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      [
+        "",
+        "='Assumptions'!D5",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      [
+        "",
+        "=D40",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        ""
+      ]
+    ]
+  },
+  {
+    "sheet": "Valuation",
+    "range": "C38:K44",
+    "ndjson": "{\"kind\":\"table\",\"sheet\":\"Valuation\",\"address\":\"C38:K44\",\"rows\":7,\"cols\":9,\"values\":[[\"Equity value\",309.3274650090818,454.41053546366834,\"5.51B claims include the stated escrow and award allowances; no second derivative charge.\",null,null,null,null,null],[\"Planning share claims (billions)\",5.51,5.51,null,null,null,null,null,null],[\"Value per share ($)\",56.13928584556838,82.47015162680006,null,null,null,null,null,null],[null,null,null,null,null,null,null,null,null],[null,null,null,null,null,null,null,null,null],[\"Core case: 12% return ceiling ($)\",51.52444996033094,null,\"As of Nov 6: min($41.18 higher-rate core 15%, $40.45 joint 12%) rounded down to $40.\",null,null,null,null,null],[\"Selected joint: 12% ceiling ($)\",40.445931591445024,null,\"Fixed joint target ($)\",null,null,64.7378499644682,null,null]]}",
+    "values": [
+      [
+        "Equity value",
+        309.3274650090818,
+        454.41053546366834,
+        "5.51B claims include the stated escrow and award allowances; no second derivative charge.",
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      [
+        "Planning share claims (billions)",
+        5.51,
+        5.51,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      [
+        "Value per share ($)",
+        56.13928584556838,
+        82.47015162680006,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      [
+        "Core case: 12% return ceiling ($)",
+        51.52444996033094,
+        null,
+        "As of Nov 6: min($41.18 higher-rate core 15%, $40.45 joint 12%) rounded down to $40.",
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      [
+        "Selected joint: 12% ceiling ($)",
+        40.445931591445024,
+        null,
+        "Fixed joint target ($)",
+        null,
+        null,
+        64.7378499644682,
+        null,
+        null
+      ]
+    ],
+    "formulas": [
+      [
+        "",
+        "=SUM(D30:D37)",
+        "=SUM(E30:E37)",
+        "",
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      [
+        "",
+        "='Assumptions'!D11",
+        "='Assumptions'!D11",
+        "",
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      [
+        "",
+        "=D38/D39",
+        "=E38/E39",
+        "",
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      [
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      [
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      [
+        "",
+        "=E40/(1+12%)^'Assumptions'!D8",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      [
+        "",
+        "=I44/(1+12%)^'Assumptions'!D8",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        ""
+      ]
+    ]
+  },
+  {
+    "sheet": "Assumptions",
+    "range": "C26:F31",
+    "ndjson": "{\"kind\":\"table\",\"sheet\":\"Assumptions\",\"address\":\"C26:F31\",\"rows\":6,\"cols\":4,\"values\":[[\"2026 Other DCAI sales estimate\",5.05,null,\"2028-30 quarterly CPU timing allocates annual totals; it is not sourced cadence.\"],[\"2026 Other CCPG sales estimate\",4.598,null,null],[\"2026 Products sales estimate\",58.29169,null,\"10.625% uses trailing-cash ERP. The 11.555% method remains a valid sensitivity.\"],[null,null,null,null],[\"Investment judgment\",\"Conditional LONG at $40 or below\",null,null],[null,null,null,null]]}",
+    "values": [
+      [
+        "2026 Other DCAI sales estimate",
+        5.05,
+        null,
+        "2028-30 quarterly CPU timing allocates annual totals; it is not sourced cadence."
+      ],
+      [
+        "2026 Other CCPG sales estimate",
+        4.598,
+        null,
+        null
+      ],
+      [
+        "2026 Products sales estimate",
+        58.29169,
+        null,
+        "10.625% uses trailing-cash ERP. The 11.555% method remains a valid sensitivity."
+      ],
+      [
+        null,
+        null,
+        null,
+        null
+      ],
+      [
+        "Investment judgment",
+        "Conditional LONG at $40 or below",
+        null,
+        null
+      ],
+      [
+        null,
+        null,
+        null,
+        null
+      ]
+    ],
+    "formulas": [
+      [
+        "",
+        "",
+        "",
+        ""
+      ],
+      [
+        "",
+        "",
+        "",
+        ""
+      ],
+      [
+        "",
+        "='Sources'!F59+D24-'Sources'!F55+D25-'Sources'!F56+D26-'Sources'!F57+D27-'Sources'!F58",
+        "",
+        ""
+      ],
+      [
+        "",
+        "",
+        "",
+        ""
+      ],
+      [
+        "",
+        "",
+        "",
+        ""
+      ],
+      [
+        "",
+        "",
+        "",
+        ""
+      ]
+    ]
+  },
+  {
+    "sheet": "Sources",
+    "range": "C78:I80",
+    "ndjson": "{\"kind\":\"table\",\"sheet\":\"Sources\",\"address\":\"C78:I80\",\"rows\":3,\"cols\":7,\"values\":[[\"Selection chronology\",null,null,\"Previously favorable operations adopted on 06 Nov 2026 after all scenario values were known.\",null,null,null],[null,null,null,null,null,null,null],[\"Conditional entry rule\",null,null,\"Analyst judgment after reviewing cases. Not a 20% margin, probability or all-stress floor.\",null,null,null]]}",
+    "values": [
+      [
+        "Selection chronology",
+        null,
+        null,
+        "Previously favorable operations adopted on 06 Nov 2026 after all scenario values were known.",
+        null,
+        null,
+        null
+      ],
+      [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      [
+        "Conditional entry rule",
+        null,
+        null,
+        "Analyst judgment after reviewing cases. Not a 20% margin, probability or all-stress floor.",
+        null,
+        null,
+        null
+      ]
+    ],
+    "formulas": [
+      [
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      [
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      [
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        ""
+      ]
+    ]
+  },
+  {
+    "sheet": "Research checks",
+    "range": "C3:K30",
+    "ndjson": "{\"kind\":\"table\",\"sheet\":\"Research checks\",\"address\":\"C3:K30\",\"rows\":28,\"cols\":9,\"values\":[[\"06 Nov 2026 | Dated controls; operating forecast unchanged\",null,null,null,null,null,null,null,null],[null,null,null,null,null,null,null,null,null],[\"Cash required for the selected annual price return\",null,null,null,null,null,null,null,null],[null,null,null,null,null,null,null,null,null],[\"Input / result\",\"Core rate\",\"Higher rate\",null,null,null,null,null,null],[\"Reference price ($)\",56.28,56.28,null,null,null,null,null,null],[\"Holding period (years)\",4.1505817932922655,4.1505817932922655,null,null,null,null,null,null],[\"Annual price-return hurdle\",0.12,0.12,null,null,null,null,null,null],[\"Required December 2030 price ($)\",90.08189582091165,90.08189582091165,null,null,null,null,null,null],[\"Model December 2030 target ($)\",82.47015162680006,73.56082736404235,null,null,null,null,null,null],[\"Operating discount rate\",0.10625,0.11555,null,null,null,null,null,null],[\"Added cash stream annual growth\",0.03,0.03,null,null,null,null,null,null],[\"Planning share claims (billions)\",5.51,5.51,null,null,null,null,null,null],[null,null,null,null,null,null,null,null,null],[\"Required price uplift ($)\",7.611744194111594,16.5210684568693,null,null,null,null,null,null],[\"Extra normalized 2031 cash ($B)\",3.19797917635356,7.78770950973328,null,null,null,null,null,null],[\"Core normalized 2031 cash ($B)\",20.725520150940934,20.725520150940934,null,null,null,null,null,null],[\"Required 2031 cash equivalent ($B)\",23.923499327294493,28.513229660674213,null,null,null,null,null,null],[\"Increase vs core normalized cash\",0.15430151586368618,0.375754598823891,null,null,null,null,null,null],[null,null,null,null,null,null,null,null,null],[\"The added cash starts in 2031 and grows at 3% in perpetuity. The original cash path is retained.\",null,null,null,null,null,null,null,null],[\"This cash equivalent is a decision threshold, not a forecast or a unique market expectation.\",null,null,null,null,null,null,null,null],[\"The higher-rate target is a dated control. Rebuild it after operating inputs change.\",null,null,null,null,null,null,null,null],[null,null,null,null,null,null,null,null,null],[\"Packaging margins do not close the return gap\",null,null,null,null,null,null,null,null],[null,null,null,null,null,null,null,null,null],[\"Program margin from 2030\",\"Core target ($)\",\"Core annual\",\"Higher target ($)\",\"Higher annual\",null,null,null,null],[\"20% from 2030\",81.2680579178282,0.09255723940933902,72.48554344192435,0.06286368257252883,null,null,null,null]]}",
+    "values": [
+      [
+        "06 Nov 2026 | Dated controls; operating forecast unchanged",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      [
+        "Cash required for the selected annual price return",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      [
+        "Input / result",
+        "Core rate",
+        "Higher rate",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      [
+        "Reference price ($)",
+        56.28,
+        56.28,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      [
+        "Holding period (years)",
+        4.1505817932922655,
+        4.1505817932922655,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      [
+        "Annual price-return hurdle",
+        0.12,
+        0.12,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      [
+        "Required December 2030 price ($)",
+        90.08189582091165,
+        90.08189582091165,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      [
+        "Model December 2030 target ($)",
+        82.47015162680006,
+        73.56082736404235,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      [
+        "Operating discount rate",
+        0.10625,
+        0.11555,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      [
+        "Added cash stream annual growth",
+        0.03,
+        0.03,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      [
+        "Planning share claims (billions)",
+        5.51,
+        5.51,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      [
+        "Required price uplift ($)",
+        7.611744194111594,
+        16.5210684568693,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      [
+        "Extra normalized 2031 cash ($B)",
+        3.19797917635356,
+        7.78770950973328,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      [
+        "Core normalized 2031 cash ($B)",
+        20.725520150940934,
+        20.725520150940934,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      [
+        "Required 2031 cash equivalent ($B)",
+        23.923499327294493,
+        28.513229660674213,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      [
+        "Increase vs core normalized cash",
+        0.15430151586368618,
+        0.375754598823891,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      [
+        "The added cash starts in 2031 and grows at 3% in perpetuity. The original cash path is retained.",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      [
+        "This cash equivalent is a decision threshold, not a forecast or a unique market expectation.",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      [
+        "The higher-rate target is a dated control. Rebuild it after operating inputs change.",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      [
+        "Packaging margins do not close the return gap",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      [
+        "Program margin from 2030",
+        "Core target ($)",
+        "Core annual",
+        "Higher target ($)",
+        "Higher annual",
+        null,
+        null,
+        null,
+        null
+      ],
+      [
+        "20% from 2030",
+        81.2680579178282,
+        0.09255723940933902,
+        72.48554344192435,
+        0.06286368257252883,
+        null,
+        null,
+        null,
+        null
+      ]
+    ],
+    "formulas": [
+      [
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      [
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      [
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      [
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      [
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      [
+        "",
+        "='Assumptions'!D5",
+        "=D8",
+        "",
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      [
+        "",
+        "='Assumptions'!D8",
+        "=D9",
+        "",
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      [
+        "",
+        "",
+        "=D10",
+        "",
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      [
+        "",
+        "=D8*(1+D10)^D9",
+        "=D11",
+        "",
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      [
+        "",
+        "='Valuation'!D10",
+        "='Sources'!F88",
+        "",
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      [
+        "",
+        "='Assumptions'!D9",
+        "='Sources'!F87",
+        "",
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      [
+        "",
+        "='Assumptions'!D10",
+        "=D14",
+        "",
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      [
+        "",
+        "='Assumptions'!D11",
+        "=D15",
+        "",
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      [
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      [
+        "",
+        "=D11-D12",
+        "=E11-E12",
+        "",
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      [
+        "",
+        "=D17*D15*(D13-D14)",
+        "=E17*E15*(E13-E14)",
+        "",
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      [
+        "",
+        "='Annual model'!J55-'Annual model'!J52-'Annual model'!J53+'Annual model'!J54",
+        "=D19",
+        "",
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      [
+        "",
+        "=SUM(D18:D19)",
+        "=SUM(E18:E19)",
+        "",
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      [
+        "",
+        "=D18/D19",
+        "=E18/E19",
+        "",
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      [
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      [
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      [
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      [
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      [
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      [
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      [
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      [
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      [
+        "",
+        "='Sources'!F91",
+        "=(D30/$D$8)^(1/$D$9)-1",
+        "='Sources'!G91",
+        "=(F30/$D$8)^(1/$D$9)-1",
+        "",
+        "",
+        "",
+        ""
+      ]
+    ]
+  },
+  {
+    "sheet": "Peer valuation",
+    "range": "C25:J34",
+    "ndjson": "{\"kind\":\"table\",\"sheet\":\"Peer valuation\",\"address\":\"C25:J34\",\"rows\":10,\"cols\":8,\"values\":[[\"Closest product competitor | same-year adjusted earnings\",\"Closest product competitor | same-year adjusted earnings\",\"Closest product competitor | same-year adjusted earnings\",\"Closest product competitor | same-year adjusted earnings\",\"Closest product competitor | same-year adjusted earnings\",\"Closest product competitor | same-year adjusted earnings\",\"Closest product competitor | same-year adjusted earnings\",\"Closest product competitor | same-year adjusted earnings\"],[null,null,null,null,null,null,null,null],[\"Intel FY2027 adjusted EPS\",\"Intel FY2027 adjusted EPS\",\"Intel FY2027 adjusted EPS\",1.8,\"Intel is cheaper on trailing EBITDA but more expensive on 2027 adjusted earnings. The forward comparison does not establish current-price cheapness.\",\"Intel is cheaper on trailing EBITDA but more expensive on 2027 adjusted earnings. The forward comparison does not establish current-price cheapness.\",\"Intel is cheaper on trailing EBITDA but more expensive on 2027 adjusted earnings. The forward comparison does not establish current-price cheapness.\",\"Intel is cheaper on trailing EBITDA but more expensive on 2027 adjusted earnings. The forward comparison does not establish current-price cheapness.\"],[\"AMD FY2027 adjusted EPS\",\"AMD FY2027 adjusted EPS\",\"AMD FY2027 adjusted EPS\",17.64,\"Intel is cheaper on trailing EBITDA but more expensive on 2027 adjusted earnings. The forward comparison does not establish current-price cheapness.\",\"Intel is cheaper on trailing EBITDA but more expensive on 2027 adjusted earnings. The forward comparison does not establish current-price cheapness.\",\"Intel is cheaper on trailing EBITDA but more expensive on 2027 adjusted earnings. The forward comparison does not establish current-price cheapness.\",\"Intel is cheaper on trailing EBITDA but more expensive on 2027 adjusted earnings. The forward comparison does not establish current-price cheapness.\"],[\"Intel P/E premium to AMD\",\"Intel P/E premium to AMD\",\"Intel P/E premium to AMD\",0.2282736504543026,\"Equal-multiple price is a mechanical sensitivity, not a target. AMD has different GPU growth, margins and manufacturing economics.\",\"Equal-multiple price is a mechanical sensitivity, not a target. AMD has different GPU growth, margins and manufacturing economics.\",\"Equal-multiple price is a mechanical sensitivity, not a target. AMD has different GPU growth, margins and manufacturing economics.\",\"Equal-multiple price is a mechanical sensitivity, not a target. AMD has different GPU growth, margins and manufacturing economics.\"],[\"Intel price at AMD multiple (diagnostic)\",\"Intel price at AMD multiple (diagnostic)\",\"Intel price at AMD multiple (diagnostic)\",45.820408163265306,\"Equal-multiple price is a mechanical sensitivity, not a target. AMD has different GPU growth, margins and manufacturing economics.\",\"Equal-multiple price is a mechanical sensitivity, not a target. AMD has different GPU growth, margins and manufacturing economics.\",\"Equal-multiple price is a mechanical sensitivity, not a target. AMD has different GPU growth, margins and manufacturing economics.\",\"Equal-multiple price is a mechanical sensitivity, not a target. AMD has different GPU growth, margins and manufacturing economics.\"],[\"Intel EPS needed at AMD multiple\",\"Intel EPS needed at AMD multiple\",\"Intel EPS needed at AMD multiple\",2.2108925708177445,\"Entry input ($)\",40,null,null],[\"Intel P/E at proposed entry\",\"Intel P/E at proposed entry\",\"Intel P/E at proposed entry\",22.22222222222222,null,null,null,null],[\"Discount to AMD at proposed entry\",\"Discount to AMD at proposed entry\",\"Discount to AMD at proposed entry\",0.12702654551933013,\"The $82.47 target remains a December 2030 APV result. Do not apply today’s trailing peer multiple to Intel’s 2030 earnings.\",\"The $82.47 target remains a December 2030 APV result. Do not apply today’s trailing peer multiple to Intel’s 2030 earnings.\",\"The $82.47 target remains a December 2030 APV result. Do not apply today’s trailing peer multiple to Intel’s 2030 earnings.\",\"The $82.47 target remains a December 2030 APV result. Do not apply today’s trailing peer multiple to Intel’s 2030 earnings.\"],[null,null,null,null,\"The $82.47 target remains a December 2030 APV result. Do not apply today’s trailing peer multiple to Intel’s 2030 earnings.\",\"The $82.47 target remains a December 2030 APV result. Do not apply today’s trailing peer multiple to Intel’s 2030 earnings.\",\"The $82.47 target remains a December 2030 APV result. Do not apply today’s trailing peer multiple to Intel’s 2030 earnings.\",\"The $82.47 target remains a December 2030 APV result. Do not apply today’s trailing peer multiple to Intel’s 2030 earnings.\"]]}",
+    "values": [
+      [
+        "Closest product competitor | same-year adjusted earnings",
+        "Closest product competitor | same-year adjusted earnings",
+        "Closest product competitor | same-year adjusted earnings",
+        "Closest product competitor | same-year adjusted earnings",
+        "Closest product competitor | same-year adjusted earnings",
+        "Closest product competitor | same-year adjusted earnings",
+        "Closest product competitor | same-year adjusted earnings",
+        "Closest product competitor | same-year adjusted earnings"
+      ],
+      [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      [
+        "Intel FY2027 adjusted EPS",
+        "Intel FY2027 adjusted EPS",
+        "Intel FY2027 adjusted EPS",
+        1.8,
+        "Intel is cheaper on trailing EBITDA but more expensive on 2027 adjusted earnings. The forward comparison does not establish current-price cheapness.",
+        "Intel is cheaper on trailing EBITDA but more expensive on 2027 adjusted earnings. The forward comparison does not establish current-price cheapness.",
+        "Intel is cheaper on trailing EBITDA but more expensive on 2027 adjusted earnings. The forward comparison does not establish current-price cheapness.",
+        "Intel is cheaper on trailing EBITDA but more expensive on 2027 adjusted earnings. The forward comparison does not establish current-price cheapness."
+      ],
+      [
+        "AMD FY2027 adjusted EPS",
+        "AMD FY2027 adjusted EPS",
+        "AMD FY2027 adjusted EPS",
+        17.64,
+        "Intel is cheaper on trailing EBITDA but more expensive on 2027 adjusted earnings. The forward comparison does not establish current-price cheapness.",
+        "Intel is cheaper on trailing EBITDA but more expensive on 2027 adjusted earnings. The forward comparison does not establish current-price cheapness.",
+        "Intel is cheaper on trailing EBITDA but more expensive on 2027 adjusted earnings. The forward comparison does not establish current-price cheapness.",
+        "Intel is cheaper on trailing EBITDA but more expensive on 2027 adjusted earnings. The forward comparison does not establish current-price cheapness."
+      ],
+      [
+        "Intel P/E premium to AMD",
+        "Intel P/E premium to AMD",
+        "Intel P/E premium to AMD",
+        0.2282736504543026,
+        "Equal-multiple price is a mechanical sensitivity, not a target. AMD has different GPU growth, margins and manufacturing economics.",
+        "Equal-multiple price is a mechanical sensitivity, not a target. AMD has different GPU growth, margins and manufacturing economics.",
+        "Equal-multiple price is a mechanical sensitivity, not a target. AMD has different GPU growth, margins and manufacturing economics.",
+        "Equal-multiple price is a mechanical sensitivity, not a target. AMD has different GPU growth, margins and manufacturing economics."
+      ],
+      [
+        "Intel price at AMD multiple (diagnostic)",
+        "Intel price at AMD multiple (diagnostic)",
+        "Intel price at AMD multiple (diagnostic)",
+        45.820408163265306,
+        "Equal-multiple price is a mechanical sensitivity, not a target. AMD has different GPU growth, margins and manufacturing economics.",
+        "Equal-multiple price is a mechanical sensitivity, not a target. AMD has different GPU growth, margins and manufacturing economics.",
+        "Equal-multiple price is a mechanical sensitivity, not a target. AMD has different GPU growth, margins and manufacturing economics.",
+        "Equal-multiple price is a mechanical sensitivity, not a target. AMD has different GPU growth, margins and manufacturing economics."
+      ],
+      [
+        "Intel EPS needed at AMD multiple",
+        "Intel EPS needed at AMD multiple",
+        "Intel EPS needed at AMD multiple",
+        2.2108925708177445,
+        "Entry input ($)",
+        40,
+        null,
+        null
+      ],
+      [
+        "Intel P/E at proposed entry",
+        "Intel P/E at proposed entry",
+        "Intel P/E at proposed entry",
+        22.22222222222222,
+        null,
+        null,
+        null,
+        null
+      ],
+      [
+        "Discount to AMD at proposed entry",
+        "Discount to AMD at proposed entry",
+        "Discount to AMD at proposed entry",
+        0.12702654551933013,
+        "The $82.47 target remains a December 2030 APV result. Do not apply today’s trailing peer multiple to Intel’s 2030 earnings.",
+        "The $82.47 target remains a December 2030 APV result. Do not apply today’s trailing peer multiple to Intel’s 2030 earnings.",
+        "The $82.47 target remains a December 2030 APV result. Do not apply today’s trailing peer multiple to Intel’s 2030 earnings.",
+        "The $82.47 target remains a December 2030 APV result. Do not apply today’s trailing peer multiple to Intel’s 2030 earnings."
+      ],
+      [
+        null,
+        null,
+        null,
+        null,
+        "The $82.47 target remains a December 2030 APV result. Do not apply today’s trailing peer multiple to Intel’s 2030 earnings.",
+        "The $82.47 target remains a December 2030 APV result. Do not apply today’s trailing peer multiple to Intel’s 2030 earnings.",
+        "The $82.47 target remains a December 2030 APV result. Do not apply today’s trailing peer multiple to Intel’s 2030 earnings.",
+        "The $82.47 target remains a December 2030 APV result. Do not apply today’s trailing peer multiple to Intel’s 2030 earnings."
+      ]
+    ],
+    "formulas": [
+      [
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      [
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      [
+        "",
+        "",
+        "",
+        "='Peer inputs'!D20",
+        "",
+        "",
+        "",
+        ""
+      ],
+      [
+        "",
+        "",
+        "",
+        "='Peer inputs'!E20",
+        "",
+        "",
+        "",
+        ""
+      ],
+      [
+        "",
+        "",
+        "",
+        "=I8/I9-1",
+        "",
+        "",
+        "",
+        ""
+      ],
+      [
+        "",
+        "",
+        "",
+        "=I9*F27",
+        "",
+        "",
+        "",
+        ""
+      ],
+      [
+        "",
+        "",
+        "",
+        "=E8/I9",
+        "",
+        "",
+        "",
+        ""
+      ],
+      [
+        "",
+        "",
+        "",
+        "=$H$31/F27",
+        "",
+        "",
+        "",
+        ""
+      ],
+      [
+        "",
+        "",
+        "",
+        "=1-F32/I9",
+        "",
+        "",
+        "",
+        ""
+      ],
+      [
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        ""
+      ]
+    ]
+  },
+  {
+    "sheet": "DCF cross-checks",
+    "range": "C44:J46",
+    "ndjson": "{\"kind\":\"table\",\"sheet\":\"DCF cross-checks\",\"address\":\"C44:J46\",\"rows\":3,\"cols\":8,\"values\":[[\"These are valuation sensitivities, not confidence intervals. No peer multiple is added to the parent DCF; doing so could double-count internal manufacturing and minority claims.\",\"These are valuation sensitivities, not confidence intervals. No peer multiple is added to the parent DCF; doing so could double-count internal manufacturing and minority claims.\",\"These are valuation sensitivities, not confidence intervals. No peer multiple is added to the parent DCF; doing so could double-count internal manufacturing and minority claims.\",\"These are valuation sensitivities, not confidence intervals. No peer multiple is added to the parent DCF; doing so could double-count internal manufacturing and minority claims.\",\"These are valuation sensitivities, not confidence intervals. No peer multiple is added to the parent DCF; doing so could double-count internal manufacturing and minority claims.\",\"These are valuation sensitivities, not confidence intervals. No peer multiple is added to the parent DCF; doing so could double-count internal manufacturing and minority claims.\",\"These are valuation sensitivities, not confidence intervals. No peer multiple is added to the parent DCF; doing so could double-count internal manufacturing and minority claims.\",\"These are valuation sensitivities, not confidence intervals. No peer multiple is added to the parent DCF; doing so could double-count internal manufacturing and minority claims.\"],[\"Sources: existing Annual model, Assumptions and Valuation sheets. Python valuation_analysis.py independently reproduces all 32 output cells; primary peer sources are in Peer inputs.\",\"Sources: existing Annual model, Assumptions and Valuation sheets. Python valuation_analysis.py independently reproduces all 32 output cells; primary peer sources are in Peer inputs.\",\"Sources: existing Annual model, Assumptions and Valuation sheets. Python valuation_analysis.py independently reproduces all 32 output cells; primary peer sources are in Peer inputs.\",\"Sources: existing Annual model, Assumptions and Valuation sheets. Python valuation_analysis.py independently reproduces all 32 output cells; primary peer sources are in Peer inputs.\",\"Sources: existing Annual model, Assumptions and Valuation sheets. Python valuation_analysis.py independently reproduces all 32 output cells; primary peer sources are in Peer inputs.\",\"Sources: existing Annual model, Assumptions and Valuation sheets. Python valuation_analysis.py independently reproduces all 32 output cells; primary peer sources are in Peer inputs.\",\"Sources: existing Annual model, Assumptions and Valuation sheets. Python valuation_analysis.py independently reproduces all 32 output cells; primary peer sources are in Peer inputs.\",\"Sources: existing Annual model, Assumptions and Valuation sheets. Python valuation_analysis.py independently reproduces all 32 output cells; primary peer sources are in Peer inputs.\"],[\"Text commentary describes the frozen reference inputs. Formulas recalculate when blue inputs change; the adopted entry policy remains on the original Valuation sheet.\",\"Text commentary describes the frozen reference inputs. Formulas recalculate when blue inputs change; the adopted entry policy remains on the original Valuation sheet.\",\"Text commentary describes the frozen reference inputs. Formulas recalculate when blue inputs change; the adopted entry policy remains on the original Valuation sheet.\",\"Text commentary describes the frozen reference inputs. Formulas recalculate when blue inputs change; the adopted entry policy remains on the original Valuation sheet.\",\"Text commentary describes the frozen reference inputs. Formulas recalculate when blue inputs change; the adopted entry policy remains on the original Valuation sheet.\",\"Text commentary describes the frozen reference inputs. Formulas recalculate when blue inputs change; the adopted entry policy remains on the original Valuation sheet.\",\"Text commentary describes the frozen reference inputs. Formulas recalculate when blue inputs change; the adopted entry policy remains on the original Valuation sheet.\",\"Text commentary describes the frozen reference inputs. Formulas recalculate when blue inputs change; the adopted entry policy remains on the original Valuation sheet.\"]]}",
+    "values": [
+      [
+        "These are valuation sensitivities, not confidence intervals. No peer multiple is added to the parent DCF; doing so could double-count internal manufacturing and minority claims.",
+        "These are valuation sensitivities, not confidence intervals. No peer multiple is added to the parent DCF; doing so could double-count internal manufacturing and minority claims.",
+        "These are valuation sensitivities, not confidence intervals. No peer multiple is added to the parent DCF; doing so could double-count internal manufacturing and minority claims.",
+        "These are valuation sensitivities, not confidence intervals. No peer multiple is added to the parent DCF; doing so could double-count internal manufacturing and minority claims.",
+        "These are valuation sensitivities, not confidence intervals. No peer multiple is added to the parent DCF; doing so could double-count internal manufacturing and minority claims.",
+        "These are valuation sensitivities, not confidence intervals. No peer multiple is added to the parent DCF; doing so could double-count internal manufacturing and minority claims.",
+        "These are valuation sensitivities, not confidence intervals. No peer multiple is added to the parent DCF; doing so could double-count internal manufacturing and minority claims.",
+        "These are valuation sensitivities, not confidence intervals. No peer multiple is added to the parent DCF; doing so could double-count internal manufacturing and minority claims."
+      ],
+      [
+        "Sources: existing Annual model, Assumptions and Valuation sheets. Python valuation_analysis.py independently reproduces all 32 output cells; primary peer sources are in Peer inputs.",
+        "Sources: existing Annual model, Assumptions and Valuation sheets. Python valuation_analysis.py independently reproduces all 32 output cells; primary peer sources are in Peer inputs.",
+        "Sources: existing Annual model, Assumptions and Valuation sheets. Python valuation_analysis.py independently reproduces all 32 output cells; primary peer sources are in Peer inputs.",
+        "Sources: existing Annual model, Assumptions and Valuation sheets. Python valuation_analysis.py independently reproduces all 32 output cells; primary peer sources are in Peer inputs.",
+        "Sources: existing Annual model, Assumptions and Valuation sheets. Python valuation_analysis.py independently reproduces all 32 output cells; primary peer sources are in Peer inputs.",
+        "Sources: existing Annual model, Assumptions and Valuation sheets. Python valuation_analysis.py independently reproduces all 32 output cells; primary peer sources are in Peer inputs.",
+        "Sources: existing Annual model, Assumptions and Valuation sheets. Python valuation_analysis.py independently reproduces all 32 output cells; primary peer sources are in Peer inputs.",
+        "Sources: existing Annual model, Assumptions and Valuation sheets. Python valuation_analysis.py independently reproduces all 32 output cells; primary peer sources are in Peer inputs."
+      ],
+      [
+        "Text commentary describes the frozen reference inputs. Formulas recalculate when blue inputs change; the adopted entry policy remains on the original Valuation sheet.",
+        "Text commentary describes the frozen reference inputs. Formulas recalculate when blue inputs change; the adopted entry policy remains on the original Valuation sheet.",
+        "Text commentary describes the frozen reference inputs. Formulas recalculate when blue inputs change; the adopted entry policy remains on the original Valuation sheet.",
+        "Text commentary describes the frozen reference inputs. Formulas recalculate when blue inputs change; the adopted entry policy remains on the original Valuation sheet.",
+        "Text commentary describes the frozen reference inputs. Formulas recalculate when blue inputs change; the adopted entry policy remains on the original Valuation sheet.",
+        "Text commentary describes the frozen reference inputs. Formulas recalculate when blue inputs change; the adopted entry policy remains on the original Valuation sheet.",
+        "Text commentary describes the frozen reference inputs. Formulas recalculate when blue inputs change; the adopted entry policy remains on the original Valuation sheet.",
+        "Text commentary describes the frozen reference inputs. Formulas recalculate when blue inputs change; the adopted entry policy remains on the original Valuation sheet."
+      ]
+    ],
+    "formulas": [
+      [
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      [
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      [
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        ""
+      ]
+    ]
+  }
+]

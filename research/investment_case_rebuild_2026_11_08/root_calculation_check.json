@@ -1,0 +1,10 @@
+{
+  "checked_utc": "2026-11-08T21:44:22.445867+00:00",
+  "result": "PASS",
+  "checks": [
+    "All nine EPS presentation rows divide by planning shares correctly",
+    "Four operating cash bridges reconcile",
+    "2030 equity / owner cash and forward operating value / cash reconcile"
+  ],
+  "limitations": "This validates presentation arithmetic, not forecast probability or an investment edge. Existing full model verification is retained; no operating inputs changed."
+}

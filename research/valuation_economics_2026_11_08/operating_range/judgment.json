@@ -1,0 +1,69 @@
+{
+  "as_of": "2026-11-08",
+  "decision": "Do not upgrade the incumbent long to high conviction and do not replace it with an 'earnings beats do not create cash' short. The primary sources support a growing CPU business and genuine operating leverage, but they do not establish that Intel captures enough of that growth at durable margins to produce a large margin of safety at $56.28. Continued share loss alone still leaves a positive conditional long return in the incumbent model. The strongest improvement is to make the share, ASP and consolidated-profit conditions explicit.",
+  "what_is_new": [
+    "An independently assembled 2026 CPU anchor and three 2027-30 operating mechanisms, with separate post-2030 continuations and responsive physical investment.",
+    "A direct share-versus-ASP hurdle: if 2027 CPU revenue is $31.739B and shipment share 42%, market units rise 30%/20%/10% in 2028-30, and share reaches 33%, annual ASP growth must average 11.97% to reach the incumbent $60.071B CPU forecast. At 40% share it needs 5.01%. Those are conditional identities, not forecasts.",
+    "A continued-share-loss control preserves incumbent CPU margins, all other operating profits, $124.5B near-term capex and incumbent post-2030 growth. At shares 42%/39%/36%/33% and inherited 2028-30 ASP growth 8%/4%/2%, the 2030 target is $70.58 at 10.625% and $62.95 at 11.555%.",
+    "A separate manual arithmetic check reproduces both isolated controls and all four ASP hurdles."
+  ],
+  "why_reference_is_a_comparison_not_a_new_expected_base": {
+    "evidence_favoring_lower_capture": "Intel's own reported server unit growth lags industry estimates; TrendForce expects further shipment-share loss; AMD's current written outlook expects server revenue to double in 2027. New Intel supply remains constrained. ASP gains largely reflect richer products and also carry higher unit costs. These facts favor explicitly allowing share loss and fading scarcity/mix effects.",
+    "evidence_against_treating_downside_as_expected": "Intel's current product profits are high and yields, costs and output are improving. New server products are shipping or sampling. Both Intel and AMD foresee a much larger CPU market. Customer deposits show some real long-term arrangements. Supply investment can produce valuable later output rather than permanent cash destruction.",
+    "not_identified": "No reviewed source identifies 2028-30 market-unit deceleration, a 33% or 30% Intel shipment share, a perpetual 32% CPU margin, the complete external-program cash economics, or the joint probability of these events. The reference uses those forward judgments openly. It does not become more likely because it produces a disappointing return.",
+    "margin_anchor": "With an assumed 20% Other-DCAI margin, Q3 CPU residual margin is approximately 46.6% and YTD approximately 41.7%. The incumbent 2030 CPU margin around 44.1% is within that contemporaneous residual range. The 20% Other margin is not disclosed, and neither residual proves durability. A 35% or 40% ceiling cannot be claimed as an observed economic limit."
+  },
+  "conditional_range_at_0_8_turnover": {
+    "supply_disappointment": {
+      "sales2030_B": 70.9478251477,
+      "EBIT2030_B": 10.5477986989,
+      "target2030_core_rate_USD": 14.5846616848,
+      "target2030_higher_rate_USD": 12.7564161183
+    },
+    "slowing_market_reference": {
+      "sales2030_B": 104.6443871199,
+      "EBIT2030_B": 28.9228880478,
+      "target2030_core_rate_USD": 54.2004607612,
+      "target2030_higher_rate_USD": 48.4234319271
+    },
+    "execution_upside": {
+      "sales2030_B": 150.5628646799,
+      "EBIT2030_B": 52.984000785,
+      "target2030_core_rate_USD": 110.2233849211,
+      "target2030_higher_rate_USD": 98.3255813083
+    },
+    "classification": "Unweighted conditional cash-policy outputs. No statistical confidence band, expected target or fully validated financing plan is claimed."
+  },
+  "why_adverse_is_far_below_prior_53_43_case": {
+    "comparable_rate": 0.11555,
+    "prior_selected_target_USD": 53.4293348395,
+    "new_adverse_target_USD": 12.7564161183,
+    "prior_selected_2030_CPU_B": 49.8778348368,
+    "new_adverse_2030_CPU_B": 26.0109673133,
+    "prior_selected_2030_EBIT_B": 33.0415428982,
+    "new_adverse_2030_EBIT_B": 10.5477986989,
+    "prior_selected_2030_CPU_margin": 0.4294135859,
+    "new_adverse_2030_CPU_margin": 0.32,
+    "prior_selected_whole_Foundry_plus_packaging_EBIT2030_B": 3.675,
+    "new_adverse_whole_Foundry_plus_packaging_EBIT2030_B": -3.0,
+    "prior_selected_near_capex_B": 124.5,
+    "new_adverse_near_capex_B": 100.0,
+    "meaning": "The prior selected case was a slower-growth but still highly profitable recovery. The new adverse mechanism adds lasting customer displacement, fading pricing, lower retained margins and incomplete factory recovery. Its low value is not newly discovered evidence that the prior case was wrongly calculated. Lower spending partly offsets those operating losses.",
+    "source_of_prior_case": "research/history/intel_market_share_thesis_2026_11_06/capture/profit_capture_results.json"
+  },
+  "cash_and_contract_durability": {
+    "contract_support": "The $1.7B customer deposits are genuine evidence of long-term arrangements. Public disclosure does not specify how much CPU revenue they cover or their cancellation, price, escalation, volume and net-margin terms. Do not equate deposits with guaranteed lifetime revenue or assume they are all server contracts.",
+    "commitment_rigidity": "The disclosed supplier commitments and Arizona minimum-production obligations create a real mismatch risk if revenue disappoints. They are already partly represented in the spending and working-capital policies. No new quantified omission sufficient to establish a short was identified.",
+    "economic_test": "An earnings-to-cash short needs capital-adjusted returns or permanently impaired cash flows below what the stock price requires. Merely identifying negative cash during a large expansion is insufficient. Improving factory output and later cash generation are the decisive rebuttal.",
+    "liquidity": "The adverse case's minimum annual cash is $26.59B and December 2030 cash is $27.24B against inherited debt $37.097B. The isolated share controls have minimum annual cash above $34.6B. This is not a modeled annual insolvency case. Quarterly timing, debt covenants, changed interest income, incremental financing costs and contingent dilution were not validated; targets must retain that limitation."
+  },
+  "short_economics": {
+    "reference_gross_short_profit_fraction_to_Dec2030": 0.0369498799,
+    "holding_period_years": 4.1505817932922655,
+    "linear_marked_path_break_even_annual_borrow_rate": 0.0090699034,
+    "reference_profit_after_1pct_annual_borrow_initial_notional_fraction": -0.0037891206,
+    "reference_profit_after_2pct_annual_borrow_initial_notional_fraction": -0.044528121,
+    "scope": "Borrow rates are sensitivities, not executable quotes. Fees are charged on a linearly changing marked short balance. Collateral interest, rebates, margin funding, dividends, taxes, recalls and path-dependent losses are omitted. A large price decline would make a short viable in the severe branch, but the sources do not establish that branch as the expected outcome or supply a timing catalyst."
+  },
+  "presentation_use": "Use the share/ASP hurdle and isolated continued-share-loss control as main-pitch falsifiers. Keep the full independent range in research or backup. Do not turn its arbitrary scenario weights into a point target. If a competition requires a direction, an explicitly conditional modest long is more defensible than a newly asserted cash-quality short; the work does not establish a high-conviction mispricing."
+}

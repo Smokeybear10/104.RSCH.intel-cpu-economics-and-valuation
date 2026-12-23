@@ -1,0 +1,177 @@
+{
+  "prepared_utc": "2026-11-07T06:00:53.423804+00:00",
+  "task": "Independent recommendation economics review of the frozen Intel M37 case; no forecast or target changes.",
+  "reference": {
+    "price_USD": 56.28,
+    "date": "2026-11-06",
+    "target_date": "2030-12-31",
+    "horizon_years_ACT36525": 4.1505817932922655,
+    "current_price_label": "Frozen November 6 reference; not an intraday refreshed quote"
+  },
+  "conclusion": {
+    "preferred_current_action": "Do not initiate a new position at the 56.28 reference quote under the retained decision policy.",
+    "candidate_direction": "Conditional LONG at 40 or below, subject to current evidence still supporting the operating and funded cash cases.",
+    "current_price_LONG_established": false,
+    "current_price_SHORT_established": false,
+    "recommendation_communication_can_improve": true,
+    "competitive_opportunity_weakness_resolved": false,
+    "reason": "The calculation supports a positive operating thesis and a conditional entry. It does not establish enough current-price compensation under the existing selected hurdles. A bearish relabeling is also unsupported by the current central and moderate-stress horizon prices."
+  },
+  "formulas": {
+    "horizon": "(2030-12-31 minus 2026-11-06).days /365.25",
+    "required_target": "entry_price * (1 + annual_return_hurdle) ** horizon_years",
+    "maximum_entry": "target / (1 + annual_return_hurdle) ** horizon_years",
+    "price_only_short_PnL": "initial_quote minus assumed_future_cover_price",
+    "joint_policy": "min(higher_rate_core_target/1.15**T, selected_funded_joint_target/1.12**T); retained policy rounds down to 40"
+  },
+  "required_targets_at_current_quote": [
+    {
+      "annual_return_hurdle": 0.1,
+      "required_2030_target_USD": 83.59067152683816,
+      "difference_from_headline_core_USD": 1.1205199000381185,
+      "difference_from_headline_core_pct": 0.013586975141124613,
+      "maximum_entry_for_headline_core_USD": 55.525575387513214
+    },
+    {
+      "annual_return_hurdle": 0.12,
+      "required_2030_target_USD": 90.08189582091165,
+      "difference_from_headline_core_USD": 7.611744194111608,
+      "difference_from_headline_core_pct": 0.09229695888709921,
+      "maximum_entry_for_headline_core_USD": 51.524449960330934
+    },
+    {
+      "annual_return_hurdle": 0.15,
+      "required_2030_target_USD": 100.52762905267535,
+      "difference_from_headline_core_USD": 18.057477425875305,
+      "difference_from_headline_core_pct": 0.21895773282423825,
+      "maximum_entry_for_headline_core_USD": 46.1705918790172
+    }
+  ],
+  "adopted_policy_at_current_quote": [
+    {
+      "case": "higher_rate_core",
+      "required_hurdle": 0.15,
+      "current_target_USD": 73.56082736404235,
+      "target_required_at_current_quote_USD": 100.52762905267535,
+      "required_target_increase_USD": 26.966801688632998,
+      "required_target_increase_pct": 0.36659187579794383,
+      "additional_terminal_equity_B_at_fixed5_51B_shares": 148.58707730436782,
+      "current_maximum_entry_USD": 41.182741531474775
+    },
+    {
+      "case": "selected_funded_joint",
+      "required_hurdle": 0.12,
+      "current_target_USD": 64.7378499644682,
+      "target_required_at_current_quote_USD": 90.08189582091165,
+      "required_target_increase_USD": 25.344045856443458,
+      "required_target_increase_pct": 0.3914872963861744,
+      "additional_terminal_equity_B_at_fixed5_51B_shares": 139.64569266900344,
+      "current_maximum_entry_USD": 40.445931591445024
+    }
+  ],
+  "conditional_horizon_diagnostics": [
+    {
+      "case": "headline_core_10_625 pct",
+      "target_USD": 82.47015162680005,
+      "long_price_CAGR": 0.0964291893107092,
+      "price_only_short_profit_per_share_USD": -26.190151626800045,
+      "price_only_short_profit_fraction_initial_stock_notional": -0.4653545065174137
+    },
+    {
+      "case": "core",
+      "target_USD": 73.56082736404235,
+      "long_price_CAGR": 0.06664122580714049,
+      "price_only_short_profit_per_share_USD": -17.280827364042352,
+      "price_only_short_profit_fraction_initial_stock_notional": -0.3070509481883858
+    },
+    {
+      "case": "selected_joint",
+      "target_USD": 64.7378499644682,
+      "long_price_CAGR": 0.034307220787102244,
+      "price_only_short_profit_per_share_USD": -8.457849964468195,
+      "price_only_short_profit_fraction_initial_stock_notional": -0.1502816269450639
+    },
+    {
+      "case": "joint_plus_CPU_delay",
+      "target_USD": 59.49965650741192,
+      "long_price_CAGR": 0.013493481556237086,
+      "price_only_short_profit_per_share_USD": -3.219656507411919,
+      "price_only_short_profit_fraction_initial_stock_notional": -0.05720782706844206
+    },
+    {
+      "case": "joint_plus_CPU_delay_plus_2031_2040_capital 060",
+      "target_USD": 56.07866577356897,
+      "long_price_CAGR": -0.0008630680514937206,
+      "price_only_short_profit_per_share_USD": 0.2013342264310296,
+      "price_only_short_profit_fraction_initial_stock_notional": 0.003577367207374371
+    }
+  ],
+  "hurdle_and_discount_rate_interpretation": [
+    "The 15% core and 12% selected-stress hurdles are analyst judgments, not M37 rules or empirically estimated required equity returns.",
+    "The 10.625% and 11.555% asset discount rates price unlevered operating cash in an APV framework. They are not identical to shareholder holding-period returns; cash, debt, taxes and endpoint dates differ.",
+    "A low conditional shareholder return alone is not proof of overvaluation or profitable short PnL. No probability distribution has been supplied to convert scenario CAGRs into calibrated expected returns.",
+    "Applying scenario stresses and higher required returns is conservative; it need not be an accounting double-count. It should be described as a chosen risk policy and not presented as objectively compulsory.",
+    "One may rationally choose a lower return hurdle for a different mandate, but changing it solely to rename this position LONG would not repair the original evidence weakness.",
+    "The policy does not require every downside to clear 12%. The combined delay/capital case and separate adverse bundle explicitly do not. Do not raise the standard to certainty or guaranteed gains."
+  ],
+  "why_a_weak_LONG_is_not_a_SHORT": [
+    "The headline 82.47 and higher-rate 73.56 targets exceed the 56.28 entry. At those assumed cover prices an outright short loses 26.19 or 17.28 per share before proceeds yield, borrow, dividends, transaction costs and capital requirements.",
+    "Even selected funded joint 64.74 and joint plusCPU delay 59.50 exceed entry. The joint-plus-capital 56.08 case yields only about 0.20 price-only short profit per share over 4.15 years, before actual implementation.",
+    "A separate adverse scenario below entry can support a downside discussion but cannot become the preferred forecast merely because it yields a profitable short.",
+    "A relative short could be rational despite negative standalone price PnL, but it needs explicit counterpart return, risk exposure, financing and capital criteria. Existing earlier work did this and found strong method sensitivity rather than a robust new edge.",
+    "A dated planning value below quote must not be relabeled as a 2030 target or as a forecast of near-term price convergence."
+  ],
+  "earlier_paths_already_examined": [
+    {
+      "source": "research/history/intel_short_horizon_repair_2026_11_05/repair_result.json",
+      "finding": "Prior standalone short work exposed central 2030 price-only loss, weak-case carry fragility and absent support for selecting a weaker forecast. Different older quote/model; conclusions about trade structure remain useful, numbers do not replace the current snapshot."
+    },
+    {
+      "source": "research/history/intel_position_resolution_2026_11_05/position_resolution_result.json",
+      "finding": "Relative strategy returned 6.4313% under selected assumptions versus 4.94% capital hurdle, but matched alternative ERP gave 4.912%. Same SPY and cash without short returned 7.0975% with greater initial market exposure. This repaired strategy definition without establishing robust alpha."
+    },
+    {
+      "source": "research/history/intel_position_resolution_2026_11_05/relative_framework_review.json",
+      "finding": "The framework explicitly depends on market ERP, beta, terminal convergence, proceeds yield and collateral assumptions. Its positive central calculation is not independent evidence for a current outright short."
+    },
+    {
+      "source": "research/history/intel_directional_build_2026_11_05/independent_long_underwriting.json",
+      "finding": "Earlier moderate LONG was grounded in preference for premium mix persistence and 40% mature DCAI economics rather than risk-rate compression. It still explicitly conceded little present valuation cushion."
+    },
+    {
+      "source": "research/history/intel_two_hour_comparison_2026_11_05/decision_logic/recommendation_hurdle_study.json",
+      "finding": "Prior review already distinguishes defensible judgment from unusually attractive available-price opportunity; a modest return violates no numericalM37 rule."
+    }
+  ],
+  "concrete_recommendation_repair": {
+    "opening_line": "Intel can grow through shipment-share loss, but the recovery is not cheap enough at 56.28. My recommendation is a conditional LONG at 40 or below, provided subsequent results preserve the cash case; at the reference quote I would not initiate.",
+    "current_action_panel": "At 56.28: no new position. Price gate:40 or below with thesis intact. Fundamentals gate: recompute the core and funded stress after new evidence, keeping the 15%/12% hurdles and actual remaining horizon explicit.",
+    "show_the_current_price_burden": "At the frozen 56.28 quote, the retained policy needs 100.53 in the higher-rate core and 90.08 in the selected funded joint case by 2030. Current equivalents 73.56 and 64.74 fall short by 36.7% and 39.1%. This is not fixed by a small cosmetic target increase.",
+    "what_changes_the_view": "Source-backed accepted CPU shipments, retained net ASP/mix, group cash conversion and capital intensity can change the cash forecasts. H 1 CPU 14.11 B is a checkpoint, not an automaticBUY signal. Merely meeting the existing forecast does not justify increasing its target.",
+    "judge_answer": "The work gives a price-sensitive decision rather than a claim that every operating recovery is investable today. I will not buy the recovery at any price, and I will not call it a short merely because it fails mylong hurdle.",
+    "competitive_limit": "This makes the recommendation clear and defensible. It still does not create a current-price trade or prove that judges will prefer a conditional entry. Do not claim the competitive weakness is fully eliminated."
+  },
+  "rules": {
+    "url": "https://www.m37.com/spc2026",
+    "checked_on": "2026-11-07",
+    "facts": "Official page asks clear fundamental LONG or SHORT over 3-5 years and evaluates thesis/judgment rather than modeling skills. No numerical return hurdle is published.",
+    "interpretation": "The page does not explicitly settle conditional entries. No assertion of organizer acceptance or violation is made."
+  },
+  "input_sources": [
+    "data/decision_policy.json",
+    "data/active_case.json",
+    "data/expected_results.json",
+    "src/intel_research/model.py"
+  ],
+  "input_sha256": {
+    "active_case.json": "7ffb6154d2eb4f1e7a1754c9aa9a6bbe0c6777bfbf463b93f1706a14a5fcf8c7",
+    "decision_policy.json": "17befdc0af3bf445c448483d3532e3827b40d0fabb133868799c678573fb8a6c",
+    "cpu_ramp.json": "da0f7983a9cdedee6983225e0741529a061976423ca264cf815145d5df55b55c",
+    "host_policy.json": "e300b5feb6fd2ad08d02bc73cf2b836c5e3e45711c2ac6a4151bb7dc2c6459db",
+    "packaging_policy.json": "896ca70ede809c52d30ea3a4919b7ab84218e5ce8fc8e99fbc2a42fbe2e4fcbb",
+    "quarterly_base.json": "3ea5c6fe2b84027655be3b1c2d1b13be81bba1cf0d874f42667f236c60759f89",
+    "quarterly_policy.json": "36280437fdc7a30d2ac51528fa97fdd4f2342def0cc80e6257c3d1560126f3bc",
+    "funding_policy.json": "4003cf8e553cc8771cd5150bab4658db554c3badc4c5eb02bb549b6e996c53e8"
+  },
+  "changes": "Only this economics review written; no model, PDF, recommendation policy or Git history changed."
+}

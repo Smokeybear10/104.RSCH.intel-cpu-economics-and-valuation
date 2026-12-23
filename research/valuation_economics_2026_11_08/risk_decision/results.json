@@ -1,0 +1,336 @@
+{
+  "created_utc": "2026-11-08T22:04:03.411921+00:00",
+  "scope": "Independent economic identities and disclosure checks; no production input/artifact edits or new expected-case probabilities.",
+  "reference_price_USD": 56.28,
+  "horizon_ACT36525": 4.1505817932922655,
+  "planning_lag_days": 55,
+  "rate_cases": {
+    "core": {
+      "asset_rate": 0.10625,
+      "annual_values": [
+        {
+          "year": 2026,
+          "operating_B": 300.8601559995471,
+          "terminal_B": 149.84001282006918,
+          "shield_B": 2.8391545388524753,
+          "net_future_escrow_acquisition_B": 0.268326470682116,
+          "risky_PV_B": 303.9676370090817,
+          "cash_B": 50.991828,
+          "debt_B": 50.134,
+          "other_B": 4.502,
+          "equity_B": 309.3274650090817,
+          "price_USD": 56.139285845568374
+        },
+        {
+          "year": 2027,
+          "operating_B": 342.9453473455218,
+          "terminal_B": 165.76051418220152,
+          "shield_B": 2.9008147086055502,
+          "net_future_escrow_acquisition_B": 0.8768361581920905,
+          "risky_PV_B": 346.7229982123194,
+          "cash_B": 34.9570282289772,
+          "debt_B": 46.308,
+          "other_B": 4.502,
+          "equity_B": 339.8740264412966,
+          "price_USD": 61.683126395879604
+        },
+        {
+          "year": 2028,
+          "operating_B": 375.6304429053139,
+          "terminal_B": 183.37256881406046,
+          "shield_B": 2.9502762713948902,
+          "net_future_escrow_acquisition_B": 0.0,
+          "risky_PV_B": 378.5807191767088,
+          "cash_B": 35.015625824646825,
+          "debt_B": 43.135,
+          "other_B": 4.502,
+          "equity_B": 374.9633450013556,
+          "price_USD": 68.05142377520066
+        },
+        {
+          "year": 2029,
+          "operating_B": 399.1124773433569,
+          "terminal_B": 202.85590425055437,
+          "shield_B": 2.9862431252305974,
+          "net_future_escrow_acquisition_B": 0.0,
+          "risky_PV_B": 402.0987204685875,
+          "cash_B": 46.68382594529333,
+          "debt_B": 39.847,
+          "other_B": 4.502,
+          "equity_B": 413.43754641388085,
+          "price_USD": 75.03403746168436
+        },
+        {
+          "year": 2030,
+          "operating_B": 418.45778844369454,
+          "terminal_B": 224.40934407717575,
+          "shield_B": 3.007281457286348,
+          "net_future_escrow_acquisition_B": 0.0,
+          "risky_PV_B": 421.4650699009809,
+          "cash_B": 65.5404655626873,
+          "debt_B": 37.097,
+          "other_B": 4.502,
+          "equity_B": 454.4105354636682,
+          "price_USD": 82.47015162680005
+        }
+      ],
+      "annual_carry": [
+        {
+          "year": 2027,
+          "opening_equity_B": 309.3274650090817,
+          "opening_risky_PV_B": 303.9676370090817,
+          "risky_value_carry_B": 32.29656143221493,
+          "gross_interest_B": 2.6,
+          "after_tax_cash_income_B": 0.85,
+          "equity_gain_B": 30.5465614322149,
+          "identity_error_B": -2.842170943040401e-14,
+          "implied_equity_price_carry": 0.09875153320549168,
+          "cash_gross_income_over_opening_cash": 0.01961098550928592,
+          "interest_over_opening_carrying_debt": 0.05186101248653609
+        },
+        {
+          "year": 2028,
+          "opening_equity_B": 339.8740264412966,
+          "opening_risky_PV_B": 346.7229982123194,
+          "risky_value_carry_B": 36.839318560058935,
+          "gross_interest_B": 2.6,
+          "after_tax_cash_income_B": 0.85,
+          "equity_gain_B": 35.089318560058985,
+          "identity_error_B": 4.973799150320701e-14,
+          "implied_equity_price_carry": 0.10324213040774873,
+          "cash_gross_income_over_opening_cash": 0.028606550689885653,
+          "interest_over_opening_carrying_debt": 0.05614580634015721
+        },
+        {
+          "year": 2029,
+          "opening_equity_B": 374.9633450013556,
+          "opening_risky_PV_B": 378.5807191767088,
+          "risky_value_carry_B": 40.22420141252531,
+          "gross_interest_B": 2.6,
+          "after_tax_cash_income_B": 0.85,
+          "equity_gain_B": 38.47420141252525,
+          "identity_error_B": -6.394884621840902e-14,
+          "implied_equity_price_carry": 0.1026079000132297,
+          "cash_gross_income_over_opening_cash": 0.028558678488508387,
+          "interest_over_opening_carrying_debt": 0.06027587805726209
+        },
+        {
+          "year": 2030,
+          "opening_equity_B": 413.43754641388085,
+          "opening_risky_PV_B": 402.0987204685875,
+          "risky_value_carry_B": 42.72298904978742,
+          "gross_interest_B": 2.6,
+          "after_tax_cash_income_B": 0.85,
+          "equity_gain_B": 40.97298904978737,
+          "identity_error_B": -4.973799150320701e-14,
+          "implied_equity_price_carry": 0.09910321257753027,
+          "cash_gross_income_over_opening_cash": 0.021420695064107532,
+          "interest_over_opening_carrying_debt": 0.06524957964213116
+        }
+      ],
+      "same_date_fair_value_four_year_CAGR": 0.10092434973833653,
+      "same_date_quote_four_year_CAGR_diagnostic": 0.10023555665378248,
+      "actual_quote_date_to_2030_CAGR": 0.0964291893107092,
+      "quote_over_Dec2026_value": 0.0025065184266630514,
+      "current_PV_gap_at_Dec2026_boundary_B": 0.7753349909182816
+    },
+    "higher_rate": {
+      "asset_rate": 0.11555,
+      "annual_values": [
+        {
+          "year": 2026,
+          "operating_B": 259.34450614202757,
+          "terminal_B": 118.78101715573138,
+          "shield_B": 2.58895408799514,
+          "net_future_escrow_acquisition_B": 0.2595367690023498,
+          "risky_PV_B": 262.19299699902507,
+          "cash_B": 50.991828,
+          "debt_B": 50.134,
+          "other_B": 4.502,
+          "equity_B": 267.55282499902506,
+          "price_USD": 48.557681488026326
+        },
+        {
+          "year": 2027,
+          "operating_B": 299.43056359776165,
+          "terminal_B": 132.50616368807613,
+          "shield_B": 2.6481077328629783,
+          "net_future_escrow_acquisition_B": 0.869526242660571,
+          "risky_PV_B": 302.94819757328514,
+          "cash_B": 34.9570282289772,
+          "debt_B": 46.308,
+          "other_B": 4.502,
+          "equity_B": 296.09922580226237,
+          "price_USD": 53.73851647953945
+        },
+        {
+          "year": 2028,
+          "operating_B": 330.27691762581344,
+          "terminal_B": 147.81725090223335,
+          "shield_B": 2.6953465813952957,
+          "net_future_escrow_acquisition_B": 0.0,
+          "risky_PV_B": 332.97226420720875,
+          "cash_B": 35.015625824646825,
+          "debt_B": 43.135,
+          "other_B": 4.502,
+          "equity_B": 329.3548900318556,
+          "price_USD": 59.77402722901191
+        },
+        {
+          "year": 2029,
+          "operating_B": 352.01171533682964,
+          "terminal_B": 164.8975342439864,
+          "shield_B": 2.7292938788755223,
+          "net_future_escrow_acquisition_B": 0.0,
+          "risky_PV_B": 354.74100921570516,
+          "cash_B": 46.68382594529333,
+          "debt_B": 39.847,
+          "other_B": 4.502,
+          "equity_B": 366.0798351609985,
+          "price_USD": 66.43917153557142
+        },
+        {
+          "year": 2030,
+          "operating_B": 369.6262794266064,
+          "terminal_B": 183.95144432587907,
+          "shield_B": 2.748413786579589,
+          "net_future_escrow_acquisition_B": 0.0,
+          "risky_PV_B": 372.374693213186,
+          "cash_B": 65.5404655626873,
+          "debt_B": 37.097,
+          "other_B": 4.502,
+          "equity_B": 405.3201587758733,
+          "price_USD": 73.56082736404235
+        }
+      ],
+      "annual_carry": [
+        {
+          "year": 2027,
+          "opening_equity_B": 267.55282499902506,
+          "opening_risky_PV_B": 262.19299699902507,
+          "risky_value_carry_B": 30.296400803237347,
+          "gross_interest_B": 2.6,
+          "after_tax_cash_income_B": 0.85,
+          "equity_gain_B": 28.546400803237304,
+          "identity_error_B": -4.263256414560601e-14,
+          "implied_equity_price_carry": 0.10669444736134379,
+          "cash_gross_income_over_opening_cash": 0.01961098550928592,
+          "interest_over_opening_carrying_debt": 0.05186101248653609
+        },
+        {
+          "year": 2028,
+          "opening_equity_B": 296.09922580226237,
+          "opening_risky_PV_B": 302.94819757328514,
+          "risky_value_carry_B": 35.0056642295931,
+          "gross_interest_B": 2.6,
+          "after_tax_cash_income_B": 0.85,
+          "equity_gain_B": 33.25566422959321,
+          "identity_error_B": 1.0658141036401503e-13,
+          "implied_equity_price_carry": 0.11231256731418011,
+          "cash_gross_income_over_opening_cash": 0.028606550689885653,
+          "interest_over_opening_carrying_debt": 0.05614580634015721
+        },
+        {
+          "year": 2029,
+          "opening_equity_B": 329.3548900318556,
+          "opening_risky_PV_B": 332.97226420720875,
+          "risky_value_carry_B": 38.474945129142974,
+          "gross_interest_B": 2.6,
+          "after_tax_cash_income_B": 0.85,
+          "equity_gain_B": 36.72494512914295,
+          "identity_error_B": -2.1316282072803006e-14,
+          "implied_equity_price_carry": 0.11150569261501135,
+          "cash_gross_income_over_opening_cash": 0.028558678488508387,
+          "interest_over_opening_carrying_debt": 0.06027587805726209
+        },
+        {
+          "year": 2030,
+          "opening_equity_B": 366.0798351609985,
+          "opening_risky_PV_B": 354.74100921570516,
+          "risky_value_carry_B": 40.99032361487473,
+          "gross_interest_B": 2.6,
+          "after_tax_cash_income_B": 0.85,
+          "equity_gain_B": 39.2403236148748,
+          "identity_error_B": 6.394884621840902e-14,
+          "implied_equity_price_carry": 0.10719061758104557,
+          "cash_gross_income_over_opening_cash": 0.021420695064107532,
+          "interest_over_opening_carrying_debt": 0.06524957964213116
+        }
+      ],
+      "same_date_fair_value_four_year_CAGR": 0.10942300150678652,
+      "same_date_quote_four_year_CAGR_diagnostic": 0.0692349082840873,
+      "actual_quote_date_to_2030_CAGR": 0.06664122580714049,
+      "quote_over_Dec2026_value": 0.15903392162325325,
+      "current_PV_gap_at_Dec2026_boundary_B": 42.54997500097494
+    }
+  },
+  "identity": "E_t-E_(t-1)=r*[E_(t-1)-C_(t-1)+D_(t-1)-N]-I_t+Y_t*(1-tax_t), with all risky PV components using r, fixed N, no payouts and constant planning shares.",
+  "return_interpretation": "CAGR is a conditional price path. At each method's own fair starting value it is valuation carry, not excess return. This identity is an arithmetic consistency check, not proof forecasts are unbiased expectations or that treasury book/face marks satisfy a complete market-consistent equity risk model.",
+  "finite_credits": {
+    "core": {
+      "2026": {
+        "net_future_finite_credit_PV_B": 16.502141314631846,
+        "net_future_finite_credit_PV_USD_per_share": 2.994943977247159,
+        "remaining_basis_loss_PV_B": 2.9842426498147008,
+        "zero_remaining_basis_loss_ceiling_USD_per_share": 0.5416048366269874
+      },
+      "2030": {
+        "net_future_finite_credit_PV_B": 4.025793037010347,
+        "net_future_finite_credit_PV_USD_per_share": 0.7306339450109522,
+        "remaining_basis_loss_PV_B": 0.45232212965622903,
+        "zero_remaining_basis_loss_ceiling_USD_per_share": 0.08209113060911598
+      }
+    },
+    "higher_rate": {
+      "2026": {
+        "net_future_finite_credit_PV_B": 16.090094508359364,
+        "net_future_finite_credit_PV_USD_per_share": 2.9201623427149483,
+        "remaining_basis_loss_PV_B": 2.9215246044868146,
+        "zero_remaining_basis_loss_ceiling_USD_per_share": 0.5302222512680245
+      },
+      "2030": {
+        "net_future_finite_credit_PV_B": 3.972888728896029,
+        "net_future_finite_credit_PV_USD_per_share": 0.7210324371862122,
+        "remaining_basis_loss_PV_B": 0.4475582130871637,
+        "zero_remaining_basis_loss_ceiling_USD_per_share": 0.08122653595048343
+      }
+    }
+  },
+  "terminal_credit_cash_B": 0.0,
+  "shield_reconstruction_max_error_B": 0.0,
+  "shield_policy": "1.6B ordinary annual interest through2030 plus eight-year recovery of new1B/year capitalized interest; after2030 gross coupon5.2% on37.097B remaining debt, of which1B is capitalized. Level debt and level fully phased financing shield are assumed in perpetuity.",
+  "reverse_cash_PV_requirements": [
+    {
+      "method": "core",
+      "current_value_USD": 56.139285845568374,
+      "cash_PV_gap_B": 0.7753349909182816,
+      "additional_post2030_cash_fraction_to_equal_quote_at_Dec2026": 0.002774922532963054,
+      "post2030_cash_PV_B": 279.40779668914985
+    },
+    {
+      "method": "higher_rate",
+      "current_value_USD": 48.557681488026326,
+      "cash_PV_gap_B": 42.54997500097494,
+      "additional_post2030_cash_fraction_to_equal_quote_at_Dec2026": 0.17827589713952668,
+      "post2030_cash_PV_B": 238.67486117696228
+    }
+  ],
+  "flat_asset_rate_equating_Dec2026_value_to_Nov6_quote": 0.10609730789685581,
+  "reverse_requirement_warning": "Different dates. These are conditional mechanical attribution controls, not present fair-value thresholds, required operating forecasts, adopted risk rates or a margin-of-safety policy.",
+  "shares": {
+    "planning_B": 5.51,
+    "formula_unrounded_B": 5.505,
+    "employee_other_weighted_net_proxy_B": 0.058,
+    "one_percent_claim_increase_core_2030_target_USD": 81.65361547207925,
+    "limit": "58M is weighted treasury-stock-method dilution. The filing does not identify grant-level strike/service/vesting and current moneyness needed to price legacy awards at each date. Fixed5.51B is a disclosed approximation, not a source-verified exact dilution count."
+  },
+  "genuine_quantified_new_correction_USD": 0,
+  "shared_production_files_changed": false,
+  "inputs_unchanged": true,
+  "input_sha256": {
+    "active_case": "7ffb6154d2eb4f1e7a1754c9aa9a6bbe0c6777bfbf463b93f1706a14a5fcf8c7",
+    "decision_policy": "99c09880668c251372e736639d7965de7a65779a7e3af55357b26d5778115a97",
+    "claims_policy": "bd1a4748331e35289d92508ab1ce9b5a848535a85f5478e6124fa1d369b7fbea",
+    "execution_policy": "128d7fb23fa3a29a3a490d29354e3a77bbb90dad50d7d8ee271e829cbca53137"
+  }
+}

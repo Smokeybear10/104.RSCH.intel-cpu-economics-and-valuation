@@ -1,0 +1,22 @@
+{
+  "passed": true,
+  "checks": 1567,
+  "failures": [],
+  "absolute_tolerance": 1e-08,
+  "relative_tolerance": 1e-10,
+  "scope": "Frozen output regression and cash/financing identities; not empirical validation of forecasts or a live data audit.",
+  "mix_exclusions": [
+    "Text annotations",
+    "Q3-over-Q2 residual comparison: Q2 observation is outside these runtime inputs"
+  ],
+  "input_sha256": {
+    "active_case.json": "7ffb6154d2eb4f1e7a1754c9aa9a6bbe0c6777bfbf463b93f1706a14a5fcf8c7",
+    "decision_policy.json": "17befdc0af3bf445c448483d3532e3827b40d0fabb133868799c678573fb8a6c",
+    "cpu_ramp.json": "da0f7983a9cdedee6983225e0741529a061976423ca264cf815145d5df55b55c",
+    "host_policy.json": "e300b5feb6fd2ad08d02bc73cf2b836c5e3e45711c2ac6a4151bb7dc2c6459db",
+    "packaging_policy.json": "896ca70ede809c52d30ea3a4919b7ab84218e5ce8fc8e99fbc2a42fbe2e4fcbb",
+    "quarterly_base.json": "3ea5c6fe2b84027655be3b1c2d1b13be81bba1cf0d874f42667f236c60759f89",
+    "quarterly_policy.json": "36280437fdc7a30d2ac51528fa97fdd4f2342def0cc80e6257c3d1560126f3bc",
+    "funding_policy.json": "4003cf8e553cc8771cd5150bab4658db554c3badc4c5eb02bb549b6e996c53e8"
+  }
+}

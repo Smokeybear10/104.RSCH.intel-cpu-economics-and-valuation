@@ -1,0 +1,112 @@
+{
+  "review_date": "2026-11-08",
+  "pdf_path": "/Users/thomasou/Documents/Codex/2026-11-02/lo/output/pdf/m37_intel_defense_notes.pdf",
+  "pdf_sha256": "5475a58d60ca55d449758c88fdbb940d283de833dd8e598ef54b078d267c97b2",
+  "page_count": 16,
+  "reviewed_page": 16,
+  "scope": "Text, arithmetic and economic interpretation; root owns visual layout review.",
+  "verdict": "PASS: final page16 numeric claims, net operating investment definition, CIP interpretation and terminal implied incremental return language verified. All three requested wording corrections resolved.",
+  "checks": [
+    {
+      "claim": "0.8 means $1.25 net investment per $1 extra host revenue; 1.0 means $1",
+      "result": "PASS",
+      "basis": "Host total net operating investment = change in host external sales / turnover, including working capital. Packaging separate."
+    },
+    {
+      "claim": "Current 0.8: 56.14/82.47",
+      "result": "PASS",
+      "unrounded": [
+        56.13928584556836,
+        82.47015162680005
+      ]
+    },
+    {
+      "claim": "1.0 in 2031\u201334: 57.03/83.81",
+      "result": "PASS",
+      "unrounded": [
+        57.03241409618856,
+        83.80775378744019
+      ]
+    },
+    {
+      "claim": "1.0 in 2031\u201340: 57.63/84.71",
+      "result": "PASS",
+      "unrounded": [
+        57.6327187602146,
+        84.70680587216152
+      ]
+    },
+    {
+      "claim": "1.0 permanently: 58.47/85.96",
+      "result": "PASS",
+      "unrounded": [
+        58.470948207342566,
+        85.96218830890786
+      ]
+    },
+    {
+      "claim": "2018\u201320 Intel reconstructed turnover approximately 0.73",
+      "result": "PASS",
+      "basis": "15.106B added annual sales /20.772B cumulative capex less physical depreciation plus selected WC =0.727229; includes separate NAND cash capex, excludes acquisition cash. Text correctly limits forecast inference."
+    },
+    {
+      "claim": "2025 TSMC sales/net PPE approximately 1.03",
+      "result": "PASS",
+      "basis": "3809.054/3691.8409 =1.031749; text correctly calls this an average stock ratio, not incremental turnover."
+    },
+    {
+      "claim": "28.6% permanent1.0 versus23.1% base terminal return",
+      "result": "PASS",
+      "basis": "g*NOPAT/net operating investment =28.607351% versus23.079935%; not NOPAT/net annual investment, historical ROIC, or fully capitalized-R&D economic ROIC.",
+      "resolution": "Final PDF now identifies an implied incremental return and disclaims fully capitalized economic ROIC."
+    },
+    {
+      "claim": "Model spends124.5B physical capex in2027\u201330",
+      "result": "PASS",
+      "basis": "30.5+32.75+31.25+30.0=124.5"
+    },
+    {
+      "claim": "R&D remains expensed and tests change net investment only",
+      "result": "PASS",
+      "basis": "No research asset capitalized or R&D addback; retained EBIT/D&A, packaging, taxes and claims. Footnote acknowledges boundary."
+    },
+    {
+      "claim": "Current value to target rise does not establish mispricing; debt repayment cannot count twice",
+      "result": "PASS",
+      "basis": "End2026-to-end2030 CAGR10.09% differs from actual Nov6 entry-to-Dec2030 CAGR9.64%; neither automatically equals operating discount rate."
+    }
+  ],
+  "requested_wording_edits": [
+    {
+      "current": "Intel reported $34.54B of construction in progress at year-end 2025, so unused capacity is real.",
+      "suggested": "Intel reported $34.54B of construction in progress at year-end 2025, so substantial investment had not yet entered service.",
+      "reason": "CIP can be incomplete buildings or unqualified equipment; it does not identify idle usable capacity or a 2030 reserve.",
+      "status": "RESOLVED_IN_FINAL_PDF"
+    },
+    {
+      "current": "$1.25 of net growth investment",
+      "suggested": "$1.25 of modeled net operating investment (capex less depreciation plus working capital)",
+      "reason": "Net investment is not a separately identified physical growth budget; accounting depreciation need not equal maintenance cash, and R&D remains expensed.",
+      "status": "RESOLVED_IN_FINAL_PDF"
+    },
+    {
+      "current": "a 28.6% return on terminal modeled net investment",
+      "suggested": "a 28.6% implied incremental return on modeled investment",
+      "reason": "The calculation is 3% nominal growth times NOPAT divided by annual net operating investment. It is not a fully capitalized-R&D economic ROIC.",
+      "status": "RESOLVED_IN_FINAL_PDF"
+    }
+  ],
+  "visual_review_performed_here": false,
+  "shared_builder_or_PDF_edited": false,
+  "page16_text": "THOMAS OU | INTEL | DEFENSE NOTES\nResearch preparation - excluded from the competition screen\n16 / 16\nCan existing factories make the stock cheaper?\nBetter use of capacity helps, but it does not justify a large target increase\nFrom 2031, the model assigns $1.25 of net operating investment to each $1 of added sales in the main\nbusiness, a 0.8 sales-to-investment ratio. Net investment means capex less depreciation plus working\ncapital. Raising the ratio to 1.0 means $1 of net investment per added sales dollar. Packaging keeps its\nseparate investment policy. Revenue, profit margins and 2027-30 spending stay fixed.\nCapital-productivity assumption\nDec. 2026 value\nDec. 2030 target\nExisting 0.8 ratio\n$56.14\n$82.47\n1.0 in 2031-34 only\n$57.03\n$83.81\n1.0 in 2031-40 only\n$57.63\n$84.71\n1.0 permanently from 2031\n$58.47\n$85.96\nWhy not assume the new factories make later growth nearly free?\nIntel reported $34.54B of construction in progress at year-end 2025, so substantial investment had not yet\nentered service. A factory shell is not perpetual production capacity: equipment must enter service, meet\ndemand and eventually be replaced. The model already funds $124.5B in 2027-30. A temporary\nimprovement in utilization is more defensible than treating all later growth as free.\nDo historical results support a higher investment ratio?\nA reconstructed 2018-20 Intel comparison gives about $0.73 of added sales per dollar of net fixed\ninvestment and selected working-capital uses. That is not a clean marginal forecast: timing, acquisitions and\nthe product mix differ. TSMC had 2025 sales equal to 1.03 times net property and equipment, but that\naverage stock ratio is not the same as incremental sales divided by net investment. Neither comparison\nestablishes a permanent 1.0 ratio for Intel. I retain 0.8 and show 1.0 as upside.\nIf current model value is about $56, why is the 2030 target $82?\nCash accumulates and future profits move closer. The model rises from $56.14 at December 2026 to $82.47\nat December 2030, or 10.09% annually. Buying at the $56.28 November 6 quote gives 9.64% because the\nprice and holding period differ. That rise is largely the return for bearing the modeled risk, not proof of\nmispricing. Debt repayment reduces both cash and debt; it must not be counted again as extra upside.\nThe capital tests change net investment, not R&D expense. The implied incremental return on terminal net investment rises to\n28.6% in the permanent 1.0 case, versus 23.1% in the existing case. That is a stronger operating assumption, not a fully\ncapitalized economic ROIC measure. None of these tests changes the published target.\nSources: Intel 2025 capital assets | Intel 2020 historical statements | TSMC 2025 annual filing; independent capital and\nequity-return calculations, November 8.\n",
+  "prior_pdf_sha256": "9c7776865ecaa81d11bd90bcf6b73c03d7a45b73f0f3a08a741da3aca0bbe779",
+  "final_resolution_checks": {
+    "net operating investment": true,
+    "Net investment means capex less depreciation plus working capital.": true,
+    "substantial investment had not yet entered service.": true,
+    "implied incremental return": true,
+    "not a fully capitalized economic ROIC measure.": true
+  },
+  "final_sha_matches_root_expected": true,
+  "visual_review_owner": "Root"
+}

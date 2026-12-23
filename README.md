@@ -6,19 +6,23 @@ The thesis tests whether server CPU market growth and richer product mix can off
 
 ## Research Snapshot
 
-The November 7, 2026 case uses a 3–5 year investment horizon:
+The November 8, 2026 recommendation uses a 3–5 year investment horizon and the November 6 reference price:
 
 | Item | Frozen case |
 |---|---|
-| Recommendation | Conditional long at $40 or below |
+| Recommendation | Long at the reference price; modest conviction |
 | Reference price | $56.28, November 6, 2026 close |
-| Action at reference price | No new position |
+| Action at reference price | Buy |
 | Core target | $82.47 at December 31, 2030 |
 | Annual price return from reference price | 9.6%, excluding dividends |
 
-These are dated research conclusions, not live prices. The $40 entry is a judgment under selected return requirements, not a predicted price decline or proof of current mispricing. The [decision policy](data/decision_policy.json) records the quote sources, assumptions and selection process.
+These are dated research conclusions, not live prices. The recommendation accepts the modeled 9.6% annual price return with material execution and valuation risk. Core December 2026 planning value is approximately equal to the reference price; no material undervaluation or alpha is asserted. The [decision policy](data/decision_policy.json) records the sources and investment judgment.
 
 Read the [pitch](artifacts/m37_intel_initial_screen.pdf), [defense notes](artifacts/m37_intel_defense_notes.pdf), [comparison with other pitches](artifacts/m37_intel_pitch_comparison.pdf) and [valuation workbook](artifacts/intel_revenue_to_cash_model.xlsx).
+
+On November 8, the mandatory $40 entry condition and the 15% higher-rate-core / 12% selected-stress return requirements were withdrawn. This is a discretionary policy revision: the operating forecast, valuation and $82.47 target are unchanged. The old entry calculations remain as historical sensitivities. The [model audit](research/current_price_resolution_2026_11_08/model/audit_results.json) explains their derivation and limits.
+
+The November 8 [valuation comparison](research/valuation_comps_2026_11_08/completion.json) adds six usable trading-comps rows, explicit 2027 adjusted P/E and a discount-rate / terminal-investment sensitivity. Intel trades at 31.3x 2027 adjusted earnings versus AMD at 25.5x on November 6 prices. ASE headline multiples and stale UMC forward estimates are excluded. The workbook contains the input bridges, source URLs and editable calculations; the operating forecast remains unchanged.
 
 ## Quick Start
 
@@ -55,7 +59,7 @@ results/                   # Generated locally
 
 ## Evidence and Limits
 
-Intel's filings and earnings materials support observed demand and product-mix changes.[^2] Future CPU growth, pricing, factory recovery and durable cash generation remain assumptions. The case compares company revenue with aggregate consensus; it does not establish matched consensus forecasts for CPU units, share or parent cash. Long-run cash generation drives most modeled value, and combined downside scenarios can miss the selected return hurdles even at $40.
+Intel's filings and earnings materials support observed demand and product-mix changes.[^2] Future CPU growth, pricing, factory recovery and durable cash generation remain assumptions. The case compares company revenue with aggregate consensus; it does not establish matched consensus forecasts for CPU units, share or parent cash. Long-run cash generation drives most modeled value. The higher-rate core yields 6.7% annual price return from the reference price; the selected funded stress yields 3.4%.
 
 Developed by Thomas Ou with substantial Codex assistance in research, modeling, code, writing and verification. Source measurements and third-party materials retain their original attribution; see [third-party notices](THIRD_PARTY_NOTICES.md) and the [source index](research/sources.json).
 

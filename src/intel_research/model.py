@@ -329,7 +329,7 @@ def calculate(inputs: dict, hashes: dict) -> dict:
     end = date.fromisoformat(policy["target_date"])
     horizon = (end - start).days / 365.25
     quote = policy["new_reference_price_USD"]
-    entry = policy["selected_entry_rule"]["round_down_to_USD"]
+    historical_entry = policy["selected_entry_rule"]["round_down_to_USD"]
     results = {}
     for name, rows in cases.items():
         value = apv(rows, active, HIGHER_RATE, 2030)
@@ -344,7 +344,7 @@ def calculate(inputs: dict, hashes: dict) -> dict:
                 "debt_B_before_new_funding": value["debt_B"], "net_other_assets_B": value["net_other_assets_B"],
                 "equity_B_before_new_funding": value["equity_B"], "target_USD_before_new_funding": value["price_USD"],
             },
-            "funded_target_USD": target, "funded_annual_return_at40": (target / entry) ** (1 / horizon) - 1,
+            "funded_target_USD": target, "funded_annual_return_at40": (target / historical_entry) ** (1 / horizon) - 1,
             "funded_annual_return_at56_28": (target / quote) ** (1 / horizon) - 1,
             "diagnostic_entry12_not_adopted_USD": target / 1.12 ** horizon,
             "cash_bridge": bridge,
@@ -371,12 +371,19 @@ def calculate(inputs: dict, hashes: dict) -> dict:
         "valuation": valuations, "cases": results,
         "decision": {
             "reference_date": start.isoformat(), "reference_price_USD": quote, "target_date": end.isoformat(),
+            "recommendation": policy["recommendation"], "conviction": policy["conviction"],
+            "current_quote_action": policy["current_quote_action"],
+            "policy_revision": policy["policy_revision_2026_11_08"],
             "annual_return_current_core": (valuations["10.625pct"]["2030"]["price_USD"] / quote) ** (1 / horizon) - 1,
             "annual_return_current_higher_rate": (valuations["11.555pct"]["2030"]["price_USD"] / quote) ** (1 / horizon) - 1,
-            "higher_rate_core_entry_ceiling_USD": ceiling_core,
-            "selected_funded_joint_entry_ceiling_USD": ceiling_joint,
-            "adopted_entry_USD": entry, "entry_meets_selected_hurdles": entry <= min(ceiling_core, ceiling_joint),
-            "current_quote_meets_entry_rule": quote <= entry,
+            "historical_entry_sensitivity": {
+                "status": "Withdrawn policy; not an active entry requirement",
+                "higher_rate_core_entry_ceiling_USD": ceiling_core,
+                "selected_funded_joint_entry_ceiling_USD": ceiling_joint,
+                "historical_entry_USD": historical_entry,
+                "historical_entry_meets_former_hurdles": historical_entry <= min(ceiling_core, ceiling_joint),
+                "reference_quote_meets_historical_entry_ceiling": quote <= historical_entry,
+            },
         },
         "cpu_delay": {"quarterly_2027_B": delayed_quarters, "annual_CPU_B": annual_cpu,
             "persistent_level_loss": 1 - annual_cpu[2027] / base[2027]["CPU_revenue_B"]},
@@ -392,5 +399,6 @@ def calculate(inputs: dict, hashes: dict) -> dict:
             "Future facility access and costs remain conditional. Fees and daily liquidity are not modeled; baseline cash income remains fixed.",
             "R&D remains expensed. Terminal return on modeled net investment is not fully capitalized economic ROIC.",
             "Planning values use December endpoints; entry returns use the recorded November 6 quote and date. No winning probability is estimated.",
+            "The current long recommendation is a discretionary policy revision with unchanged forecasts. Historical $40 entry tests are sensitivities, not active conditions; no material undervaluation or alpha is asserted.",
         ],
     }

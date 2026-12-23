@@ -1,0 +1,867 @@
+{
+  "as_of": "2026-11-08",
+  "price_date": "2026-11-06",
+  "core_terminal_modeled_return": 0.2307993458699774,
+  "DCF_sensitivity": [
+    {
+      "operating_rate": 0.095,
+      "terminal_modeled_return": 0.10625,
+      "terminal_net_investment_B": 16.276514284100124,
+      "terminal_parent_cash_B": 38.18573590275492,
+      "planning_value": 61.47599611279179,
+      "target2030": 86.81150437717852
+    },
+    {
+      "operating_rate": 0.095,
+      "terminal_modeled_return": 0.15,
+      "terminal_net_investment_B": 11.529197617904254,
+      "terminal_parent_cash_B": 42.93305256895079,
+      "planning_value": 65.19636135258962,
+      "target2030": 92.16012820449848
+    },
+    {
+      "operating_rate": 0.095,
+      "terminal_modeled_return": 0.2,
+      "terminal_net_investment_B": 8.646898213428189,
+      "terminal_parent_cash_B": 45.81535197342686,
+      "planning_value": 67.45515453389545,
+      "target2030": 95.40750695679986
+    },
+    {
+      "operating_rate": 0.095,
+      "terminal_modeled_return": 0.2307993458699774,
+      "terminal_net_investment_B": 7.493000624273422,
+      "terminal_parent_cash_B": 46.96924956258162,
+      "planning_value": 68.3594381077186,
+      "target2030": 96.70756013917705
+    },
+    {
+      "operating_rate": 0.10625,
+      "terminal_modeled_return": 0.10625,
+      "terminal_net_investment_B": 16.276514284100124,
+      "terminal_parent_cash_B": 38.18573590275492,
+      "planning_value": 51.053818590360166,
+      "target2030": 74.85385241813917
+    },
+    {
+      "operating_rate": 0.10625,
+      "terminal_modeled_return": 0.15,
+      "terminal_net_investment_B": 11.529197617904254,
+      "terminal_parent_cash_B": 42.93305256895079,
+      "planning_value": 53.802413787116485,
+      "target2030": 78.97031259208778
+    },
+    {
+      "operating_rate": 0.10625,
+      "terminal_modeled_return": 0.2,
+      "terminal_net_investment_B": 8.646898213428189,
+      "terminal_parent_cash_B": 45.81535197342686,
+      "planning_value": 55.47120372800428,
+      "target2030": 81.46959198341374
+    },
+    {
+      "operating_rate": 0.10625,
+      "terminal_modeled_return": 0.2307993458699774,
+      "terminal_net_investment_B": 7.493000624273422,
+      "terminal_parent_cash_B": 46.96924956258162,
+      "planning_value": 56.139285845568374,
+      "target2030": 82.47015162680005
+    },
+    {
+      "operating_rate": 0.11555,
+      "terminal_modeled_return": 0.10625,
+      "terminal_net_investment_B": 16.276514284100124,
+      "terminal_parent_cash_B": 38.18573590275492,
+      "planning_value": 44.526335241338806,
+      "target2030": 67.31764152161415
+    },
+    {
+      "operating_rate": 0.11555,
+      "terminal_modeled_return": 0.15,
+      "terminal_net_investment_B": 11.529197617904254,
+      "terminal_parent_cash_B": 42.93305256895079,
+      "planning_value": 46.705198730973706,
+      "target2030": 70.69196088260918
+    },
+    {
+      "operating_rate": 0.11555,
+      "terminal_modeled_return": 0.2,
+      "terminal_net_investment_B": 8.646898213428189,
+      "terminal_parent_cash_B": 45.81535197342686,
+      "planning_value": 48.0280801353949,
+      "target2030": 72.74065478035615
+    },
+    {
+      "operating_rate": 0.11555,
+      "terminal_modeled_return": 0.2307993458699774,
+      "terminal_net_investment_B": 7.493000624273422,
+      "terminal_parent_cash_B": 46.96924956258162,
+      "planning_value": 48.557681488026326,
+      "target2030": 73.56082736404235
+    },
+    {
+      "operating_rate": 0.125,
+      "terminal_modeled_return": 0.10625,
+      "terminal_net_investment_B": 16.276514284100124,
+      "terminal_parent_cash_B": 38.18573590275492,
+      "planning_value": 39.22067400593946,
+      "target2030": 61.15345359287687
+    },
+    {
+      "operating_rate": 0.125,
+      "terminal_modeled_return": 0.15,
+      "terminal_net_investment_B": 11.529197617904254,
+      "terminal_parent_cash_B": 42.93305256895079,
+      "planning_value": 40.964237163518305,
+      "target2030": 63.946304637035766
+    },
+    {
+      "operating_rate": 0.125,
+      "terminal_modeled_return": 0.2,
+      "terminal_net_investment_B": 8.646898213428189,
+      "terminal_parent_cash_B": 45.81535197342686,
+      "planning_value": 42.02282908061976,
+      "target2030": 65.64196419956082
+    },
+    {
+      "operating_rate": 0.125,
+      "terminal_modeled_return": 0.2307993458699774,
+      "terminal_net_investment_B": 7.493000624273422,
+      "terminal_parent_cash_B": 46.96924956258162,
+      "planning_value": 42.446624977446135,
+      "target2030": 66.32080328136693
+    }
+  ],
+  "DCF_method": "Change operating discount rate and the return on modeled terminal net investment only. Hold operating forecasts through 2040, 3% terminal growth, 2041 NOPAT, leases, minorities and financing policy fixed. Set 2041 net investment = growth * NOPAT / terminal modeled return. Not fully capitalized economic ROIC: R&D is expensed. No Foundry delay or financing stress is added to this grid.",
+  "product_comparison": {
+    "INTC_FY2027_adjusted_PE_premium_to_AMD_pct": 22.82736504543026,
+    "INTC_price_at_AMD_FY2027_PE_context_only": 45.820408163265306,
+    "INTC_FY2027_EPS_needed_at_56_28_for_AMD_PE": 2.2108925708177445,
+    "INTC_PE_at_40_entry_and_current_2027_consensus": 22.22222222222222,
+    "INTC_PE_at_40_discount_to_AMD_pct": -12.702654551933012,
+    "AMD_FY2027_EPS_at_which_PE_equals_INTC_current_PE": 14.361620469083157,
+    "interpretation": [
+      "Intel looks cheaper on sales and depreciation-added-back historical earnings; its reported GAAP operating EBIT multiple is actually higher because substantial capital/restructuring expenses depress current operating profit.",
+      "The cleanest available forward comparison does not support blanket cheapness: Intel is 31.3x FY2027 adjusted EPS versus AMD 25.5x, about a 22.8% premium at the same November 6 close.",
+      "AMD consensus assumes much faster growth. That growth forecast is a risk, not an achieved fact, and identical adjusted accounting labels do not make the businesses economically identical.",
+      "At the proposed $40 entry, Intel would be 22.2x the same consensus EPS, a roughly 12.7% discount to AMD. This supports discussing entry discipline; it does not prove $40 intrinsic value.",
+      "A peer multiple is a cross-check on the DCF. AMD multiple transfer to Intel Products plus a separate Foundry value is not defensible without external transfer-price, corporate-cost, minority-interest and capex reconciliation."
+    ]
+  },
+  "peers": [
+    {
+      "ticker": "INTC",
+      "name": "Intel",
+      "group": "Integrated chips",
+      "price": 56.28,
+      "ordinary_shares_m": 5315,
+      "adr": 1,
+      "fx": 1,
+      "currency": "USD",
+      "debt_m": 50134,
+      "cash_m": 54005,
+      "nci_m": 16642,
+      "eps2027": 1.8,
+      "eps_eligible": 1,
+      "ev_eligible": 1,
+      "shares_date": "2026-10-23",
+      "ttm_end": "2026-09-26",
+      "consensus_date": "2026-11-05",
+      "bridges": {
+        "revenue": [
+          52853,
+          46218,
+          39179
+        ],
+        "ebit": [
+          -2214,
+          1182,
+          -2794
+        ],
+        "da": [
+          11706,
+          9592,
+          8679
+        ],
+        "cfo": [
+          9697,
+          13184,
+          5409
+        ],
+        "capex": [
+          17672,
+          11834,
+          13651
+        ]
+      },
+      "bridge_basis": "FY2025 + 9M2026 - 9M2025; continuing operations",
+      "notes": "Primary consolidated EBIT and cash-flow D&A retain GAAP restructuring/impairment and SBC expenses; this is not company-adjusted EBITDA. Book NCI is a transparent proxy, not market value. Consolidated EBITDA includes minority-owned operations; the simple debt/cash EV alone understates claims against that denominator. Base EV uses balance-sheet debt and does not separately capitalize leases, supplier financing, guarantees or escrow/warrant contingencies. The separately disclosed 13,705 escrow derivative cannot simply be added together with a fully diluted share count without tracing double-counting. Current price, latest disclosed shares and quarter-end balances have different observation dates; no precise November 6 balance sheet exists publicly. Cash capex includes investing and financing cash-flow lines once each. It excludes partner/government proceeds and finance-lease principal; not Intel adjusted FCF, parent-owner cash flow or unlevered FCFF. FY2025 plus 9M2026 minus 9M2025 yields a trailing period beginning after the Altera deconsolidation. No divestiture proceeds are treated as recurring operating cash flow.",
+      "sources": [
+        {
+          "url": "https://www.intc.com/filings-reports/all-sec-filings/content/0000050863-26-000191/0000050863-26-000191.pdf",
+          "kind": "primary_issuer_SEC_filing",
+          "filed": "2026-10-30",
+          "locators": {
+            "shares": "cover, common shares outstanding October 23, 2026",
+            "operations": "printed p.3, Consolidated Condensed Statements of Operations",
+            "balance_sheet": "printed p.5, Consolidated Condensed Balance Sheets",
+            "cash_flow": "printed p.6, Consolidated Condensed Statements of Cash Flows",
+            "escrow": "Note 4, Escrowed Shares Issued to the U.S. Government"
+          },
+          "accessed_date": "2026-11-08"
+        },
+        {
+          "url": "https://www.intc.com/filings-reports/all-sec-filings/content/0000050863-26-000011/intc-20251227.htm",
+          "kind": "primary_issuer_SEC_filing",
+          "filed": "2026-01-22",
+          "locators": {
+            "operations": "printed p.60, Consolidated Statements of Operations",
+            "cash_flow": "printed p.63, Consolidated Statements of Cash Flows",
+            "vendor_financing": "Note 5, Property, Plant and Equipment, extended-payment terms greater than 90 days"
+          },
+          "accessed_date": "2026-11-08"
+        },
+        {
+          "url": "https://stockanalysis.com/stocks/intc/history/",
+          "kind": "public_price_vendor",
+          "locator": "Historical Data, November 6, 2026 row; Close column, not After-hours",
+          "accessed_date": "2026-11-08"
+        },
+        {
+          "url": "https://stockanalysis.com/stocks/intc/forecast/",
+          "kind": "public_consensus_vendor",
+          "provider": "S&P Global Market Intelligence via StockAnalysis",
+          "last_updated": "2026-11-05",
+          "locator": "Financial Forecast: EPS Next Year and Revenue Next Year headline; fiscal-year table ends December 31, 2027; note explicitly identifies EPS as non-GAAP adjusted",
+          "accessed_date": "2026-11-08"
+        }
+      ],
+      "expected_ev_m": 311899.2,
+      "market_cap_m": 299128.2,
+      "ev_m": 311899.2,
+      "ttm_usdm": {
+        "revenue": 59892.0,
+        "ebit": 1762.0,
+        "da": 12619.0,
+        "cfo": 17472.0,
+        "capex": 15855.0
+      },
+      "ev_sales": 5.207693848928071,
+      "ev_ebit_da": 21.688283151380293,
+      "pe2027": 31.266666666666666
+    },
+    {
+      "ticker": "AMD",
+      "name": "AMD",
+      "group": "Fabless CPU / GPU",
+      "price": 449.04,
+      "ordinary_shares_m": 1640.087251,
+      "adr": 1,
+      "fx": 1,
+      "currency": "USD",
+      "debt_m": 7079,
+      "cash_m": 15776,
+      "nci_m": 0,
+      "eps2027": 17.64,
+      "eps_eligible": 1,
+      "ev_eligible": 1,
+      "shares_date": "2026-10-28",
+      "ttm_end": "2026-09-26",
+      "consensus_date": "2026-11-06",
+      "bridges": {
+        "revenue": [
+          34639,
+          35166,
+          24369
+        ],
+        "ebit": [
+          3694,
+          6298,
+          1942
+        ],
+        "da": [
+          3004,
+          2295,
+          2253
+        ],
+        "cfo": [
+          6493,
+          6523,
+          4189
+        ],
+        "capex": [
+          974,
+          1845,
+          752
+        ]
+      },
+      "bridge_basis": "FY2025 + 9M2026 - 9M2025; continuing operations",
+      "notes": "Operating income, CFO and capex use continuing operations. Discontinued ZT Manufacturing CFO of 1,216 in FY2025 and 920 in 9M2025 are excluded from the TTM operating cash calculation. depreciation_CF stores the filing line Depreciation and amortization; amortization_CF separately stores Amortization of acquisition-related intangibles. Sum both once. A 2,132 operating-lease liability explains substantially all of the difference between debt-only EV and the rounded vendor EV. Rent is retained in reported operating costs. AMD fabless capex excludes foundry suppliers capital spending, whose economics enter wafer purchase costs; low owned capex alone does not establish superior unit economics. Common-share market value is not a fully diluted valuation of customer warrants and future share awards. Forward consensus EPS may embody a different diluted share assumption.",
+      "sources": [
+        {
+          "url": "https://ir.amd.com/financial-information/sec-filings/content/0000002488-26-000191/0000002488-26-000191.pdf",
+          "kind": "primary_issuer_SEC_filing",
+          "filed": "2026-11-04",
+          "locators": {
+            "shares": "cover, common shares outstanding October 28, 2026",
+            "operations": "printed p.3, Condensed Consolidated Statements of Operations",
+            "balance_sheet": "printed p.5, Condensed Consolidated Balance Sheets",
+            "cash_flow": "printed p.6, Condensed Consolidated Statements of Cash Flows",
+            "debt": "printed p.18, Note 9",
+            "leases": "printed p.19, Note 10: operating lease present value 2,132; finance leases not material"
+          },
+          "accessed_date": "2026-11-08"
+        },
+        {
+          "url": "https://ir.amd.com/financial-information/sec-filings/content/0000002488-26-000018/amd-20251227.htm",
+          "kind": "primary_issuer_SEC_filing",
+          "filed": "2026-02-04",
+          "locators": {
+            "operations": "Consolidated Statements of Operations; 2025 net revenue 34,639 and operating income 3,694",
+            "cash_flow": "Consolidated Statements of Cash Flows: continuing-operations CFO 6,493, D&A 750, acquisition-related amortization 2,254, continuing capex 974"
+          },
+          "accessed_date": "2026-11-08"
+        },
+        {
+          "url": "https://stockanalysis.com/stocks/amd/history/",
+          "kind": "public_price_vendor",
+          "locator": "Historical Data, November 6, 2026 row; Close column, not After-hours",
+          "accessed_date": "2026-11-08"
+        },
+        {
+          "url": "https://stockanalysis.com/stocks/amd/forecast/",
+          "kind": "public_consensus_vendor",
+          "provider": "S&P Global Market Intelligence via StockAnalysis",
+          "last_updated": "2026-11-06",
+          "locator": "Financial Forecast: EPS Next Year and Revenue Next Year headline; fiscal-year table ends December 31, 2027; note explicitly identifies EPS as non-GAAP adjusted",
+          "accessed_date": "2026-11-08"
+        }
+      ],
+      "expected_ev_m": 727767.77918904,
+      "market_cap_m": 736464.77918904,
+      "ev_m": 727767.77918904,
+      "ttm_usdm": {
+        "revenue": 45436.0,
+        "ebit": 8050.0,
+        "da": 3046.0,
+        "cfo": 8827.0,
+        "capex": 2067.0
+      },
+      "ev_sales": 16.017426252069722,
+      "ev_ebit_da": 65.58830021530642,
+      "pe2027": 25.45578231292517
+    },
+    {
+      "ticker": "TSM",
+      "name": "TSMC",
+      "group": "Leading-edge foundry",
+      "price": 375.44,
+      "ordinary_shares_m": 25932.37,
+      "adr": 5,
+      "fx": 32.768,
+      "currency": "TWD",
+      "debt_m": 1031580,
+      "cash_m": 4016979,
+      "nci_m": 45326,
+      "eps2027": 149.53,
+      "eps_eligible": 1,
+      "ev_eligible": 1,
+      "shares_date": "2026-06-30 exact-to-thousand published share count; corroborated by unchanged September rounded capital stock",
+      "ttm_end": "2026-09-30",
+      "consensus_date": "2026-11-04",
+      "bridges": {
+        "revenue": [
+          1046090,
+          3898727,
+          0
+        ],
+        "ebit": [
+          564900,
+          2302014,
+          0
+        ],
+        "da": [
+          162110,
+          584192,
+          0
+        ]
+      },
+      "bridge_basis": "Q4 2025 + 9M2026; subtractor is zero because Q4 is used, not FY2025",
+      "notes": "US ADR-implied full-company equity value; not Taiwan home-listing equity value. ADR premium/discount and different trading hours can cause different market capitalization conventions. Nine-month nonoperating gains of TWD159,255m include Q2 disposal and mark-to-market gains on VIS shares. Reported trailing P/E is not a clean recurring earnings comparison. Q4 2025 management values rounded to TWD10m; precision sufficient for displayed one-decimal multiples. TSMC generated 79% of Q3 wafer revenue at 7nm or better, with a 58.7% Q3 operating margin. Its scale and profitability are an aspirational reference for Intel Foundry, not an earned Intel multiple. Excluded. Issuer interest-bearing debt is bonds/bank loans, not lease liabilities. Latest Q3 condensed balance sheet does not separately disclose leases. Book carrying value proxy, not a quoted fair-value estimate; included to match consolidated income. Cash plus current marketable financial instruments deducted. Long-term investments TWD224,633m not deducted; include strategic/associate investments not established as cash-equivalent. Current bonds and bank loans of TWD213,198m plus noncurrent bonds of TWD770,315m equals TWD983,513m. Management reports total interest-bearing debt of TWD1,031,580m, implying TWD48,067m additional debt embedded in other noncurrent liabilities. Use the issuer total.",
+      "sources": [
+        {
+          "url": "https://stockanalysis.com/stocks/tsm/statistics/",
+          "title": "TSM statistics, regular closing quote",
+          "locator": "Quote header: November 6, 2026 4:00 PM EST; after-hours quote deliberately excluded",
+          "source_type": "public market data vendor",
+          "accessed_date": "2026-11-08"
+        },
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/1046179/000104617926000541/a2026q2consolidatedreport-.htm",
+          "title": "TSMC Q2 2026 consolidated financial report",
+          "locator": "Note19 capital stock: 25,932,370 thousand issued and paid shares; par TWD10",
+          "source_type": "primary SEC issuer filing",
+          "accessed_date": "2026-11-08"
+        },
+        {
+          "url": "https://investor.tsmc.com/english/encrypt/files/encrypt_file/reports/2026-10/3a94d1034b9e6b22446b674f7aaf3d088a12a193/FS.pdf",
+          "title": "TSMC Q3 2026 condensed financial statements",
+          "locator": "pp1-4: September balance sheet; three- and nine-month income statement; nine-month cash flow; ADR ratio footnotes",
+          "source_type": "primary issuer preliminary unaudited",
+          "accessed_date": "2026-11-08"
+        },
+        {
+          "url": "https://investor.tsmc.com/english/encrypt/files/encrypt_file/reports/2026-10/f83780000ddc0c3b48e57a87eab6814c4ab35058/3Q26%20ManagementReport.pdf",
+          "title": "TSMC Q3 2026 management report",
+          "locator": "p4 Debt Service: interest-bearing debts TWD1,031.58bn; p2 technology mix; p3 nonoperating gains",
+          "source_type": "primary issuer",
+          "accessed_date": "2026-11-08"
+        },
+        {
+          "url": "https://investor.tsmc.com/english/encrypt/files/encrypt_file/reports/2026-01/00fe50f72b38d74e6b9b066398f020f337cd4e9d/4Q25%20Management%20Report.pdf",
+          "title": "TSMC Q4 2025 management report",
+          "locator": "p1 operating results; p5 quarterly cash flow analysis. Financials rounded to TWD0.01bn",
+          "source_type": "primary issuer",
+          "accessed_date": "2026-11-08"
+        },
+        {
+          "url": "https://stockanalysis.com/stocks/tsm/forecast/",
+          "title": "TSM publicly visible S&P Global consensus forecast",
+          "locator": "EPS Next Year summary; fiscal year row2027 endingDec31; footnote adjusted(non-GAAP)EPS. TSM/UMC financialcurrencyTWD",
+          "source_type": "public vendor consensus summary, not primary company guidance",
+          "accessed_date": "2026-11-08"
+        },
+        {
+          "url": "https://www.cbc.gov.tw/tw/mp-1.html",
+          "title": "Central Bank of the Republic of China (Taiwan), important indicators",
+          "locator": "Important indicators: 2026-11-06 New Taiwan dollar / US dollar interbank closing exchange rate 32.768",
+          "source_type": "primary central bank",
+          "accessed_date": "2026-11-08"
+        }
+      ],
+      "expected_ev_m": 1857485.8910892967,
+      "market_cap_m": 1947209.7985599998,
+      "ev_m": 1857485.8910892967,
+      "ttm_usdm": {
+        "revenue": 150903.83911132812,
+        "ebit": 87491.27197265625,
+        "da": 22775.32958984375
+      },
+      "ev_sales": 12.30906981577156,
+      "ev_ebit_da": 16.845407990890685,
+      "pe2027": 16.454782210927572
+    },
+    {
+      "ticker": "GFS",
+      "name": "GlobalFoundries",
+      "group": "Specialty foundry",
+      "price": 38.62,
+      "ordinary_shares_m": 557.448741,
+      "adr": 1,
+      "fx": 1,
+      "currency": "USD",
+      "debt_m": 1136,
+      "cash_m": 3212,
+      "nci_m": 57,
+      "eps2027": 2.6,
+      "eps_eligible": 1,
+      "ev_eligible": 1,
+      "shares_date": "2026-09-30",
+      "ttm_end": "2026-09-30",
+      "consensus_date": "2026-11-05",
+      "bridges": {
+        "revenue": [
+          1830,
+          5319,
+          0
+        ],
+        "ebit": [
+          255,
+          584,
+          0
+        ],
+        "da": [
+          313,
+          953,
+          0
+        ]
+      },
+      "bridge_basis": "Q4 2025 + 9M2026; subtractor is zero because Q4 is used, not FY2025",
+      "notes": "The Q3 US-government share issuance generated USD441m noncash nonoperating expense. TTM parent net income of USD197m and reported P/E of 109.3x are distorted; they should not be treated as operating earning power. Rebuilt operating EBITDA is USD839m reported EBIT plus USD1,266m cash-flow D&A, or USD2,105m. Company adjusted EBITDA and vendor EBITDA use different definitions. Specialty technology and customer mix, together with established positive cash generation, differ from an early leading-edge foundry ramp. Do not apply this multiple to Intel Foundry intersegment revenue. USD99m current plus USD1,037m noncurrent debt equals USD1,136m. Exclude USD580m lease liabilities: USD56m current and USD524m noncurrent. A lease-inclusive EV sensitivity is provided. USD57m book carrying value proxy, not a fair-value estimate. USD997m cash plus USD1,258m current marketable securities plus USD957m noncurrent marketable securities equals USD3,212m. An alternative that deducts only cash and current securities is provided.",
+      "sources": [
+        {
+          "url": "https://stockanalysis.com/stocks/gfs/statistics/",
+          "title": "GFS statistics, regular closing quote",
+          "locator": "Quote header: November 6, 2026 4:00 PM EST; after-hours quote deliberately excluded",
+          "source_type": "public market data vendor",
+          "accessed_date": "2026-11-08"
+        },
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/1709048/000170904826000261/gfs-20260930_d2.htm",
+          "title": "GlobalFoundries Q3 2026 interim financial statements",
+          "locator": "p2 balance sheet and 557,448,741 issued/outstanding shares; p3 operations; p5 cash flows",
+          "source_type": "primary SEC issuer filing",
+          "accessed_date": "2026-11-08"
+        },
+        {
+          "url": "https://investors.gf.com/news-releases/news-release-details/globalfoundries-reports-fourth-quarter-2025-and-fiscal-year-2025",
+          "title": "GlobalFoundries Q4/FY2025 results",
+          "locator": "Consolidated statements of operations and cash flows, Q4 2025 columns",
+          "source_type": "primary issuer",
+          "accessed_date": "2026-11-08"
+        },
+        {
+          "url": "https://stockanalysis.com/stocks/gfs/forecast/",
+          "title": "GFS publicly visible S&P Global consensus forecast",
+          "locator": "EPS Next Year summary; fiscal year row2027 endingDec31; footnote adjusted(non-GAAP)EPS. TSM/UMC financialcurrencyTWD",
+          "source_type": "public vendor consensus summary, not primary company guidance",
+          "accessed_date": "2026-11-08"
+        },
+        {
+          "url": "https://www.cbc.gov.tw/tw/mp-1.html",
+          "title": "Central Bank of the Republic of China (Taiwan), important indicators",
+          "locator": "Important indicators: 2026-11-06 New Taiwan dollar / US dollar interbank closing exchange rate 32.768",
+          "source_type": "primary central bank",
+          "accessed_date": "2026-11-08"
+        }
+      ],
+      "expected_ev_m": 19509.67037742,
+      "market_cap_m": 21528.67037742,
+      "ev_m": 19509.67037742,
+      "ttm_usdm": {
+        "revenue": 7149.0,
+        "ebit": 839.0,
+        "da": 1266.0
+      },
+      "ev_sales": 2.7290069068988667,
+      "ev_ebit_da": 9.268251960769597,
+      "pe2027": 14.853846153846153
+    },
+    {
+      "ticker": "UMC",
+      "name": "UMC",
+      "group": "Mature-node foundry",
+      "price": 13.85,
+      "ordinary_shares_m": 12538.96948,
+      "adr": 5,
+      "fx": 32.768,
+      "currency": "TWD",
+      "debt_m": 73465,
+      "cash_m": 142617,
+      "nci_m": -37,
+      "eps2027": 7.16,
+      "eps_eligible": 0,
+      "ev_eligible": 1,
+      "shares_date": "October 28 capital reduction record date, with September 30 treasury-balance corroboration.",
+      "ttm_end": "2026-09-30",
+      "consensus_date": "2026-07-29",
+      "bridges": {
+        "revenue": [
+          61810,
+          204009.681,
+          0
+        ],
+        "ebit": [
+          12225,
+          44868.934,
+          0
+        ],
+        "da": [
+          15630,
+          48917,
+          0
+        ]
+      },
+      "bridge_basis": "Q4 2025 + 9M2026; subtractor is zero because Q4 is used, not FY2025",
+      "notes": "Nine-month parent profit of TWD74,865m exceeds operating profit of TWD44,869m. The cash flow statement includes TWD28,101m of associate and joint-venture profits; Q2 net investment gains were TWD30,045m. Reported P/E is not a pure foundry operating-profit multiple. The forecast page footer says last updated July 29, 2026 and last checked November 4. Public next-year EPS of TWD7.16 is visible but may be stale after Q3; label this limitation or omit UMC forward P/E from the main pitch table. Forecasts are TWD per ordinary share, not USD per ADS. The public 2026 forward P/E of 61.53 is approximately five times the ratio implied by USD13.85 per ADS and TWD7.38 ordinary EPS at the verified FX rate. Recompute with the ADS ratio. UMC generated 35% of Q3 wafer revenue at 22/28nm. It is a mature-node foundry reference, not a proxy for Intel 18A yield or customer wins. TWD2,769m short-term loans plus TWD9,205m current long-term liabilities plus TWD48,561m bonds plus TWD12,930m long-term loans equals TWD73,465m. The management report corroborates approximately TWD11.97bn short-term credit/bonds and TWD61.49bn long-term credit/bonds. Exclude TWD5,446m noncurrent lease liabilities. Current lease liabilities are not separately shown in the condensed sheet; the management credit/bonds table corroborates the borrowing total used. Retain negative TWD37m book NCI algebraically. Replacing it with zero increases EV by only approximately USD1.13m. Deduct cash only. Do not assume other current assets of TWD15,279m or funds/investments of TWD153,475m are cash equivalents. This is a conservative enterprise-value estimate and does not isolate the core foundry from its investment holdings. A fully comparable cash-plus-short-term-investment EV is not established without detailed financial-asset segregation. Label UMC cash-only and approximate. If every other current asset were cash-like, EV would fall by at most USD0.466bn; this is a bound, not an estimate. Do not deduct the entire funds/investments balance as cash. FY2027 consensus was last updated July 2026 and is excluded from headline P/E.",
+      "sources": [
+        {
+          "url": "https://stockanalysis.com/stocks/umc/statistics/",
+          "title": "UMC statistics, regular closing quote",
+          "locator": "Quote header: November 6, 2026 4:00 PM EST; after-hours quote deliberately excluded",
+          "source_type": "public market data vendor",
+          "accessed_date": "2026-11-08"
+        },
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/1033767/000119312526434992/umc-ex99.htm",
+          "title": "UMC October28 2026 board announcements and quarterly results",
+          "locator": "Ex99.1 precise 9m revenue/operating profit/parent profit in TWDthousands; Ex99.3 capital after573,419 share cancellation and recorddateOct28",
+          "source_type": "primary SEC issuer filing",
+          "accessed_date": "2026-11-08"
+        },
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/1033767/000119312526286731/umc-ex99_1.htm",
+          "title": "UMC June29 2026 completed22nd buyback",
+          "locator": "Items6-9:30,551,000 shares repurchased; TWD3,095,665,789 cost; cumulativeownshares30,551,000",
+          "source_type": "primary SEC issuer filing",
+          "accessed_date": "2026-11-08"
+        },
+        {
+          "url": "https://www.umc.com/upload/media/08_Investors/Financials/Quarterly_Results/Quarterly_2020-2029_English_pdf/2026/Q3_2026/UMC26Q3_financial_statements-E.pdf",
+          "title": "UMC Q3 2026 condensed financial statements",
+          "locator": "p1 balance sheet and treasury stock TWD3,096m; p3 nine-month income; p4 nine-month cash flows; ratio 1ADS=5common shares",
+          "source_type": "primary issuer",
+          "accessed_date": "2026-11-08"
+        },
+        {
+          "url": "https://www.umc.com/upload/media/08_Investors/Financials/Quarterly_Results/Quarterly_2020-2029_English_pdf/2026/Q3_2026/UMC26Q3_report.pdf",
+          "title": "UMC Q3 2026 management report",
+          "locator": "p4 nonoperating investment income; p5 no Q3 treasury acquisitions; p6 short/long credit and bonds; p7 technology mix",
+          "source_type": "primary issuer",
+          "accessed_date": "2026-11-08"
+        },
+        {
+          "url": "https://www.umc.com/upload/media/08_Investors/Financials/Quarterly_Results/Quarterly_2020-2029_English_pdf/2025/Q4_2025/UMC25Q4_financial_statements-E.pdf",
+          "title": "UMC Q4 2025 financial statements",
+          "locator": "p3 Q4 revenue61810/EBIT12225/parentNI10055 in TWDm",
+          "source_type": "primary issuer",
+          "accessed_date": "2026-11-08"
+        },
+        {
+          "url": "https://www.umc.com/upload/media/08_Investors/Financials/Quarterly_Results/Quarterly_2020-2029_English_pdf/2025/Q4_2025/UMC25Q4_report.pdf",
+          "title": "UMC Q4 2025 management report",
+          "locator": "p5 Q4 cash flows D&A15630/CFO33003/PP&E14826/intangibles667 in TWDm",
+          "source_type": "primary issuer",
+          "accessed_date": "2026-11-08"
+        },
+        {
+          "url": "https://stockanalysis.com/stocks/umc/forecast/",
+          "title": "UMC publicly visible S&P Global consensus forecast",
+          "locator": "EPS Next Year summary; fiscal year row2027 endingDec31; footnote adjusted(non-GAAP)EPS. TSM/UMC financialcurrencyTWD",
+          "source_type": "public vendor consensus summary, not primary company guidance",
+          "accessed_date": "2026-11-08"
+        },
+        {
+          "url": "https://www.cbc.gov.tw/tw/mp-1.html",
+          "title": "Central Bank of the Republic of China (Taiwan), important indicators",
+          "locator": "Important indicators: 2026-11-06 New Taiwan dollar / US dollar interbank closing exchange rate 32.768",
+          "source_type": "primary central bank",
+          "accessed_date": "2026-11-08"
+        }
+      ],
+      "expected_ev_m": 32621.464746709375,
+      "market_cap_m": 34732.9454596,
+      "ev_m": 32621.464746709375,
+      "ttm_usdm": {
+        "revenue": 8112.172882080077,
+        "ebit": 1742.3685913085938,
+        "da": 1969.818115234375
+      },
+      "ev_sales": 4.021298019766162,
+      "ev_ebit_da": 8.78766811195459,
+      "pe2027": null
+    },
+    {
+      "ticker": "AMKR",
+      "name": "Amkor",
+      "group": "Packaging / test",
+      "price": 32.82,
+      "ordinary_shares_m": 247.810189,
+      "adr": 1,
+      "fx": 1,
+      "currency": "USD",
+      "debt_m": 2467.235,
+      "cash_m": 2376.196,
+      "nci_m": 36.526,
+      "eps2027": null,
+      "eps_eligible": 0,
+      "ev_eligible": 1,
+      "shares_date": "2026-10-20",
+      "ttm_end": "2026-09-30",
+      "consensus_date": "2027 estimate not publicly visible",
+      "bridges": {
+        "revenue": [
+          6707.981,
+          5573.223,
+          4819.935
+        ],
+        "ebit": [
+          467.385,
+          524.852,
+          282.41700000000003
+        ],
+        "da": [
+          642.008,
+          537.115,
+          476.277
+        ],
+        "cfo": [
+          1095.606,
+          868.345,
+          451.12600000000003
+        ],
+        "capex": [
+          904.614,
+          1236.806,
+          472.531
+        ]
+      },
+      "bridge_basis": "FY2025 + 9M2026 - 9M2025; reported operating EBIT and gross PP&E cash",
+      "notes": "Exact filing TTM operating EBIT is709.820M, versus screen709.43M; not silently reconciled. Provider total debt2.71B approximately includes carrying financial debt2.467235B + finance leases0.161541B + operating leases0.0835B =2.712276B. Thus public6.00x and our simple ex-lease ratio use different numerators. Primary issuer EBITDA adds interest and taxes to net income and therefore retains other income. EBIT+D&A avoids that difference. Convertibles principal1.15B is included as debt; strike106.37USD is above32.82close and Q3filing says early conversion triggers unmet. No if-converted shares added. TTM gross cashPP&E1.669B exceeds CFO1.513B; positive EBITDA does not imply excess cash after expansion. FY2025 advanced-products share82.8% includes flip-chip,memory,wafer-level and related test, not only leading-edge AI chiplet packaging. StockAnalysis publicly exposes FY2026 EPS2.50, marked non-GAAP adjusted. FY2027 and2028 are Upgrade/Pro. Generic forward P/E11.98 does not verify calendar-year2027 basis.",
+      "sources": [
+        {
+          "url": "https://stockanalysis.com/stocks/amkr/statistics/",
+          "title": "Amkor statistics",
+          "type": "secondary market-data screen",
+          "price_timestamp": "2026-11-06 16:00 EST",
+          "access_date": "2026-11-08"
+        },
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/1047127/000104712726000052/amkr-20260930.htm",
+          "title": "Amkor Q3 2026 Form 10-Q",
+          "period_end": "2026-09-30",
+          "type": "primary SEC filing",
+          "access_date": "2026-11-08"
+        },
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/1047127/000104712726000014/amkr-20251231.htm",
+          "title": "Amkor FY2025 Form 10-K",
+          "period_end": "2025-12-31",
+          "type": "primary audited SEC filing",
+          "access_date": "2026-11-08"
+        },
+        {
+          "url": "https://stockanalysis.com/stocks/amkr/forecast/",
+          "title": "Amkor forecast",
+          "type": "secondary S&P Global consensus redistribution",
+          "provider_updated": "2026-10-28",
+          "access_date": "2026-11-08"
+        }
+      ],
+      "expected_ev_m": 8260.695402980002,
+      "market_cap_m": 8133.13040298,
+      "ev_m": 8260.69540298,
+      "ttm_usdm": {
+        "revenue": 7461.268999999999,
+        "ebit": 709.8199999999999,
+        "da": 702.846,
+        "cfo": 1512.825,
+        "capex": 1668.8890000000001
+      },
+      "ev_sales": 1.107143490333883,
+      "ev_ebit_da": 5.847592709798353,
+      "pe2027": null
+    },
+    {
+      "ticker": "ASX",
+      "name": "ASE",
+      "group": "Packaging / EMS",
+      "price": 31.63,
+      "ordinary_shares_m": 4415.151493,
+      "adr": 2,
+      "fx": 32.768,
+      "currency": "TWD",
+      "debt_m": 394403,
+      "cash_m": 88421,
+      "nci_m": 31088,
+      "eps2027": null,
+      "eps_eligible": 0,
+      "ev_eligible": 0,
+      "shares_date": "2026-09-30 issued less assumed unchanged 2026-03-31 treasury",
+      "ttm_end": "2026-09-30",
+      "consensus_date": "2027 estimate not publicly visible",
+      "bridges": {
+        "revenue": [
+          645387.71,
+          608887,
+          467472
+        ],
+        "ebit": [
+          50755.533,
+          71765,
+          33065
+        ],
+        "da": [
+          67439.837,
+          60929,
+          49614
+        ],
+        "cfo": [
+          142249.287,
+          133863,
+          71444
+        ],
+        "capex": [
+          162149.388,
+          249792,
+          124373
+        ]
+      },
+      "bridge_basis": "FY2025 + 9M2026 - 9M2025; ASE EBIT is management-summary basis, capex net of disposals",
+      "notes": "31.63 *4.40B/2 =69.586B, not provider70.69B. Latest issued4.488092493B includes treasury. Current marketcap is not fully reconciled. Conditional outside share count carries March31 treasury72.941M forward toSep30. This assumption must appear wherever conditional multiples are shown. FY2025 audited IFRS profit from operations51.420826B TWD includes0.665293B other operating income. Quarterly earnings summaries exclude that category. Annual EBIT is adjusted to50.755533B to align; do not call resulting TTM full IFRS operating profit. Q3 and9M2026 release figures are preliminary Taiwan-IFRS summary data;9M2026 is retrospectively adjusted. Full reviewed Sep30 statements were not located in three research routes. Current financial assets19.517B TWD may include instruments that are not unrestricted cash investments; main conditional EV deducts cash only. ASE reports IFRS lease depreciation in D&A. Excluding lease liabilities is therefore a deliberate simplification, not full GAAP/IFRS lease comparability. Trailing EMS revenue is36.6% of consolidated revenue. A whole-company multiple is not an advanced-packaging pure-play multiple. The issuer custom EBITDA includes additional impairment/investment adjustments; the prior15.6xscreen is not an audited normalized multiple. StockAnalysis publicly exposes only FY2026, EPS21.21 inTWD, non-GAAP adjusted; FY2027/2028 Upgrade/Pro. Displayed FY2026PE48.87 not ADS-normalized. Generic forwardPE16.93 cannot stand in for2027.",
+      "sources": [
+        {
+          "url": "https://stockanalysis.com/stocks/asx/statistics/",
+          "title": "ASE statistics",
+          "type": "secondary market-data screen",
+          "price_timestamp": "2026-11-06 16:00 EST",
+          "access_date": "2026-11-08"
+        },
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/1122411/000119312526135585/d50802d20f.htm",
+          "title": "ASE FY2025 Form 20-F",
+          "period_end": "2025-12-31",
+          "type": "primary audited IFRS SEC filing",
+          "publication_date": "2026-04-01",
+          "access_date": "2026-11-08"
+        },
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/1122411/000095010326016324/dp255760_6k.htm",
+          "title": "ASE Q3 2026 earnings release on Form 6-K",
+          "period_end": "2026-09-30",
+          "type": "primary unaudited Taiwan-IFRS earnings summary",
+          "publication_date": "2026-10-29",
+          "access_date": "2026-11-08"
+        },
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/1122411/000119312526329634/d174900d6k.htm",
+          "title": "ASE March 2026 interim statements",
+          "period_end": "2026-03-31",
+          "type": "primary SEC financial statements",
+          "access_date": "2026-11-08"
+        },
+        {
+          "url": "https://www.cbc.gov.tw/tw/mp-1.html",
+          "title": "Central Bank of the Republic of China (Taiwan), important indicators",
+          "type": "primary official FX",
+          "date": "2026-11-06",
+          "locator": "Important indicators: NTD/USD interbank closing exchange rate, 2026-11-06, 32.768",
+          "access_date": "2026-11-08"
+        },
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/1122411/000095010326001662/dp241167_6k.htm",
+          "title": "ASE FY2025 earnings presentation",
+          "period_end": "2025-12-31",
+          "type": "primary unaudited issuer earnings presentation",
+          "publication_date": "2026-02-05",
+          "access_date": "2026-11-08"
+        },
+        {
+          "url": "https://stockanalysis.com/stocks/asx/forecast/",
+          "title": "ASE forecast",
+          "type": "secondary S&P Global consensus redistribution",
+          "provider_updated": "2026-10-12",
+          "access_date": "2026-11-08"
+        }
+      ],
+      "expected_ev_m": 80112.18092038875,
+      "market_cap_m": 69825.620861795,
+      "ev_m": 80112.18092038875,
+      "ttm_usdm": {
+        "revenue": 24011.31317138672,
+        "ebit": 2729.9662170410156,
+        "da": 2403.4068908691406,
+        "cfo": 6245.980438232422,
+        "capex": 8775.890747070312
+      },
+      "ev_sales": 3.3364348025686117,
+      "ev_ebit_da": 15.60614808943883,
+      "pe2027": null
+    }
+  ],
+  "checks": {
+    "core_reproduced": true,
+    "rate_monotonicity": true,
+    "return_monotonicity": true
+  }
+}
